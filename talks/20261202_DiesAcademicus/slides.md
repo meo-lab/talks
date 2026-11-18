@@ -239,6 +239,47 @@ sectionTitle: Spatial
 section: geospatial-representations
 sectionTitle: Spatial
 ---
+# Geolocalization is a Strong Objective
+
+<div class="mt-2 grid grid-cols-[210px_1fr] gap-8 items-start">
+
+<div class="relative h-[340px] w-[191px] overflow-hidden rounded-lg shadow">
+  <video controls muted playsinline preload="metadata" poster="./figures/rainbolt-poster.jpg" class="h-full w-full object-cover">
+    <source src="./figures/rainbolt.mp4" type="video/mp4" />
+  </video>
+  <!-- hides the burned-in caption of the original short -->
+  <div class="pointer-events-none absolute inset-x-0 bg-white" style="top: 38.7%; height: 9.5%;"></div>
+</div>
+
+<div>
+  <div class="flex items-center gap-6">
+    <svg viewBox="0 0 100 60" class="h-[70px] w-[90px]" aria-hidden="true"><path d="M2 18 H58 V2 L98 30 L58 58 V42 H2 Z" fill="#5f625f" stroke="#222" stroke-width="2" /></svg>
+    <img src="./figures/icon-brain.svg" class="h-[90px] w-[90px]" alt="Brain" />
+    <img src="./figures/icon-map.svg" class="h-[90px] w-[90px]" alt="Map" />
+  </div>
+
+  <div class="mt-8 text-right text-2xl leading-snug">
+    Detailed <strong><em>mental map</em></strong><br />
+    allows Trevor Rainbolt to<br />
+    connect unique <strong>concepts</strong><br />
+    to precise locations
+  </div>
+
+  <div class="mt-6 flex items-end justify-between text-[0.7rem] leading-snug text-gray-600">
+    <img src="./figures/geoguessr-logo.png" class="h-[40px] w-auto" alt="GeoGuessr" />
+    <div>
+      Trevor Rainbolt – Professional GeoGuessr player<br />
+      YouTube Short: <a href="https://youtube.com/shorts/OV6SYabHM_w" target="_blank" rel="noopener noreferrer">youtube.com/shorts/OV6SYabHM_w</a>
+    </div>
+  </div>
+</div>
+
+</div>
+
+---
+section: geospatial-representations
+sectionTitle: Spatial
+---
 # Geolocalization to Learn a Mental Map
 
 <div class="mt-5 flex justify-center">
@@ -386,6 +427,20 @@ sectionTitle: Spatial
 section: geospatial-representations
 sectionTitle: Spatial
 ---
+# Geolocalization as Retrieval Problem
+
+<div class="mt-3 flex justify-center">
+  <img
+    src="./figures/geoloc-retrieval.png"
+    class="h-[360px] w-full object-contain"
+    alt="An image encoder and a location encoder (longitude, latitude, time) map into a shared space of geospatial Earth embeddings, where similar places are close and different places are far apart"
+  />
+</div>
+
+---
+section: geospatial-representations
+sectionTitle: Spatial
+---
 # Learning a Map Representation
 
 <div class="mt-5 flex justify-center">
@@ -394,6 +449,50 @@ sectionTitle: Spatial
     class="h-[370px] w-full object-contain rounded-xl"
     alt="An image encoder and a location encoder map an aerial image and its location (longitude, latitude, time) into a shared embedding"
   />
+</div>
+
+---
+section: geospatial-representations
+sectionTitle: Spatial
+---
+# SatCLIP: Learning What Makes a Place Unique
+
+## Satellite Contrastive Location-Image Pretraining
+
+<div class="mt-2 flex justify-center">
+  <img
+    src="./figures/satclip-training.png"
+    class="h-[310px] w-full object-contain"
+    alt="Contrastive learning: satellite image patches and their coordinates are encoded by an image encoder and a location encoder, and the embeddings are matched"
+  />
+</div>
+
+<div class="slide-citation">
+  <a href="https://arxiv.org/abs/2311.17179" target="_blank" rel="noopener noreferrer">
+    Klemmer, K., Rolf, E., Robinson, C., Mackey, L., &amp; Rußwurm, M. (2025). SatCLIP: Global, general-purpose location embeddings with satellite imagery. <em>AAAI 2025</em>.
+  </a>
+</div>
+
+---
+section: geospatial-representations
+sectionTitle: Spatial
+---
+# SatCLIP: Learning What Makes a Place Unique
+
+## Satellite Contrastive Location-Image Pretraining
+
+<div class="mt-2 flex justify-center">
+  <img
+    src="./figures/satclip-encoder.png"
+    class="h-[310px] w-full object-contain"
+    alt="The SatCLIP location encoder maps coordinates to embeddings; embedding similarity is visualised as a map of the Earth"
+  />
+</div>
+
+<div class="slide-citation">
+  <a href="https://arxiv.org/abs/2311.17179" target="_blank" rel="noopener noreferrer">
+    Klemmer, K., Rolf, E., Robinson, C., Mackey, L., &amp; Rußwurm, M. (2025). SatCLIP: Global, general-purpose location embeddings with satellite imagery. <em>AAAI 2025</em>.
+  </a>
 </div>
 
 ---
