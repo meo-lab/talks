@@ -34,6 +34,54 @@ Begrüßung. Kurzer Ausblick: Satelliten beobachten die Erde, KI lernt daraus ei
 class: course-intro
 section: motivation
 sectionTitle: Motivation
+hide: true
+---
+
+# Title und Abstract - Guiding
+
+Titel: Wie KI durch GeoGuessr-Spielen die Welt verstehen lernt
+ 
+Abstract: In diesem Vortrag entdecken wir, wie Satelliten und andere Sensoren unsere Erde beobachten und wie künstliche Intelligenz aus diesen Daten erstaunliche Informationen gewinnen kann. Ähnlich wie beim Spiel GeoGuessr lernt KI, Muster, Formen und Landschaften zu erkennen und daraus eine Art mentale Weltkarte zu entwickeln. Wir zeigen, wie solche Weltkarten entstehen, welche verborgenen Zusammenhänge sie sichtbar machen und wie sie uns helfen können, unseren Planeten besser zu verstehen.
+
+---
+layout: bonn-section
+sectionColor: "#00457c"
+section: motivation
+sectionTitle: Motivation
+---
+
+# Motivation and Setup
+
+<img class="bonn-section-image-sm" src="./figures/course-introduction/image33.gif" alt="The rotating Earth" />
+
+<!--
+Block 1: our planet is dynamic, we have to take long-term decisions, we have enormous amounts of data, and we need AI to make use of it.
+-->
+
+---
+class: course-intro
+section: motivation
+sectionTitle: Motivation
+---
+# Google Earth Engine Timelapse
+
+<div class="browser-frame">
+  <div class="browser-bar"><span></span><span></span><span></span><div class="browser-url">earthengine.google.com/timelapse/</div></div>
+  <div class="browser-viewport">
+    <iframe src="https://earthengine.google.com/timelapse/" title="Google Earth Engine Timelapse" frameborder="0" allow="fullscreen" allowfullscreen></iframe>
+  </div>
+</div>
+
+<!--
+DRAFT talking points (a): Our planet is a highly dynamic place. Natural processes: seasonal cycles of vegetation and snow, rivers that meander and shift their course over the years. Human influence: cities that grow, forests that disappear, agriculture that reshapes whole landscapes. Pick two or three places in the Timelapse and let the audience watch the change.
+
+Live page, requires an internet connection. Iframe is rendered at desktop size (1400×545) and scaled down to 0.55.
+-->
+
+---
+class: course-intro
+section: motivation
+sectionTitle: Motivation
 ---
 # The Earth faces global challenges
 
@@ -47,7 +95,17 @@ sectionTitle: Motivation
 
 <div class="intro-credit">Images: Google Earth Engine Time Series Gallery · Adapted from the Open Earth Monitor talk, October 2026.</div>
 
-<!-- Source: why_need_representations.pptx, slide 1. Original GIFs retained. -->
+<!--
+Our planet is faced with global challenges.
+
+Click: Rapid uncontrolled urbanization leads to urban heat islands and air pollution with direct impact on human health.
+
+Click: Deforestation without limits leads to biodiversity loss and the collapse of entire ecosystems.
+
+Click: We need to analyze geodata at large scale to make informed decisions early, on the right policies that impact biodiversity, food security, human health and livelihoods.
+
+Source: DETECT_Land_and_Climate_Seminar.pptx, slide 3 (notes); why_need_representations.pptx, slide 1. Original GIFs retained.
+-->
 
 ---
 class: course-intro
@@ -70,16 +128,72 @@ class: course-intro
 section: motivation
 sectionTitle: Motivation
 ---
+# ESA's Sentinel-2 Constellation
+
+<div class="intro-sentinel2">
+  <video controls muted loop playsinline preload="metadata"><source src="./figures/Sentinel-2.mp4" type="video/mp4" /></video>
+  <figure><img src="./figures/sentinel2-satellite.jpg" alt="The Sentinel-2 satellite" /></figure>
+</div>
+
+<div class="intro-credit">Video and image: European Space Agency / Copernicus.</div>
+
+---
+class: course-intro
+section: motivation
+sectionTitle: Motivation
+---
+# 4 PB per year = 2,000 laptops
+
+<div class="laptop-grid" aria-label="2,000 laptop icons">
+  <carbon-laptop v-for="i in 2000" :key="i" />
+</div>
+
+<div class="laptop-legend"><carbon-laptop /> = one laptop with a <strong>2 TB</strong> hard drive &nbsp;·&nbsp; <strong>2,000 × 2 TB = 4 PB</strong> of new Sentinel-2 data every year</div>
+
+<!-- 4 PB / 2 TB = 2,000 laptops. -->
+
+---
+class: course-intro
+section: motivation
+sectionTitle: Motivation
+---
+# One day of Sentinel-2 = months of movies
+
+<div class="movie-day">
+  <div class="movie-calc">
+    <div class="movie-row"><span>Sentinel-2 data per day</span><strong>4 PB ÷ 365 ≈ 11 TB</strong></div>
+    <div class="movie-laptops"><span>11 TB =</span><carbon-laptop v-for="i in 5" :key="i" /><span class="movie-half-laptop"><carbon-laptop /></span><span>5.5 laptops</span></div>
+    <div class="movie-row"><span><em>2001: A Space Odyssey</em> in HD</span><strong>2.5 h ≈ 7.5 GB</strong></div>
+    <div class="movie-result">
+      <div><strong class="movie-big">≈ 1,500×</strong> the whole film</div>
+      <div>= <strong class="movie-big">≈ 3,700 hours</strong> of video</div>
+      <div>= <strong>5 months</strong> watching day and night</div>
+    </div>
+  </div>
+  <img class="movie-poster" src="./figures/2001_poster.jpg" alt="Poster of 2001: A Space Odyssey" />
+</div>
+
+<div class="intro-credit">Assumptions: 4 PB/year Sentinel-2 archive growth; HD streaming at ~3 GB per hour; film runtime 149 min. Poster: 2001: A Space Odyssey (1968), MGM.</div>
+
+<!--
+11 TB/day ÷ 7.5 GB ≈ 1,470 screenings; 11,000 GB ÷ 3 GB/h ≈ 3,700 h ≈ 153 days.
+-->
+
+---
+class: course-intro
+section: motivation
+sectionTitle: Motivation
+---
 # We need effective representations of heterogeneous geodata
 
 <div class="intro-representation-flow">
-  <img class="intro-flow-earth" src="./figures/course-introduction/image5.png" alt="The Earth" />
+  <img class="intro-flow-earth" src="./figures/course-introduction/image33.gif" alt="The rotating Earth" />
   <div class="intro-flow-arrow" aria-hidden="true"></div>
   <div class="intro-geodata"><strong>Geodata</strong><div class="intro-stack"><img src="./figures/course-introduction/image28.png" alt="Geospatial image tile" /><img src="./figures/course-introduction/image29.png" alt="Additional geospatial observations" /><img src="./figures/course-introduction/image30.png" alt="Geospatial data layer" /><img src="./figures/course-introduction/image31.png" alt="Map data layer" /></div></div>
-  <div class="intro-embedding"><strong>Effective geospatial<br />representations</strong><img src="./figures/course-introduction/image33.gif" alt="Animated globe of geospatial representations" /></div>
+  <div class="intro-embedding"><strong>Intelligent<br />models</strong><carbon-bot class="intro-model-icon" aria-label="Robot representing an AI model" /></div>
   <strong class="intro-decisions">Informed<br />decisions</strong>
 </div>
-<div class="intro-flow-captions"><span>Geospatial data from ground, air, and space<br />at enormous scale</span><span>Modern <br>data representations learning</br> with deep neural networks</span> </div>
+<div class="intro-flow-captions"><span>Geospatial data from ground, air, and space<br />at enormous scale</span><span>Modern AI models<br />with deep neural networks</span> </div>
 
 <!-- Source: why_need_representations.pptx, slide 10. Original images and animated globe retained. Source data-store and arrow geometry reconstructed in editable HTML/CSS. Source describes thousands of petabytes; phrased qualitatively here without introducing a new estimate. -->
 
@@ -188,12 +302,65 @@ sectionTitle: Motivation
 <!-- Source: why_need_representations.pptx, slide 9. -->
 
 ---
-layout: bonn-section
-sectionColor: "#00457c"
-section: geospatial-representations
-sectionTitle: Spatial
+class: course-intro
+section: motivation
+sectionTitle: Motivation
 ---
-# Geospatial Representations
+# We need models to make informed decisions
+
+<div class="gap-flow">
+  <div class="gap-data">
+    <img class="gap-earth" src="./figures/gap/earth.png" alt="The Earth viewed from space" />
+    <div v-click class="gap-caption"><strong>thousands of petabytes</strong><br />in satellite &amp; weather data<small>UNECA, 2023 &amp; ESA, 2025</small></div>
+  </div>
+  <div class="gap-arrow" aria-hidden="true"></div>
+  <div class="gap-models">
+    <div v-click class="gap-box gap-box-supervised"><img src="./figures/gap/icon-supervised.svg" alt="" /><span>Models used in practice are <strong>strongly supervised</strong></span></div>
+    <div v-click class="gap-box gap-box-fm"><img src="./figures/gap/icon-foundation-model.svg" alt="" /><span>Geospatial AI &ldquo;Foundation&rdquo; Models are still often <strong>outperformed by supervised baselines</strong><small>Marsocci et al., 2025; Xu et al., 2025</small></span></div>
+  </div>
+  <strong class="gap-decisions">informed<br />decisions</strong>
+</div>
+
+<div v-click class="gap-message">We are <strong>not making use</strong> of geodata to its full potential</div>
+
+<div class="intro-credit">Adapted from the DETECT Land &amp; Climate Seminar talk, October 2026 (slide 13).</div>
+
+<!--
+To decide well, we need models that can understand the complete Earth system in space and time.
+
+Click: But we cannot make use of the thousands of petabytes of geospatial data that are now publicly available.
+
+Click: The vast majority of methods used in practice are still strongly supervised by manual feature engineering and data annotation.
+
+Click: Modern pre-trained geospatial AI foundation models should be able to extract patterns from terabytes and petabytes of data, but they fall behind expectations: in benchmarks they are outperformed by simple supervised baselines in a majority of tasks.
+
+Click: The bottleneck is that a large fraction of this data remains effectively dark data: it is stored, but not truly used.
+
+Source: DETECT_Land_and_Climate_Seminar.pptx, slide 13 (notes lightly edited). Images extracted from the original slide into figures/gap/.
+-->
+
+---
+layout: bonn-section
+sectionColor: "#2f7d32"
+section: foundation-models
+sectionTitle: Foundation Models
+---
+
+# Geospatial Foundation Models
+
+<img class="bonn-section-image-sm" src="./figures/mmearth.png" alt="Geospatial foundation model overview" />
+
+<!--
+TODO Block 2 (to be discussed): no ChatGPT/Claude-style breakthrough in geospatial AI yet, even though we need it. Candidate slides: PANGAEA benchmark, agriculture 3:3 example, "Hot take: why do foundation models fail?" (DETECT/Barcelona decks), plus the mmearth / AlphaEarth slides currently further down.
+-->
+
+---
+layout: bonn-section
+sectionColor: "#ff7900"
+section: geoguessr
+sectionTitle: GeoGuessr
+---
+# Is GeoGuessr the Solution?
 
 
 <div class="flex flex-col items-center self-center justify-self-center">
@@ -214,8 +381,8 @@ sectionTitle: Spatial
 </div>
 
 ---
-section: geospatial-representations
-sectionTitle: Spatial
+section: geoguessr
+sectionTitle: GeoGuessr
 ---
 # GeoGuessR
 
@@ -236,8 +403,8 @@ sectionTitle: Spatial
 </div>
 
 ---
-section: geospatial-representations
-sectionTitle: Spatial
+section: geoguessr
+sectionTitle: GeoGuessr
 ---
 # Geolocalization is a Strong Objective
 
@@ -277,8 +444,8 @@ sectionTitle: Spatial
 </div>
 
 ---
-section: geospatial-representations
-sectionTitle: Spatial
+section: geoguessr
+sectionTitle: GeoGuessr
 ---
 # Geolocalization to Learn a Mental Map
 
@@ -291,8 +458,8 @@ sectionTitle: Spatial
 </div>
 
 ---
-section: geospatial-representations
-sectionTitle: Spatial
+section: geoguessr
+sectionTitle: GeoGuessr
 ---
 # Mental Representation of a Place
 
@@ -324,8 +491,8 @@ We feel mental representations as "intuitions" and "memories" of things/places.
 </div>
 
 ---
-section: geospatial-representations
-sectionTitle: Spatial
+section: geoguessr
+sectionTitle: GeoGuessr
 ---
 # History: When was this city founded?
 
@@ -377,8 +544,8 @@ sectionTitle: Spatial
 </div>
 
 ---
-section: geospatial-representations
-sectionTitle: Spatial
+section: geoguessr
+sectionTitle: GeoGuessr
 ---
 # Biodiversity: Which Agricultural Landscape supports more Diverse Bird Populations?
 
@@ -424,8 +591,8 @@ sectionTitle: Spatial
 </div>
 
 ---
-section: geospatial-representations
-sectionTitle: Spatial
+section: geoguessr
+sectionTitle: GeoGuessr
 ---
 # Geolocalization as Retrieval Problem
 
@@ -438,8 +605,8 @@ sectionTitle: Spatial
 </div>
 
 ---
-section: geospatial-representations
-sectionTitle: Spatial
+section: geoguessr
+sectionTitle: GeoGuessr
 ---
 # Learning a Map Representation
 
@@ -452,8 +619,8 @@ sectionTitle: Spatial
 </div>
 
 ---
-section: geospatial-representations
-sectionTitle: Spatial
+section: geoguessr
+sectionTitle: GeoGuessr
 ---
 # SatCLIP: Learning What Makes a Place Unique
 
@@ -474,8 +641,8 @@ sectionTitle: Spatial
 </div>
 
 ---
-section: geospatial-representations
-sectionTitle: Spatial
+section: geoguessr
+sectionTitle: GeoGuessr
 ---
 # SatCLIP: Learning What Makes a Place Unique
 
@@ -496,8 +663,8 @@ sectionTitle: Spatial
 </div>
 
 ---
-section: geospatial-representations
-sectionTitle: Spatial
+section: geoguessr
+sectionTitle: GeoGuessr
 ---
 # Satellite Contrastive Location-Image Pre-training (SatCLIP)
 
@@ -510,8 +677,8 @@ sectionTitle: Spatial
 </div>
 
 ---
-section: geospatial-representations
-sectionTitle: Spatial
+section: geoguessr
+sectionTitle: GeoGuessr
 ---
 # SatCLIP Encoder for Implicit Embeddings
 
@@ -524,8 +691,8 @@ sectionTitle: Spatial
 </div>
 
 ---
-section: geospatial-representations
-sectionTitle: Spatial
+section: geoguessr
+sectionTitle: GeoGuessr
 ---
 # Geospatial Foundation Models
 
@@ -540,8 +707,8 @@ sectionTitle: Spatial
 </div>
 
 ---
-section: geospatial-representations
-sectionTitle: Spatial
+section: geoguessr
+sectionTitle: GeoGuessr
 ---
 # Alpha Earth Embeddings
 
@@ -560,8 +727,8 @@ sectionTitle: Spatial
 </div>
 
 ---
-section: geospatial-representations
-sectionTitle: Spatial
+section: geoguessr
+sectionTitle: GeoGuessr
 ---
 # Alpha Earth Embedding Explorer
 
@@ -574,8 +741,23 @@ sectionTitle: Spatial
 </iframe>
 
 ---
-section: geospatial-representations
-sectionTitle: Spatial
+section: geoguessr
+sectionTitle: GeoGuessr
+---
+# OlmoEarth Embeddings
+
+<div class="browser-frame">
+  <div class="browser-bar"><span></span><span></span><span></span><div class="browser-url">olmoearth.allenai.org/embeddings</div></div>
+  <div class="browser-viewport">
+    <iframe src="https://olmoearth.allenai.org/embeddings?disableOsano=true#map=15.62/50.72531/7.08381&amp;s=zdY67DoJAFAV_hUx9QxZFFm_nd2wo1oX4QtA1khDCvxuh1fLMmWImBnQjvFDs8NybK8IdJZx9d2oQarTIhdGjRhiPaCmEAeXhLxHhFtBC6JffoxMRdc7Z1BSyM6nd5nklzqaZyf-AzK7A_JxfvarWxrYPvkVoUQ6x8YmP_burk8WTxKamZJ4_" title="OlmoEarth embeddings explorer" frameborder="0" allow="fullscreen" allowfullscreen></iframe>
+  </div>
+</div>
+
+<!-- Live page, requires an internet connection. Map view centred on Bonn. disableOsano=true hides the cookie banner; the terms dialog must be accepted once in the presenting browser. -->
+
+---
+section: geoguessr
+sectionTitle: GeoGuessr
 ---
 # Takeaways - Same city, different maps
 
