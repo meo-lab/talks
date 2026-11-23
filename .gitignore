@@ -8,3 +8,8 @@ tmp-course-info
 .vscode
 .DS_Store
 tmp-slidev-build
+
+# iPad slide editor: drafts, renders, job snapshots, built client
+.slide-editor/
+editor/client/dist/
+.slide-editor-templates.md

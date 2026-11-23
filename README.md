@@ -28,6 +28,12 @@ npm run export -- 20261202_DiesAcademicus   # PDF
 npm run build                        # all talks + index page -> dist/
 ```
 
+## iPad slide editor
+
+`npm run editor -- <talk>` starts a tablet drawing editor (Excalidraw over rendered slides)
+that turns annotations into source edits through Claude Code. Open the printed URL on the iPad
+(`http://marc-tower.local:3040/`). See [editor/README.md](editor/README.md).
+
 ## Adding a new talk
 
 1. `cp -r talks/20261202_DiesAcademicus talks/<YYYYMMDD_Name>` and edit `slides.md`
