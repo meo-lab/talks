@@ -68,13 +68,13 @@ class: course-intro
 section: act-1
 sectionTitle: Act I
 ---
-# Poppelsdorfer Allee
+# Poppelsdorfer Schloss
 
-<div class="placeholder-box">[PLACEHOLDER: photo of Poppelsdorfer Allee from street level]</div>
+<img class="street-photo" src="./figures/act1/poppelsdorfer-schloss.webp" alt="Street-level view of Poppelsdorfer Schloss in Bonn, seen across the cobblestone square at the end of Poppelsdorfer Allee" />
+
+<div class="intro-credit">Screenshot: Google Street View</div>
 
 <!--
-PLACEHOLDER – material still needed.
-
 Talking points: We all know this place. We know how it feels to walk here, we have memories of it and an intuition for it – the trees, the people, the light at different times of year. This intuition is a kind of knowledge we never wrote down.
 -->
 
