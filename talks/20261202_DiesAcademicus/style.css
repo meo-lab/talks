@@ -152,6 +152,6 @@
 
 /* Act I street-level photo */
 .course-intro .street-photo { display: block; width: 100%; height: 310px; object-fit: cover; border-radius: 6px; }
-.street-vs-above { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.street-vs-above { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .course-intro .street-vs-above img { display: block; width: 100%; height: 300px; object-fit: cover; border-radius: 6px; }
 .course-intro .street-vs-above figcaption { text-align: center; font-size: .8rem; font-weight: 700; color: var(--bonn-blue); }
