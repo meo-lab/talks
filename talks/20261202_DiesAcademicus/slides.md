@@ -782,3 +782,131 @@ sectionTitle: GeoGuessr
 <blockquote v-click class="blockquite1">
 We need to select or learn a suitable representation for the problem-at-hand.
 </blockquote>
+
+<!-- Timelapse GIF candidates (1984–2022), two per slide. To be integrated into the motivation section later. -->
+
+---
+class: course-intro
+section: motivation
+sectionTitle: Motivation
+---
+# Timelapse: Meandering rivers
+
+<div class="timelapse-pair">
+  <figure><img src="./figures/timelapse/iquitos.gif" alt="Landsat time series 1984–2022: Iquitos, Peru" /><figcaption>Iquitos, Peru</figcaption></figure>
+  <figure><img src="./figures/timelapse/kosi.gif" alt="Landsat time series 1984–2022: Kosi River, Bihar, India" /><figcaption>Kosi River, Bihar, India</figcaption></figure>
+</div>
+
+<div class="intro-credit">Google Earth Engine Timelapse · Landsat / Copernicus, 1984–2022 · earthengine.google.com/timelapse</div>
+
+---
+class: course-intro
+section: motivation
+sectionTitle: Motivation
+---
+# Timelapse: Urbanization
+
+<div class="timelapse-pair">
+  <figure><img src="./figures/timelapse/vegas.gif" alt="Landsat time series 1984–2022: Las Vegas, Nevada, USA" /><figcaption>Las Vegas, Nevada, USA</figcaption></figure>
+  <figure><img src="./figures/timelapse/dubai.gif" alt="Landsat time series 1984–2022: Coastal expansion, Dubai, UAE" /><figcaption>Coastal expansion, Dubai, UAE</figcaption></figure>
+</div>
+
+<div class="intro-credit">Google Earth Engine Timelapse · Landsat / Copernicus, 1984–2022 · earthengine.google.com/timelapse</div>
+
+---
+class: course-intro
+section: motivation
+sectionTitle: Motivation
+---
+# Timelapse: Urbanization
+
+<div class="timelapse-pair">
+  <figure><img src="./figures/timelapse/dalian.gif" alt="Landsat time series 1984–2022: Dalian, Liaoning, China" /><figcaption>Dalian, Liaoning, China</figcaption></figure>
+  <figure><img src="./figures/timelapse/myanmar.gif" alt="Landsat time series 1984–2022: Naypyitaw, Myanmar" /><figcaption>Naypyitaw, Myanmar</figcaption></figure>
+</div>
+
+<div class="intro-credit">Google Earth Engine Timelapse · Landsat / Copernicus, 1984–2022 · earthengine.google.com/timelapse</div>
+
+---
+class: course-intro
+section: motivation
+sectionTitle: Motivation
+---
+# Timelapse: Glacial retreat and a shrinking lake
+
+<div class="timelapse-pair">
+  <figure><img src="./figures/timelapse/columbia.gif" alt="Landsat time series 1984–2022: Columbia Glacier, Alaska, USA" /><figcaption>Columbia Glacier, Alaska, USA</figcaption></figure>
+  <figure><img src="./figures/timelapse/aral.gif" alt="Landsat time series 1984–2022: Aral Sea, Kazakhstan and Uzbekistan" /><figcaption>Aral Sea, Kazakhstan and Uzbekistan</figcaption></figure>
+</div>
+
+<div class="intro-credit">Google Earth Engine Timelapse · Landsat / Copernicus, 1984–2022 · earthengine.google.com/timelapse</div>
+
+---
+class: course-intro
+section: motivation
+sectionTitle: Motivation
+---
+# Timelapse: Deforestation
+
+<div class="timelapse-pair">
+  <figure><img src="./figures/timelapse/rondonia.gif" alt="Landsat time series 1984–2022: Rondônia, Brazil" /><figcaption>Rondônia, Brazil</figcaption></figure>
+  <figure><img src="./figures/timelapse/nuflo.gif" alt="Landsat time series 1984–2022: Ñuflo de Chávez, Bolivia" /><figcaption>Ñuflo de Chávez, Bolivia</figcaption></figure>
+</div>
+
+<div class="intro-credit">Google Earth Engine Timelapse · Landsat / Copernicus, 1984–2022 · earthengine.google.com/timelapse</div>
+
+---
+class: course-intro
+section: motivation
+sectionTitle: Motivation
+---
+# Timelapse: Deforestation
+
+<div class="timelapse-pair">
+  <figure><img src="./figures/timelapse/teles-pires.gif" alt="Landsat time series 1984–2022: Teles Pires River, Brazil" /><figcaption>Teles Pires River, Brazil</figcaption></figure>
+  <figure><img src="./figures/timelapse/toliara.gif" alt="Landsat time series 1984–2022: Toliara and Saint Augustin, Madagascar" /><figcaption>Toliara and Saint Augustin, Madagascar</figcaption></figure>
+</div>
+
+<div class="intro-credit">Google Earth Engine Timelapse · Landsat / Copernicus, 1984–2022 · earthengine.google.com/timelapse</div>
+
+---
+class: course-intro
+section: motivation
+sectionTitle: Motivation
+---
+# Timelapse: Irrigation and bushfires
+
+<div class="timelapse-pair">
+  <figure><img src="./figures/timelapse/saudi.gif" alt="Landsat time series 1984–2022: Irrigation, Saudi Arabia" /><figcaption>Irrigation, Saudi Arabia</figcaption></figure>
+  <figure><img src="./figures/timelapse/yellabinna.gif" alt="Landsat time series 1984–2022: Bushfires, Yellabinna, South Australia" /><figcaption>Bushfires, Yellabinna, South Australia</figcaption></figure>
+</div>
+
+<div class="intro-credit">Google Earth Engine Timelapse · Landsat / Copernicus, 1984–2022 · earthengine.google.com/timelapse</div>
+
+---
+class: course-intro
+section: motivation
+sectionTitle: Motivation
+---
+# Timelapse: Mining
+
+<div class="timelapse-pair">
+  <figure><img src="./figures/timelapse/ft-mcmurray.gif" alt="Landsat time series 1984–2022: Oil sands, Alberta, Canada" /><figcaption>Oil sands, Alberta, Canada</figcaption></figure>
+  <figure><img src="./figures/timelapse/chile.gif" alt="Landsat time series 1984–2022: Copper mine, Chuquicamata, Chile" /><figcaption>Copper mine, Chuquicamata, Chile</figcaption></figure>
+</div>
+
+<div class="intro-credit">Google Earth Engine Timelapse · Landsat / Copernicus, 1984–2022 · earthengine.google.com/timelapse</div>
+
+---
+class: course-intro
+section: motivation
+sectionTitle: Motivation
+---
+# Timelapse: Construction
+
+<div class="timelapse-pair">
+  <figure><img src="./figures/timelapse/schonefeld.gif" alt="Landsat time series 1984–2022: Berlin Brandenburg Airport, Germany" /><figcaption>Berlin Brandenburg Airport, Germany</figcaption></figure>
+  <figure><img src="./figures/timelapse/sf.gif" alt="Landsat time series 1984–2022: Bay Bridge, California, USA" /><figcaption>Bay Bridge, California, USA</figcaption></figure>
+</div>
+
+<div class="intro-credit">Google Earth Engine Timelapse · Landsat / Copernicus, 1984–2022 · earthengine.google.com/timelapse</div>

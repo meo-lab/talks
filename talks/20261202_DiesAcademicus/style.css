@@ -100,3 +100,9 @@
 .gap-decisions { position: relative; z-index: 1; color: var(--bonn-blue); font-size: 1rem; background: white; padding: 4px 0 4px 8px; text-align: center; }
 .course-intro .gap-message { margin-top: 24px; text-align: center; font-size: 1.15rem; }
 .gap-message strong { color: var(--bonn-blue); }
+
+/* Timelapse GIF candidate slides */
+.timelapse-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; justify-items: center; margin-top: 4px; }
+.timelapse-pair figure { margin: 0; }
+.timelapse-pair img { width: 300px; height: 300px; object-fit: cover; border-radius: 4px; box-shadow: 0 2px 8px rgba(0,0,0,.2); }
+.timelapse-pair figcaption { text-align: center; font-weight: 700; color: var(--bonn-blue); margin-top: 6px; font-size: .85rem; }
