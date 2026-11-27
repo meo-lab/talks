@@ -85,10 +85,15 @@ sectionTitle: Act I
 ---
 # The same world from above
 
-<div class="placeholder-box">[PLACEHOLDER: photo looking out of an airplane window over a landscape]</div>
+<div class="street-vs-above">
+  <figure><img src="./figures/act1/poppelsdorfer-schloss.webp" alt="Poppelsdorfer Schloss seen from street level" /><figcaption>From the street</figcaption></figure>
+  <figure><img src="./figures/act1/poppelsdorfer-schloss-3d.webp" alt="Poppelsdorfer Schloss and its gardens seen at an oblique angle from above, Google Earth 3D city model" /><figcaption>From above</figcaption></figure>
+</div>
+
+<div class="intro-credit">Screenshots: Google Street View (left) · Google Earth 3D city model (right)</div>
 
 <!--
-PLACEHOLDER – material still needed.
+Same place as the previous slide, now seen from above (Google Earth 3D city model rather than a real airplane photo).
 
 Talking points: Looking out of the airplane window we see the same world from above. Fields, forests, rivers and cities become patterns. We recognise much of it, but we lose the details we know from the street.
 -->
