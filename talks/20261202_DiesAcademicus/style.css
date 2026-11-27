@@ -106,3 +106,46 @@
 .timelapse-pair figure { margin: 0; }
 .timelapse-pair img { width: 300px; height: 300px; object-fit: cover; border-radius: 4px; box-shadow: 0 2px 8px rgba(0,0,0,.2); }
 .timelapse-pair figcaption { text-align: center; font-weight: 700; color: var(--bonn-blue); margin-top: 6px; font-size: .85rem; }
+
+/* ---- Five-act structure (Dies Academicus) ---- */
+.bonn-section-content > h1:first-child .act-label { display: block; margin-bottom: .45em; font-size: .42em; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; opacity: .85; }
+.bonn-section-content > .act-logline { grid-row: 1; align-self: center; margin: 0 120px 0 64px; color: var(--bonn-text); font-size: 1.35rem; font-weight: 500; line-height: 1.4; }
+
+/* Placeholders for material still to be added */
+.placeholder-box { display: flex; align-items: center; justify-content: center; min-height: 300px; padding: 24px 32px; border: 3px dashed var(--bonn-yellow); border-radius: 10px; background: #fffbe6; color: #6b5800; font-size: 1.05rem; font-weight: 600; line-height: 1.4; text-align: center; }
+.placeholder-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.placeholder-pair .placeholder-box { min-height: 280px; font-size: .95rem; }
+.placeholder-box-sm { min-height: 0; height: 230px; font-size: .8rem; }
+
+/* Cast */
+.cast-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 56px 40px; margin-top: 56px; }
+.cast-member { display: grid; grid-template-columns: 96px 1fr; grid-template-rows: auto auto; column-gap: 16px; align-items: center; }
+.cast-member > .cast-icon, .cast-member > .cast-photo { grid-row: 1 / 3; width: 96px; height: 96px; border-radius: 50%; }
+.cast-member > .cast-icon { display: flex; align-items: center; justify-content: center; background: var(--bonn-blue); color: #fff; font-size: 2.8rem; }
+.course-intro .cast-member > .cast-photo { object-fit: cover; border: 2px solid var(--bonn-rule); }
+.cast-member > strong { align-self: end; color: var(--bonn-blue); font-size: 1.25rem; line-height: 1.2; }
+.cast-member > span { align-self: start; color: var(--bonn-muted); font-size: 1rem; }
+
+/* And many more… */
+.many-more { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; align-items: start; }
+.many-more img { width: 100%; height: 250px; object-fit: contain; }
+.course-intro .many-more figcaption { font-size: .72rem; font-weight: 700; color: var(--bonn-blue); text-align: center; }
+.many-more figcaption span { font-weight: 500; color: var(--bonn-muted); }
+
+/* Turning point */
+.turning-point { display: grid; grid-template-columns: 1fr 90px 1fr; align-items: center; gap: 24px; margin-top: 40px; }
+.turning-col { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.turning-icon { font-size: 4.5rem; color: var(--bonn-blue); }
+.bonn-content .turning-col p { margin-top: 18px; font-size: 1.25rem; line-height: 1.45; }
+.turning-arrow { height: 0; border-top: 4px solid var(--bonn-yellow); position: relative; }
+.turning-arrow::after { content: ""; position: absolute; right: -2px; top: -12px; border: 10px solid transparent; border-left: 16px solid var(--bonn-yellow); }
+
+/* Condensed SatCLIP slides */
+.condensed-figure { display: flex; justify-content: center; }
+.condensed-figure img { width: 100%; max-height: 270px; object-fit: contain; }
+.bonn-content .condensed-text { max-width: 780px; margin: 18px auto 0; text-align: center; font-size: 1.05rem; line-height: 1.45; }
+
+/* The field is moving */
+.field-moving { display: grid; grid-template-columns: 1.2fr 1fr; gap: 32px; align-items: center; }
+.field-moving img { width: 100%; max-height: 260px; object-fit: contain; }
+.course-intro .field-moving figcaption { text-align: center; font-weight: 700; color: var(--bonn-blue); font-size: .75rem; }

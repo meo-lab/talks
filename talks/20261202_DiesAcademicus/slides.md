@@ -32,36 +32,89 @@ Begrüßung. Kurzer Ausblick: Satelliten beobachten die Erde, KI lernt daraus ei
 
 ---
 class: course-intro
-section: motivation
-sectionTitle: Motivation
-hide: true
 ---
+# The Cast
 
-# Title und Abstract - Guiding
+<div class="cast-grid">
+  <div class="cast-member"><div class="cast-icon"><carbon-location /></div><strong>The Place</strong><span>Poppelsdorfer Allee, Bonn</span></div>
+  <div class="cast-member"><img class="cast-photo" src="./figures/sentinel2-satellite.jpg" alt="The Sentinel-2 satellite" /><strong>The Satellite</strong><span>Sentinel-2</span></div>
+  <div class="cast-member"><div class="cast-icon"><carbon-data-base /></div><strong>The Mountain of Data</strong><span>petabytes of images</span></div>
+  <div class="cast-member"><div class="cast-icon"><carbon-machine-learning-model /></div><strong>The Neural Network</strong><span>learns from examples</span></div>
+  <div class="cast-member"><img class="cast-photo" src="./figures/rainbolt-poster.jpg" alt="Trevor Rainbolt" style="object-position: 50% 90%;" /><strong>Trevor Rainbolt</strong><span>guest star</span></div>
+  <div class="cast-member"><div class="cast-icon"><carbon-user-multiple /></div><strong>You</strong><span>the audience</span></div>
+</div>
 
-Titel: Wie KI durch GeoGuessr-Spielen die Welt verstehen lernt
- 
-Abstract: In diesem Vortrag entdecken wir, wie Satelliten und andere Sensoren unsere Erde beobachten und wie künstliche Intelligenz aus diesen Daten erstaunliche Informationen gewinnen kann. Ähnlich wie beim Spiel GeoGuessr lernt KI, Muster, Formen und Landschaften zu erkennen und daraus eine Art mentale Weltkarte zu entwickeln. Wir zeigen, wie solche Weltkarten entstehen, welche verborgenen Zusammenhänge sie sichtbar machen und wie sie uns helfen können, unseren Planeten besser zu verstehen.
+<!--
+Light opening: tonight's talk is a small play in five acts. Introduce the cast in one breath each.
+The Place: a street everyone in Bonn knows. The Satellite: Sentinel-2, watching the whole planet. The Mountain of Data: what the satellite produces. The Neural Network: the student that has to learn from it. Trevor Rainbolt: a guest star from the world of games. And you, the audience – you will be asked to play along later.
+-->
 
 ---
 layout: bonn-section
 sectionColor: "#00457c"
-section: motivation
-sectionTitle: Motivation
+section: act-1
+sectionTitle: Act I
 ---
+# <span class="act-label">Act I</span> The Place
 
-# Motivation and Setup
-
-<img class="bonn-section-image-sm" src="./figures/course-introduction/image33.gif" alt="The rotating Earth" />
+<p class="act-logline">Everyone knows a place.<br />Few see how it changes.</p>
 
 <!--
-Block 1: our planet is dynamic, we have to take long-term decisions, we have enormous amounts of data, and we need AI to make use of it.
+Act I: from everyday experience to the view from above, and from a single moment to decades.
 -->
 
 ---
 class: course-intro
-section: motivation
-sectionTitle: Motivation
+section: act-1
+sectionTitle: Act I
+---
+# Poppelsdorfer Allee
+
+<div class="placeholder-box">[PLACEHOLDER: photo of Poppelsdorfer Allee from street level]</div>
+
+<!--
+PLACEHOLDER – material still needed.
+
+Talking points: We all know this place. We know how it feels to walk here, we have memories of it and an intuition for it – the trees, the people, the light at different times of year. This intuition is a kind of knowledge we never wrote down.
+-->
+
+---
+class: course-intro
+section: act-1
+sectionTitle: Act I
+---
+# The same world from above
+
+<div class="placeholder-box">[PLACEHOLDER: photo looking out of an airplane window over a landscape]</div>
+
+<!--
+PLACEHOLDER – material still needed.
+
+Talking points: Looking out of the airplane window we see the same world from above. Fields, forests, rivers and cities become patterns. We recognise much of it, but we lose the details we know from the street.
+-->
+
+---
+class: course-intro
+section: act-1
+sectionTitle: Act I
+---
+# Our view is local – in space and in time
+
+<div class="placeholder-pair">
+  <div class="placeholder-box">[PLACEHOLDER: illustration: local in space – what we see from where we stand]</div>
+  <div class="placeholder-box">[PLACEHOLDER: illustration: local in time – what we see within one lifetime]</div>
+</div>
+
+<!--
+PLACEHOLDER – material still needed.
+
+Talking points: Our own view is local, both in space and in time. We see the street we are standing in, and we see it today. Large, slow processes – a river shifting its course, a city growing, a forest disappearing – are invisible from where we stand and hard to grasp individually. To see them, we have to zoom out in space and in time.
+-->
+
+---
+class: course-intro
+section: act-1
+sectionTitle: Act I
 ---
 # Google Earth Engine Timelapse
 
@@ -80,8 +133,64 @@ Live page, requires an internet connection. Iframe is rendered at desktop size (
 
 ---
 class: course-intro
-section: motivation
-sectionTitle: Motivation
+section: act-1
+sectionTitle: Act I
+---
+# Timelapse: Meandering rivers
+
+<div class="timelapse-pair">
+  <figure><img src="./figures/timelapse/iquitos.gif" alt="Landsat time series 1984–2022: Iquitos, Peru" /><figcaption>Iquitos, Peru</figcaption></figure>
+  <figure><img src="./figures/timelapse/kosi.gif" alt="Landsat time series 1984–2022: Kosi River, Bihar, India" /><figcaption>Kosi River, Bihar, India</figcaption></figure>
+</div>
+
+<div class="intro-credit">Google Earth Engine Timelapse · Landsat / Copernicus, 1984–2022 · earthengine.google.com/timelapse</div>
+
+---
+class: course-intro
+section: act-1
+sectionTitle: Act I
+---
+# Timelapse: Urbanization
+
+<div class="timelapse-pair">
+  <figure><img src="./figures/timelapse/vegas.gif" alt="Landsat time series 1984–2022: Las Vegas, Nevada, USA" /><figcaption>Las Vegas, Nevada, USA</figcaption></figure>
+  <figure><img src="./figures/timelapse/dubai.gif" alt="Landsat time series 1984–2022: Coastal expansion, Dubai, UAE" /><figcaption>Coastal expansion, Dubai, UAE</figcaption></figure>
+</div>
+
+<div class="intro-credit">Google Earth Engine Timelapse · Landsat / Copernicus, 1984–2022 · earthengine.google.com/timelapse</div>
+
+---
+class: course-intro
+section: act-1
+sectionTitle: Act I
+---
+# Timelapse: Glacial retreat and a shrinking lake
+
+<div class="timelapse-pair">
+  <figure><img src="./figures/timelapse/columbia.gif" alt="Landsat time series 1984–2022: Columbia Glacier, Alaska, USA" /><figcaption>Columbia Glacier, Alaska, USA</figcaption></figure>
+  <figure><img src="./figures/timelapse/aral.gif" alt="Landsat time series 1984–2022: Aral Sea, Kazakhstan and Uzbekistan" /><figcaption>Aral Sea, Kazakhstan and Uzbekistan</figcaption></figure>
+</div>
+
+<div class="intro-credit">Google Earth Engine Timelapse · Landsat / Copernicus, 1984–2022 · earthengine.google.com/timelapse</div>
+
+---
+class: course-intro
+section: act-1
+sectionTitle: Act I
+---
+# Timelapse: Deforestation
+
+<div class="timelapse-pair">
+  <figure><img src="./figures/timelapse/rondonia.gif" alt="Landsat time series 1984–2022: Rondônia, Brazil" /><figcaption>Rondônia, Brazil</figcaption></figure>
+  <figure><img src="./figures/timelapse/nuflo.gif" alt="Landsat time series 1984–2022: Ñuflo de Chávez, Bolivia" /><figcaption>Ñuflo de Chávez, Bolivia</figcaption></figure>
+</div>
+
+<div class="intro-credit">Google Earth Engine Timelapse · Landsat / Copernicus, 1984–2022 · earthengine.google.com/timelapse</div>
+
+---
+class: course-intro
+section: act-1
+sectionTitle: Act I
 ---
 # The Earth faces global challenges
 
@@ -91,7 +200,7 @@ sectionTitle: Motivation
   <figure><img src="./figures/course-introduction/image4.gif" alt="Animated satellite time series of deforestation" /><figcaption>Deforestation</figcaption></figure>
 </div>
 
-<div class="intro-message"><strong>We need to analyze geodata at large scale</strong><br />to inform policies on biodiversity, food security, human health, and livelihoods.</div>
+<div class="intro-message"><strong>We need large-scale measurements of our environment</strong><br />tied to locations and coordinates.</div>
 
 <div class="intro-credit">Images: Google Earth Engine Time Series Gallery · Adapted from the Open Earth Monitor talk, October 2026.</div>
 
@@ -104,13 +213,43 @@ Click: Deforestation without limits leads to biodiversity loss and the collapse 
 
 Click: We need to analyze geodata at large scale to make informed decisions early, on the right policies that impact biodiversity, food security, human health and livelihoods.
 
+End of Act I: we need large-scale measurements of our environment, tied to locations and coordinates. (Previous on-slide message: "We need to analyze geodata at large scale – to inform policies on biodiversity, food security, human health, and livelihoods.")
+
 Source: DETECT_Land_and_Climate_Seminar.pptx, slide 3 (notes); why_need_representations.pptx, slide 1. Original GIFs retained.
 -->
 
 ---
+layout: bonn-section
+sectionColor: "#2f7d32"
+section: act-2
+sectionTitle: Act II
+---
+# <span class="act-label">Act II</span> The Data
+
+<p class="act-logline">A satellite that never stops looking –<br />and a mountain of data.</p>
+
+<!--
+Act II: meet the satellite and the scale of the data it produces.
+-->
+
+---
 class: course-intro
-section: motivation
-sectionTitle: Motivation
+section: act-2
+sectionTitle: Act II
+---
+# ESA's Sentinel-2 Constellation
+
+<div class="intro-sentinel2">
+  <video controls muted loop playsinline preload="metadata"><source src="./figures/Sentinel-2.mp4" type="video/mp4" /></video>
+  <figure><img src="./figures/sentinel2-satellite.jpg" alt="The Sentinel-2 satellite" /></figure>
+</div>
+
+<div class="intro-credit">Video and image: European Space Agency / Copernicus.</div>
+
+---
+class: course-intro
+section: act-2
+sectionTitle: Act II
 ---
 # Observing the Earth at unprecedented scales
 
@@ -125,22 +264,8 @@ sectionTitle: Motivation
 
 ---
 class: course-intro
-section: motivation
-sectionTitle: Motivation
----
-# ESA's Sentinel-2 Constellation
-
-<div class="intro-sentinel2">
-  <video controls muted loop playsinline preload="metadata"><source src="./figures/Sentinel-2.mp4" type="video/mp4" /></video>
-  <figure><img src="./figures/sentinel2-satellite.jpg" alt="The Sentinel-2 satellite" /></figure>
-</div>
-
-<div class="intro-credit">Video and image: European Space Agency / Copernicus.</div>
-
----
-class: course-intro
-section: motivation
-sectionTitle: Motivation
+section: act-2
+sectionTitle: Act II
 ---
 # 4 PB per year = 2,000 laptops
 
@@ -154,8 +279,8 @@ sectionTitle: Motivation
 
 ---
 class: course-intro
-section: motivation
-sectionTitle: Motivation
+section: act-2
+sectionTitle: Act II
 ---
 # One day of Sentinel-2 = months of movies
 
@@ -181,8 +306,55 @@ sectionTitle: Motivation
 
 ---
 class: course-intro
-section: motivation
-sectionTitle: Motivation
+section: act-2
+sectionTitle: Act II
+---
+# Finding the needle in the haystack
+
+<div class="placeholder-box">[PLACEHOLDER: screen recording or screenshot: selecting one specific satellite image out of the archive on a laptop]</div>
+
+<!--
+PLACEHOLDER – material still needed.
+
+Talking points: This mountain of data is not just stored somewhere. Our infrastructure lets us pick exactly the image we need – one place, one day – out of petabytes, in seconds, on a laptop. Finding the needle in the haystack is solved. Understanding the haystack is not.
+-->
+
+---
+layout: bonn-section
+sectionColor: "#5f625f"
+section: act-3
+sectionTitle: Act III
+---
+# <span class="act-label">Act III</span> The Limit
+
+<p class="act-logline">More data than<br />we can understand.</p>
+
+<!--
+Act III: the climax. We have the data, but turning it into understanding is the hard part.
+-->
+
+---
+class: course-intro
+section: act-3
+sectionTitle: Act III
+---
+# Raw data is messy
+
+<div class="placeholder-pair">
+  <div class="placeholder-box">[PLACEHOLDER: raw satellite scene (e.g. Sentinel-2 over Bonn), unprocessed]</div>
+  <div class="placeholder-box">[PLACEHOLDER: the same area as an interpretable map (e.g. land cover)]</div>
+</div>
+
+<!--
+PLACEHOLDER – material still needed.
+
+Talking points: Raw data is messy – clouds, shadows, many spectral bands, numbers instead of meaning. On the left the raw scene, on the right a map a person can read. Getting from one to the other at the scale of the planet is why we need machine learning: to turn data into understanding.
+-->
+
+---
+class: course-intro
+section: act-3
+sectionTitle: Act III
 ---
 # We need effective representations of heterogeneous geodata
 
@@ -199,8 +371,8 @@ sectionTitle: Motivation
 
 ---
 class: course-intro
-section: motivation
-sectionTitle: Motivation
+section: act-3
+sectionTitle: Act III
 ---
 # Finding meteorites in Antarctic blue ice
 
@@ -214,24 +386,8 @@ sectionTitle: Motivation
 
 ---
 class: course-intro
-section: motivation
-sectionTitle: Motivation
----
-# Pollution monitoring
-
-<div class="intro-two-images">
-  <figure><img src="./figures/course-introduction/image7.png" alt="Plastic litter at Cuttings Beach, Durban" /><figcaption>Cuttings Beach, Durban, South Africa<br />Image: Lisa Guastella</figcaption></figure>
-  <figure><img src="./figures/course-introduction/image8.png" alt="Examples of entangled plastics and free-floating plastics among water hyacinths" /></figure>
-</div>
-<div class="intro-person"><img src="./figures/course-introduction/image9.png" alt="Giel Hagenbeek" /><span>Giel Hagenbeek · Wageningen University &amp; Research</span></div>
-<div class="intro-credit">Hagenbeek, G. W., van Emmerik, et al., including Rußwurm, M. (2026). Exploring transferability of plastic-water hyacinth interaction and detection in rivers. <em>iScience</em>, 29(6).</div>
-
-<!-- Source: why_need_representations.pptx, slide 3. -->
-
----
-class: course-intro
-section: motivation
-sectionTitle: Motivation
+section: act-3
+sectionTitle: Act III
 ---
 # Detecting litter in open waters
 
@@ -245,49 +401,8 @@ sectionTitle: Motivation
 
 ---
 class: course-intro
-section: motivation
-sectionTitle: Motivation
----
-# Tracking litter patches across sensors
-
-<div class="intro-person intro-person-right"><img src="./figures/course-introduction/image17.png" alt="Gabrielė Tijūnaitytė" /><span>Gabrielė Tijūnaitytė · Wageningen, Bonn</span></div>
-<div class="intro-tracking"><img src="./figures/course-introduction/image16.png" alt="Marine litter patches observed in overlapping satellite acquisitions" /><img src="./figures/course-introduction/image15.png" alt="Dual-encoder model for matching patches across sensors" /></div>
-<div class="intro-credit">Tijūnaitytė, G., Dalsasso, E., &amp; Rußwurm, M. (2026). Cross-Sensor Matching of Marine Litter Patches in Satellite Double Acquisitions. ECCV Marine Vision Workshop (MaVi).</div>
-
-<!-- Source: why_need_representations.pptx, slide 6. -->
-
----
-class: course-intro
-section: motivation
-sectionTitle: Motivation
----
-# Text-based image retrieval on camera traps
-
-<div class="intro-retrieval">
-  <div><p>Trained on the Snapshot Serengeti camera-trap dataset (Swanson et al., 2015) with more than <strong>seven million images</strong>.</p><div class="intro-person"><img src="./figures/course-introduction/image19.jpg" alt="Valentin Gabeff" /><span>Valentin Gabeff · EPFL</span></div></div>
-  <img src="./figures/course-introduction/image18.png" alt="WildCLIP models connect camera-trap images with text descriptions for retrieval" />
-</div>
-<div class="intro-credit">Gabeff, V., Rußwurm, M., Tuia, D., &amp; Mathis, A. (2024). WildCLIP: Scene and animal attribute retrieval from camera trap data with domain-adapted vision-language models. <em>International Journal of Computer Vision</em>, 132(9), 3770–3786.</div>
-
-<!-- Source: why_need_representations.pptx, slide 7. -->
-
----
-class: course-intro
-section: motivation
-sectionTitle: Motivation
----
-# Tree species classification
-
-<div class="intro-person intro-person-right"><img src="./figures/course-introduction/image21.jpeg" alt="Takayuki Ishikawa" /><span>Takayuki Ishikawa · WUR MSc student</span></div>
-<div class="intro-trees"><img src="./figures/course-introduction/tree-species-chart.svg" alt="Comparison of tree-species classification results using deep embeddings" /><img src="./figures/course-introduction/image22.png" alt="Detailed tree-species map of a forest region" /><img src="./figures/course-introduction/image20.png" alt="Dutch Forest Inventory locations and the detailed study region" /></div>
-<div class="intro-credit">Ishikawa, T., Bonannella, C., Lerink, B. J. W., &amp; Rußwurm, M. (2026). Assessing the effectiveness of deep embeddings for tree species classification in the Dutch Forest Inventory. <em>Science of Remote Sensing</em>, 14, 100498. <a href="https://doi.org/10.1016/j.srs.2026.100498">doi:10.1016/j.srs.2026.100498</a></div>
-
-<!-- Source: why_need_representations.pptx, slide 8. Source chart recovered from the PDF embedded in image23.emf and converted to SVG; original EMF also retained. -->
-
----
-class: course-intro
-section: motivation
-sectionTitle: Motivation
+section: act-3
+sectionTitle: Act III
 ---
 # Forest change in the Swiss Alps
 
@@ -303,8 +418,28 @@ sectionTitle: Motivation
 
 ---
 class: course-intro
-section: motivation
-sectionTitle: Motivation
+section: act-3
+sectionTitle: Act III
+---
+# And many more…
+
+<div class="many-more">
+  <figure><img src="./figures/course-introduction/image8.png" alt="Entangled plastics and free-floating plastics among water hyacinths" /><figcaption>Pollution monitoring<br /><span>Giel Hagenbeek · WUR</span></figcaption></figure>
+  <figure><img src="./figures/course-introduction/image16.png" alt="Marine litter patches observed in overlapping satellite acquisitions" /><figcaption>Tracking litter patches across sensors<br /><span>Gabrielė Tijūnaitytė · Wageningen, Bonn</span></figcaption></figure>
+  <figure><img src="./figures/course-introduction/image18.png" alt="WildCLIP models connect camera-trap images with text descriptions" /><figcaption>Text-based image retrieval on camera traps<br /><span>Valentin Gabeff · EPFL</span></figcaption></figure>
+  <figure><img src="./figures/course-introduction/image22.png" alt="Detailed tree-species map of a forest region" /><figcaption>Tree species classification<br /><span>Takayuki Ishikawa · WUR</span></figcaption></figure>
+</div>
+
+<div class="intro-credit">Hagenbeek et al. (2026), <em>iScience</em> 29(6) · Tijūnaitytė, Dalsasso &amp; Rußwurm (2026), ECCV MaVi Workshop · Gabeff et al. (2024), <em>IJCV</em> 132(9) · Ishikawa et al. (2026), <em>Science of Remote Sensing</em> 14. Full slides in the appendix.</div>
+
+<!--
+Each of these is a project of its own, each with its own specialised model: plastic in rivers, litter patches seen by two satellites, animals in camera-trap images, tree species in the Dutch forest inventory. The original slides are in the hidden appendix.
+-->
+
+---
+class: course-intro
+section: act-3
+sectionTitle: Act III
 ---
 # We need models to make informed decisions
 
@@ -340,25 +475,55 @@ Source: DETECT_Land_and_Climate_Seminar.pptx, slide 13 (notes lightly edited). I
 -->
 
 ---
-layout: bonn-section
-sectionColor: "#2f7d32"
-section: foundation-models
-sectionTitle: Foundation Models
+class: course-intro
+section: act-3
+sectionTitle: Act III
 ---
+# There is no ChatGPT for our planet – yet.
 
-# Geospatial Foundation Models
-
-<img class="bonn-section-image-sm" src="./figures/mmearth.png" alt="Geospatial foundation model overview" />
+<div class="turning-point">
+  <div class="turning-col"><carbon-chat class="turning-icon" /><p>Language models learned the <strong>human world</strong><br />by reading text.</p></div>
+  <div class="turning-arrow" aria-hidden="true"></div>
+  <div class="turning-col"><carbon-earth class="turning-icon" /><p>Technologically, it should be possible to build models<br />that <strong>understand the Earth</strong>.</p></div>
+</div>
 
 <!--
-TODO Block 2 (to be discussed): no ChatGPT/Claude-style breakthrough in geospatial AI yet, even though we need it. Candidate slides: PANGAEA benchmark, agriculture 3:3 example, "Hot take: why do foundation models fail?" (DETECT/Barcelona decks), plus the mmearth / AlphaEarth slides currently further down.
+Turning point of the play.
+Language models such as ChatGPT learned an enormous amount about the human world simply by reading text. For our planet, no such model exists yet – the specialised models of the last slides still win. But technologically it should be possible to build models that understand the Earth in the same way. How would such a model learn? That is the question of Act IV.
 -->
 
 ---
 layout: bonn-section
 sectionColor: "#ff7900"
-section: geoguessr
-sectionTitle: GeoGuessr
+section: act-4
+sectionTitle: Act IV
+---
+# <span class="act-label">Act IV</span> The Game
+
+<p class="act-logline">What a game can teach<br />a machine about the world.</p>
+
+<!--
+Act IV: the solution comes from an unexpected place – a game.
+-->
+
+---
+class: course-intro
+section: act-4
+sectionTitle: Act IV
+---
+# Play less Minecraft, more GeoGuessr
+
+<div class="placeholder-box">[PLACEHOLDER: playful image: Minecraft vs. GeoGuessr side by side]</div>
+
+<!--
+PLACEHOLDER – material still needed.
+
+Talking points: A playful bridge. Many of us know Minecraft – building worlds block by block. My suggestion tonight: play less Minecraft, more GeoGuessr. In GeoGuessr you are dropped somewhere on Earth and have to guess where you are. It turns out this is a very good way to learn about the world.
+-->
+
+---
+section: act-4
+sectionTitle: Act IV
 ---
 # Is GeoGuessr the Solution?
 
@@ -381,8 +546,8 @@ sectionTitle: GeoGuessr
 </div>
 
 ---
-section: geoguessr
-sectionTitle: GeoGuessr
+section: act-4
+sectionTitle: Act IV
 ---
 # GeoGuessR
 
@@ -403,8 +568,8 @@ sectionTitle: GeoGuessr
 </div>
 
 ---
-section: geoguessr
-sectionTitle: GeoGuessr
+section: act-4
+sectionTitle: Act IV
 ---
 # Geolocalization is a Strong Objective
 
@@ -444,22 +609,8 @@ sectionTitle: GeoGuessr
 </div>
 
 ---
-section: geoguessr
-sectionTitle: GeoGuessr
----
-# Geolocalization to Learn a Mental Map
-
-<div class="mt-5 flex justify-center">
-  <img
-    src="./figures/geolocalization1.svg"
-    class="h-[370px] w-full object-contain rounded-xl"
-    alt="Geolocalization overview"
-  />
-</div>
-
----
-section: geoguessr
-sectionTitle: GeoGuessr
+section: act-4
+sectionTitle: Act IV
 ---
 # Mental Representation of a Place
 
@@ -490,9 +641,13 @@ We feel mental representations as "intuitions" and "memories" of things/places.
   </a>
 </div>
 
+<!--
+Callback to Act I: think back to Poppelsdorfer Allee. You did not need a map or coordinates to know how it feels there – that intuition is your mental representation of the place.
+-->
+
 ---
-section: geoguessr
-sectionTitle: GeoGuessr
+section: act-4
+sectionTitle: Act IV
 ---
 # History: When was this city founded?
 
@@ -544,8 +699,8 @@ sectionTitle: GeoGuessr
 </div>
 
 ---
-section: geoguessr
-sectionTitle: GeoGuessr
+section: act-4
+sectionTitle: Act IV
 ---
 # Biodiversity: Which Agricultural Landscape supports more Diverse Bird Populations?
 
@@ -591,8 +746,383 @@ sectionTitle: GeoGuessr
 </div>
 
 ---
+class: course-intro
+section: act-4
+sectionTitle: Act IV
+---
+# Teaching a neural network to play GeoGuessr
+
+<div class="condensed-figure">
+  <img src="./figures/satclip-training.png" alt="Satellite image patches and their coordinates are encoded by an image encoder and a location encoder, and the network learns which image belongs to which location" />
+</div>
+
+<p class="condensed-text">Together with <strong>Microsoft Research</strong>, we let a neural network play GeoGuessr with satellite images: which image belongs to which place on Earth?</p>
+
+<div class="slide-citation">
+  <a href="https://arxiv.org/abs/2311.17179" target="_blank" rel="noopener noreferrer">
+    Klemmer, K., Rolf, E., Robinson, C., Mackey, L., &amp; Rußwurm, M. (2025). SatCLIP: Global, general-purpose location embeddings with satellite imagery. <em>AAAI 2025</em>.
+  </a>
+</div>
+
+<!--
+Condensed from the slides "Geolocalization to Learn a Mental Map", "Geolocalization as Retrieval Problem", "Learning a Map Representation" and the SatCLIP slides (all in the hidden appendix).
+In a collaboration with Microsoft we emulate playing GeoGuessr: the network sees satellite images from around the globe and has to match each image to its location. One part of the network looks at the image, another part looks at the coordinates, and both have to agree.
+-->
+
+---
+class: course-intro
+section: act-4
+sectionTitle: Act IV
+---
+# A mental map of what makes a place unique
+
+<div class="condensed-figure">
+  <img src="./figures/satclip-encoder.png" alt="The SatCLIP location encoder maps coordinates to embeddings; embedding similarity is visualised as a map of the Earth" />
+</div>
+
+<p class="condensed-text">The goal is not to pinpoint locations precisely. The network stores <strong>what makes each place unique</strong> as an implicit neural representation – a mental map of the planet.</p>
+
+<div class="slide-citation">
+  <a href="https://arxiv.org/abs/2311.17179" target="_blank" rel="noopener noreferrer">
+    Klemmer, K., Rolf, E., Robinson, C., Mackey, L., &amp; Rußwurm, M. (2025). SatCLIP: Global, general-purpose location embeddings with satellite imagery. <em>AAAI 2025</em>.
+  </a>
+</div>
+
+<!--
+The point of the game is not to win it. By learning to play, the network builds an internal map: for any coordinate it can tell us what is characteristic about that place. Places that are similar end up close together in this mental map, places that are different end up far apart – just like Trevor Rainbolt's mental map, but for the whole planet.
+-->
+
+---
+class: course-intro
+section: act-4
+sectionTitle: Act IV
+---
+# The field is moving
+
+<div class="field-moving">
+  <figure><img src="./figures/aef2.png" alt="AlphaEarth Foundations embedding field overview" /><figcaption>AlphaEarth Foundations (Google DeepMind)</figcaption></figure>
+  <figure><div class="placeholder-box placeholder-box-sm">[PLACEHOLDER: screenshot of the OlmoEarth embeddings explorer (olmoearth.allenai.org), e.g. centred on Bonn]</div><figcaption>OlmoEarth (Allen Institute for AI)</figcaption></figure>
+</div>
+
+<div class="slide-citation">
+  <a href="https://arxiv.org/abs/2507.22291" target="_blank" rel="noopener noreferrer">
+    Brown, C. F., Kazmierski, M. R., Pasquarella, V. J., Rucklidge, W. J., Samsikova, M., Zhang, C., ... &amp; Kohli, P. (2025). Alphaearth foundations: An embedding field model for accurate and efficient global mapping from sparse label data. <em>arXiv preprint arXiv:2507.22291</em>.
+  </a>
+</div>
+
+<!--
+Optional slide. Large organisations are now building such Earth models too. The live explorers (Alpha Earth Embedding Explorer, OlmoEarth Embeddings) are in the hidden appendix.
+PLACEHOLDER: OlmoEarth screenshot still needed.
+-->
+
+---
+layout: bonn-section
+sectionColor: "#00457c"
+section: act-5
+sectionTitle: Act V
+---
+# <span class="act-label">Act V</span> To Be Continued
+
+<p class="act-logline">What we are building now –<br />and how you can join.</p>
+
+<!--
+Act V: a look at what my group is doing right now.
+-->
+
+---
+class: course-intro
+section: act-5
+sectionTitle: Act V
+---
+# Neural Fields of the World
+
+<div class="placeholder-box">[PLACEHOLDER: screenshot or short demo of the Neural Fields of the World platform]</div>
+
+<!--
+PLACEHOLDER – material still needed.
+
+Talking points: Neural Fields of the World is the platform we just developed. Two weeks ago I was in St. Louis to work on it together with colleagues from the US. [Add: what the platform does, who it is for, one concrete example.]
+-->
+
+---
+class: course-intro
+section: act-5
+sectionTitle: Act V
+---
+# Let's build it together
+
+<div class="placeholder-pair">
+  <div class="placeholder-box">[PLACEHOLDER: hackathon name and logo]</div>
+  <div class="placeholder-box">[PLACEHOLDER: date, place and URL for registration]</div>
+</div>
+
+<!--
+PLACEHOLDER – material still needed.
+
+Talking points: We are organising a hackathon and inviting people from across Europe to build implicit neural representations of the Earth together. [Add: name, date, URL, who can take part.]
+-->
+
+---
+class: course-intro
+section: act-5
+sectionTitle: Act V
+---
+# Teaching AI a mental map of our planet
+
+<div class="grid grid-cols-3 gap-4 mt-5">
+  <img
+    src="./figures/mentalmap.jpeg"
+    class="w-full h-[220px] object-cover rounded-xl border"
+    alt="Mental map of Munich"
+  />
+  <img v-click
+    src="./figures/ubahnmunich.jpg"
+    class="w-full h-[220px] object-cover rounded-xl border"
+    alt="Munich U-Bahn map"
+  />
+  <img v-click
+    src="./figures/munich.png"
+    class="w-full h-[220px] object-cover rounded-xl border"
+    alt="Map of Munich"
+  />
+</div>
+
+<blockquote v-click class="blockquite1">
+To be continued – and you're invited.
+</blockquote>
+
+<!--
+Closing, adapted from "Takeaways – Same city, different maps" (original in the hidden appendix).
+The same city can be described by very different maps: a hand-drawn mental map, a subway map, a street map. Each one is useful for a different purpose. We are teaching AI to build its own mental map of our planet. The story is not finished – it is to be continued, and you are invited to be part of it.
+-->
+
+---
+layout: bonn-section
+sectionColor: "#5f625f"
+section: appendix
+sectionTitle: Appendix
+hide: true
+---
+# Appendix
+
+<!-- Hidden slides that were cut from the main storyline. Remove `hide: true` from a slide to bring it back. -->
+
+---
+class: course-intro
+section: motivation
+sectionTitle: Motivation
+hide: true
+---
+
+# Title und Abstract - Guiding
+
+Titel: Wie KI durch GeoGuessr-Spielen die Welt verstehen lernt
+ 
+Abstract: In diesem Vortrag entdecken wir, wie Satelliten und andere Sensoren unsere Erde beobachten und wie künstliche Intelligenz aus diesen Daten erstaunliche Informationen gewinnen kann. Ähnlich wie beim Spiel GeoGuessr lernt KI, Muster, Formen und Landschaften zu erkennen und daraus eine Art mentale Weltkarte zu entwickeln. Wir zeigen, wie solche Weltkarten entstehen, welche verborgenen Zusammenhänge sie sichtbar machen und wie sie uns helfen können, unseren Planeten besser zu verstehen.
+
+---
+layout: bonn-section
+sectionColor: "#00457c"
+section: motivation
+sectionTitle: Motivation
+hide: true
+---
+
+# Motivation and Setup
+
+<img class="bonn-section-image-sm" src="./figures/course-introduction/image33.gif" alt="The rotating Earth" />
+
+<!--
+Block 1: our planet is dynamic, we have to take long-term decisions, we have enormous amounts of data, and we need AI to make use of it.
+-->
+
+---
+section: motivation
+sectionTitle: Motivation
+hide: true
+---
+
+<div style="position: relative; width: 680px; height: 260px; margin: 90px auto 0;">
+  <svg width="680" height="260" style="position: absolute; inset: 0; pointer-events: none;">
+    <line x1="265" y1="122" x2="310" y2="92" stroke="var(--bonn-blue)" stroke-width="2" />
+  </svg>
+  <div style="position: absolute; left: 0; top: 0; width: 265px; height: 255px; border: 2px solid var(--bonn-blue); border-radius: 22px; background: #f5f7f9;"></div>
+  <div style="position: absolute; left: 310px; top: 37px; width: 370px; height: 92px; border: 2px solid var(--bonn-blue); border-radius: 18px; display: flex; align-items: center; padding: 0 26px; font-size: 1.5rem; font-weight: 600; color: var(--bonn-blue);">
+    Test slide – hello world
+  </div>
+</div>
+
+---
+layout: bonn-section
+sectionColor: "#2f7d32"
+section: foundation-models
+sectionTitle: Foundation Models
+hide: true
+---
+
+# Geospatial Foundation Models
+
+<img class="bonn-section-image-sm" src="./figures/mmearth.png" alt="Geospatial foundation model overview" />
+
+<!--
+TODO Block 2 (to be discussed): no ChatGPT/Claude-style breakthrough in geospatial AI yet, even though we need it. Candidate slides: PANGAEA benchmark, agriculture 3:3 example, "Hot take: why do foundation models fail?" (DETECT/Barcelona decks), plus the mmearth / AlphaEarth slides currently further down.
+-->
+
+---
+class: course-intro
+section: motivation
+sectionTitle: Motivation
+hide: true
+---
+# Timelapse: Urbanization
+
+<div class="timelapse-pair">
+  <figure><img src="./figures/timelapse/dalian.gif" alt="Landsat time series 1984–2022: Dalian, Liaoning, China" /><figcaption>Dalian, Liaoning, China</figcaption></figure>
+  <figure><img src="./figures/timelapse/myanmar.gif" alt="Landsat time series 1984–2022: Naypyitaw, Myanmar" /><figcaption>Naypyitaw, Myanmar</figcaption></figure>
+</div>
+
+<div class="intro-credit">Google Earth Engine Timelapse · Landsat / Copernicus, 1984–2022 · earthengine.google.com/timelapse</div>
+
+---
+class: course-intro
+section: motivation
+sectionTitle: Motivation
+hide: true
+---
+# Timelapse: Deforestation
+
+<div class="timelapse-pair">
+  <figure><img src="./figures/timelapse/teles-pires.gif" alt="Landsat time series 1984–2022: Teles Pires River, Brazil" /><figcaption>Teles Pires River, Brazil</figcaption></figure>
+  <figure><img src="./figures/timelapse/toliara.gif" alt="Landsat time series 1984–2022: Toliara and Saint Augustin, Madagascar" /><figcaption>Toliara and Saint Augustin, Madagascar</figcaption></figure>
+</div>
+
+<div class="intro-credit">Google Earth Engine Timelapse · Landsat / Copernicus, 1984–2022 · earthengine.google.com/timelapse</div>
+
+---
+class: course-intro
+section: motivation
+sectionTitle: Motivation
+hide: true
+---
+# Timelapse: Irrigation and bushfires
+
+<div class="timelapse-pair">
+  <figure><img src="./figures/timelapse/saudi.gif" alt="Landsat time series 1984–2022: Irrigation, Saudi Arabia" /><figcaption>Irrigation, Saudi Arabia</figcaption></figure>
+  <figure><img src="./figures/timelapse/yellabinna.gif" alt="Landsat time series 1984–2022: Bushfires, Yellabinna, South Australia" /><figcaption>Bushfires, Yellabinna, South Australia</figcaption></figure>
+</div>
+
+<div class="intro-credit">Google Earth Engine Timelapse · Landsat / Copernicus, 1984–2022 · earthengine.google.com/timelapse</div>
+
+---
+class: course-intro
+section: motivation
+sectionTitle: Motivation
+hide: true
+---
+# Timelapse: Mining
+
+<div class="timelapse-pair">
+  <figure><img src="./figures/timelapse/ft-mcmurray.gif" alt="Landsat time series 1984–2022: Oil sands, Alberta, Canada" /><figcaption>Oil sands, Alberta, Canada</figcaption></figure>
+  <figure><img src="./figures/timelapse/chile.gif" alt="Landsat time series 1984–2022: Copper mine, Chuquicamata, Chile" /><figcaption>Copper mine, Chuquicamata, Chile</figcaption></figure>
+</div>
+
+<div class="intro-credit">Google Earth Engine Timelapse · Landsat / Copernicus, 1984–2022 · earthengine.google.com/timelapse</div>
+
+---
+class: course-intro
+section: motivation
+sectionTitle: Motivation
+hide: true
+---
+# Timelapse: Construction
+
+<div class="timelapse-pair">
+  <figure><img src="./figures/timelapse/schonefeld.gif" alt="Landsat time series 1984–2022: Berlin Brandenburg Airport, Germany" /><figcaption>Berlin Brandenburg Airport, Germany</figcaption></figure>
+  <figure><img src="./figures/timelapse/sf.gif" alt="Landsat time series 1984–2022: Bay Bridge, California, USA" /><figcaption>Bay Bridge, California, USA</figcaption></figure>
+</div>
+
+<div class="intro-credit">Google Earth Engine Timelapse · Landsat / Copernicus, 1984–2022 · earthengine.google.com/timelapse</div>
+
+---
+class: course-intro
+section: motivation
+sectionTitle: Motivation
+hide: true
+---
+# Pollution monitoring
+
+<div class="intro-two-images">
+  <figure><img src="./figures/course-introduction/image7.png" alt="Plastic litter at Cuttings Beach, Durban" /><figcaption>Cuttings Beach, Durban, South Africa<br />Image: Lisa Guastella</figcaption></figure>
+  <figure><img src="./figures/course-introduction/image8.png" alt="Examples of entangled plastics and free-floating plastics among water hyacinths" /></figure>
+</div>
+<div class="intro-person"><img src="./figures/course-introduction/image9.png" alt="Giel Hagenbeek" /><span>Giel Hagenbeek · Wageningen University &amp; Research</span></div>
+<div class="intro-credit">Hagenbeek, G. W., van Emmerik, et al., including Rußwurm, M. (2026). Exploring transferability of plastic-water hyacinth interaction and detection in rivers. <em>iScience</em>, 29(6).</div>
+
+<!-- Source: why_need_representations.pptx, slide 3. -->
+
+---
+class: course-intro
+section: motivation
+sectionTitle: Motivation
+hide: true
+---
+# Tracking litter patches across sensors
+
+<div class="intro-person intro-person-right"><img src="./figures/course-introduction/image17.png" alt="Gabrielė Tijūnaitytė" /><span>Gabrielė Tijūnaitytė · Wageningen, Bonn</span></div>
+<div class="intro-tracking"><img src="./figures/course-introduction/image16.png" alt="Marine litter patches observed in overlapping satellite acquisitions" /><img src="./figures/course-introduction/image15.png" alt="Dual-encoder model for matching patches across sensors" /></div>
+<div class="intro-credit">Tijūnaitytė, G., Dalsasso, E., &amp; Rußwurm, M. (2026). Cross-Sensor Matching of Marine Litter Patches in Satellite Double Acquisitions. ECCV Marine Vision Workshop (MaVi).</div>
+
+<!-- Source: why_need_representations.pptx, slide 6. -->
+
+---
+class: course-intro
+section: motivation
+sectionTitle: Motivation
+hide: true
+---
+# Text-based image retrieval on camera traps
+
+<div class="intro-retrieval">
+  <div><p>Trained on the Snapshot Serengeti camera-trap dataset (Swanson et al., 2015) with more than <strong>seven million images</strong>.</p><div class="intro-person"><img src="./figures/course-introduction/image19.jpg" alt="Valentin Gabeff" /><span>Valentin Gabeff · EPFL</span></div></div>
+  <img src="./figures/course-introduction/image18.png" alt="WildCLIP models connect camera-trap images with text descriptions for retrieval" />
+</div>
+<div class="intro-credit">Gabeff, V., Rußwurm, M., Tuia, D., &amp; Mathis, A. (2024). WildCLIP: Scene and animal attribute retrieval from camera trap data with domain-adapted vision-language models. <em>International Journal of Computer Vision</em>, 132(9), 3770–3786.</div>
+
+<!-- Source: why_need_representations.pptx, slide 7. -->
+
+---
+class: course-intro
+section: motivation
+sectionTitle: Motivation
+hide: true
+---
+# Tree species classification
+
+<div class="intro-person intro-person-right"><img src="./figures/course-introduction/image21.jpeg" alt="Takayuki Ishikawa" /><span>Takayuki Ishikawa · WUR MSc student</span></div>
+<div class="intro-trees"><img src="./figures/course-introduction/tree-species-chart.svg" alt="Comparison of tree-species classification results using deep embeddings" /><img src="./figures/course-introduction/image22.png" alt="Detailed tree-species map of a forest region" /><img src="./figures/course-introduction/image20.png" alt="Dutch Forest Inventory locations and the detailed study region" /></div>
+<div class="intro-credit">Ishikawa, T., Bonannella, C., Lerink, B. J. W., &amp; Rußwurm, M. (2026). Assessing the effectiveness of deep embeddings for tree species classification in the Dutch Forest Inventory. <em>Science of Remote Sensing</em>, 14, 100498. <a href="https://doi.org/10.1016/j.srs.2026.100498">doi:10.1016/j.srs.2026.100498</a></div>
+
+<!-- Source: why_need_representations.pptx, slide 8. Source chart recovered from the PDF embedded in image23.emf and converted to SVG; original EMF also retained. -->
+
+---
 section: geoguessr
 sectionTitle: GeoGuessr
+hide: true
+---
+# Geolocalization to Learn a Mental Map
+
+<div class="mt-5 flex justify-center">
+  <img
+    src="./figures/geolocalization1.svg"
+    class="h-[370px] w-full object-contain rounded-xl"
+    alt="Geolocalization overview"
+  />
+</div>
+
+---
+section: geoguessr
+sectionTitle: GeoGuessr
+hide: true
 ---
 # Geolocalization as Retrieval Problem
 
@@ -607,6 +1137,7 @@ sectionTitle: GeoGuessr
 ---
 section: geoguessr
 sectionTitle: GeoGuessr
+hide: true
 ---
 # Learning a Map Representation
 
@@ -621,6 +1152,7 @@ sectionTitle: GeoGuessr
 ---
 section: geoguessr
 sectionTitle: GeoGuessr
+hide: true
 ---
 # SatCLIP: Learning What Makes a Place Unique
 
@@ -643,6 +1175,7 @@ sectionTitle: GeoGuessr
 ---
 section: geoguessr
 sectionTitle: GeoGuessr
+hide: true
 ---
 # SatCLIP: Learning What Makes a Place Unique
 
@@ -665,6 +1198,7 @@ sectionTitle: GeoGuessr
 ---
 section: geoguessr
 sectionTitle: GeoGuessr
+hide: true
 ---
 # Satellite Contrastive Location-Image Pre-training (SatCLIP)
 
@@ -679,6 +1213,7 @@ sectionTitle: GeoGuessr
 ---
 section: geoguessr
 sectionTitle: GeoGuessr
+hide: true
 ---
 # SatCLIP Encoder for Implicit Embeddings
 
@@ -693,6 +1228,7 @@ sectionTitle: GeoGuessr
 ---
 section: geoguessr
 sectionTitle: GeoGuessr
+hide: true
 ---
 # Geospatial Foundation Models
 
@@ -709,6 +1245,7 @@ sectionTitle: GeoGuessr
 ---
 section: geoguessr
 sectionTitle: GeoGuessr
+hide: true
 ---
 # Alpha Earth Embeddings
 
@@ -729,6 +1266,7 @@ sectionTitle: GeoGuessr
 ---
 section: geoguessr
 sectionTitle: GeoGuessr
+hide: true
 ---
 # Alpha Earth Embedding Explorer
 
@@ -743,6 +1281,7 @@ sectionTitle: GeoGuessr
 ---
 section: geoguessr
 sectionTitle: GeoGuessr
+hide: true
 ---
 # OlmoEarth Embeddings
 
@@ -758,6 +1297,7 @@ sectionTitle: GeoGuessr
 ---
 section: geoguessr
 sectionTitle: GeoGuessr
+hide: true
 ---
 # Takeaways - Same city, different maps
 
@@ -782,131 +1322,3 @@ sectionTitle: GeoGuessr
 <blockquote v-click class="blockquite1">
 We need to select or learn a suitable representation for the problem-at-hand.
 </blockquote>
-
-<!-- Timelapse GIF candidates (1984–2022), two per slide. To be integrated into the motivation section later. -->
-
----
-class: course-intro
-section: motivation
-sectionTitle: Motivation
----
-# Timelapse: Meandering rivers
-
-<div class="timelapse-pair">
-  <figure><img src="./figures/timelapse/iquitos.gif" alt="Landsat time series 1984–2022: Iquitos, Peru" /><figcaption>Iquitos, Peru</figcaption></figure>
-  <figure><img src="./figures/timelapse/kosi.gif" alt="Landsat time series 1984–2022: Kosi River, Bihar, India" /><figcaption>Kosi River, Bihar, India</figcaption></figure>
-</div>
-
-<div class="intro-credit">Google Earth Engine Timelapse · Landsat / Copernicus, 1984–2022 · earthengine.google.com/timelapse</div>
-
----
-class: course-intro
-section: motivation
-sectionTitle: Motivation
----
-# Timelapse: Urbanization
-
-<div class="timelapse-pair">
-  <figure><img src="./figures/timelapse/vegas.gif" alt="Landsat time series 1984–2022: Las Vegas, Nevada, USA" /><figcaption>Las Vegas, Nevada, USA</figcaption></figure>
-  <figure><img src="./figures/timelapse/dubai.gif" alt="Landsat time series 1984–2022: Coastal expansion, Dubai, UAE" /><figcaption>Coastal expansion, Dubai, UAE</figcaption></figure>
-</div>
-
-<div class="intro-credit">Google Earth Engine Timelapse · Landsat / Copernicus, 1984–2022 · earthengine.google.com/timelapse</div>
-
----
-class: course-intro
-section: motivation
-sectionTitle: Motivation
----
-# Timelapse: Urbanization
-
-<div class="timelapse-pair">
-  <figure><img src="./figures/timelapse/dalian.gif" alt="Landsat time series 1984–2022: Dalian, Liaoning, China" /><figcaption>Dalian, Liaoning, China</figcaption></figure>
-  <figure><img src="./figures/timelapse/myanmar.gif" alt="Landsat time series 1984–2022: Naypyitaw, Myanmar" /><figcaption>Naypyitaw, Myanmar</figcaption></figure>
-</div>
-
-<div class="intro-credit">Google Earth Engine Timelapse · Landsat / Copernicus, 1984–2022 · earthengine.google.com/timelapse</div>
-
----
-class: course-intro
-section: motivation
-sectionTitle: Motivation
----
-# Timelapse: Glacial retreat and a shrinking lake
-
-<div class="timelapse-pair">
-  <figure><img src="./figures/timelapse/columbia.gif" alt="Landsat time series 1984–2022: Columbia Glacier, Alaska, USA" /><figcaption>Columbia Glacier, Alaska, USA</figcaption></figure>
-  <figure><img src="./figures/timelapse/aral.gif" alt="Landsat time series 1984–2022: Aral Sea, Kazakhstan and Uzbekistan" /><figcaption>Aral Sea, Kazakhstan and Uzbekistan</figcaption></figure>
-</div>
-
-<div class="intro-credit">Google Earth Engine Timelapse · Landsat / Copernicus, 1984–2022 · earthengine.google.com/timelapse</div>
-
----
-class: course-intro
-section: motivation
-sectionTitle: Motivation
----
-# Timelapse: Deforestation
-
-<div class="timelapse-pair">
-  <figure><img src="./figures/timelapse/rondonia.gif" alt="Landsat time series 1984–2022: Rondônia, Brazil" /><figcaption>Rondônia, Brazil</figcaption></figure>
-  <figure><img src="./figures/timelapse/nuflo.gif" alt="Landsat time series 1984–2022: Ñuflo de Chávez, Bolivia" /><figcaption>Ñuflo de Chávez, Bolivia</figcaption></figure>
-</div>
-
-<div class="intro-credit">Google Earth Engine Timelapse · Landsat / Copernicus, 1984–2022 · earthengine.google.com/timelapse</div>
-
----
-class: course-intro
-section: motivation
-sectionTitle: Motivation
----
-# Timelapse: Deforestation
-
-<div class="timelapse-pair">
-  <figure><img src="./figures/timelapse/teles-pires.gif" alt="Landsat time series 1984–2022: Teles Pires River, Brazil" /><figcaption>Teles Pires River, Brazil</figcaption></figure>
-  <figure><img src="./figures/timelapse/toliara.gif" alt="Landsat time series 1984–2022: Toliara and Saint Augustin, Madagascar" /><figcaption>Toliara and Saint Augustin, Madagascar</figcaption></figure>
-</div>
-
-<div class="intro-credit">Google Earth Engine Timelapse · Landsat / Copernicus, 1984–2022 · earthengine.google.com/timelapse</div>
-
----
-class: course-intro
-section: motivation
-sectionTitle: Motivation
----
-# Timelapse: Irrigation and bushfires
-
-<div class="timelapse-pair">
-  <figure><img src="./figures/timelapse/saudi.gif" alt="Landsat time series 1984–2022: Irrigation, Saudi Arabia" /><figcaption>Irrigation, Saudi Arabia</figcaption></figure>
-  <figure><img src="./figures/timelapse/yellabinna.gif" alt="Landsat time series 1984–2022: Bushfires, Yellabinna, South Australia" /><figcaption>Bushfires, Yellabinna, South Australia</figcaption></figure>
-</div>
-
-<div class="intro-credit">Google Earth Engine Timelapse · Landsat / Copernicus, 1984–2022 · earthengine.google.com/timelapse</div>
-
----
-class: course-intro
-section: motivation
-sectionTitle: Motivation
----
-# Timelapse: Mining
-
-<div class="timelapse-pair">
-  <figure><img src="./figures/timelapse/ft-mcmurray.gif" alt="Landsat time series 1984–2022: Oil sands, Alberta, Canada" /><figcaption>Oil sands, Alberta, Canada</figcaption></figure>
-  <figure><img src="./figures/timelapse/chile.gif" alt="Landsat time series 1984–2022: Copper mine, Chuquicamata, Chile" /><figcaption>Copper mine, Chuquicamata, Chile</figcaption></figure>
-</div>
-
-<div class="intro-credit">Google Earth Engine Timelapse · Landsat / Copernicus, 1984–2022 · earthengine.google.com/timelapse</div>
-
----
-class: course-intro
-section: motivation
-sectionTitle: Motivation
----
-# Timelapse: Construction
-
-<div class="timelapse-pair">
-  <figure><img src="./figures/timelapse/schonefeld.gif" alt="Landsat time series 1984–2022: Berlin Brandenburg Airport, Germany" /><figcaption>Berlin Brandenburg Airport, Germany</figcaption></figure>
-  <figure><img src="./figures/timelapse/sf.gif" alt="Landsat time series 1984–2022: Bay Bridge, California, USA" /><figcaption>Bay Bridge, California, USA</figcaption></figure>
-</div>
-
-<div class="intro-credit">Google Earth Engine Timelapse · Landsat / Copernicus, 1984–2022 · earthengine.google.com/timelapse</div>
