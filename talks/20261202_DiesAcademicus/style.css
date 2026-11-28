@@ -155,3 +155,58 @@
 .street-vs-above { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .course-intro .street-vs-above img { display: block; width: 100%; height: 300px; object-fit: cover; border-radius: 6px; }
 .course-intro .street-vs-above figcaption { text-align: center; font-size: .8rem; font-weight: 700; color: var(--bonn-blue); }
+.airplane-view { display: grid; grid-template-columns: auto 1fr; gap: 48px; align-items: center; }
+.course-intro .airplane-view img { height: 300px; width: auto; border-radius: 6px; }
+.bonn-content .airplane-view p { max-width: 460px; color: var(--bonn-muted); font-size: 1.3rem; line-height: 1.5; }
+
+/* Familiar perspectives with dropping map pins */
+.familiar-views { display: flex; justify-content: center; gap: 36px; }
+.familiar-views figure { margin: 0; }
+.pin-frame { position: relative; }
+.course-intro .pin-frame img { display: block; height: 270px; width: auto; border-radius: 6px; }
+.course-intro .familiar-views figcaption { text-align: center; font-size: .8rem; font-weight: 700; color: var(--bonn-blue); }
+.map-pin { position: absolute; z-index: 2; transform: translate(-50%, -100%); color: #d93025; font-size: 2.6rem; line-height: 1; filter: drop-shadow(0 3px 3px rgba(0,0,0,.45)); }
+.map-pin.slidev-vclick-target:not(.slidev-vclick-hidden) { animation: pin-drop .6s cubic-bezier(.3, 1.5, .6, 1) both; }
+@keyframes pin-drop { from { transform: translate(-50%, -260%); opacity: 0; } to { transform: translate(-50%, -100%); opacity: 1; } }
+.pin-label { position: absolute; left: 80%; top: 8%; white-space: nowrap; padding: 3px 9px; border-radius: 4px; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,.3); color: var(--bonn-blue); font-size: .72rem; font-weight: 700; filter: none; }
+.coordinate-message { margin-top: 14px; text-align: center; font-size: 1.25rem; color: var(--bonn-text); }
+.coordinate-message strong { color: var(--bonn-blue); }
+.pin-label-left { left: auto; right: 80%; }
+
+/* One place, many representations */
+.place-meanings { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 8px; }
+.course-intro .place-meanings img { display: block; width: 100%; height: 230px; object-fit: cover; border: 1px solid var(--bonn-rule); border-radius: 10px; }
+.course-intro .place-meanings figcaption { text-align: center; font-size: .85rem; font-weight: 700; color: var(--bonn-blue); }
+.pin-label small { display: block; font-size: .6rem; font-weight: 500; color: var(--bonn-muted); }
+
+/* The pulse of the Earth: large Africa first; on click 1 it shrinks and the CO2 curve fades in at the same height */
+.pulse-africa-bleed { position: absolute; top: 128px; right: 90px; z-index: 0; height: 365px; aspect-ratio: 348 / 389; overflow: hidden; border-radius: 28px; background: #000; box-shadow: 0 6px 24px rgba(0, 0, 0, .25); transition: top .8s ease, right .8s ease, height .8s ease, border-radius .8s ease; }
+.course-intro .pulse-africa-bleed img { display: block; width: 100%; height: 100%; max-width: none; object-fit: cover; }
+.pulse-co2 { position: absolute; top: 140px; left: 125px; height: 310px; aspect-ratio: 4 / 3; opacity: 0; transform: scale(.85); transform-origin: left center; transition: opacity .6s ease .25s, transform .8s ease; }
+.course-intro .pulse-co2 img { display: block; width: 100%; height: 100%; max-width: none; object-fit: contain; }
+.is-split .pulse-africa-bleed { top: 140px; right: 125px; height: 310px; border-radius: 18px; }
+.is-split .pulse-co2 { opacity: 1; transform: none; }
+.pulse-click-anchor { display: none; }
+
+
+/* Overview of the five acts */
+.act-overview { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin-top: 18px; }
+.act-overview-card { display: flex; flex-direction: column; gap: 6px; min-height: 250px; padding: 14px 14px 16px; border-top: 8px solid var(--act-color); border-radius: 4px; background: #f5f7f9; }
+.act-overview-label { color: var(--act-color); font-size: .7rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.act-overview-card strong { color: var(--bonn-blue); font-size: 1.15rem; line-height: 1.2; }
+.bonn-content .act-overview-card p { margin: 6px 0 0; color: var(--bonn-text); font-size: .82rem; line-height: 1.45; }
+.course-intro .pulse-subline { position: absolute; top: 462px; left: 125px; right: 125px; margin: 0; text-align: center; color: var(--bonn-blue); font-size: 1.1rem; font-weight: 600; opacity: 0; transition: opacity .6s ease .5s; }
+.is-split .pulse-subline { opacity: 1; }
+
+/* Satellite imaging: looping video without player controls + three key facts */
+.sat-imaging { display: grid; grid-template-columns: 1fr 250px; gap: 36px; align-items: center; margin-top: 8px; }
+.course-intro .sat-imaging video { display: block; width: 100%; max-height: 330px; object-fit: cover; border-radius: 10px; box-shadow: 0 4px 14px rgba(0,0,0,.25); }
+.sat-facts { display: flex; flex-direction: column; gap: 22px; }
+.sat-facts > div { display: flex; align-items: center; gap: 14px; font-size: 1.15rem; line-height: 1.25; color: var(--bonn-text); }
+.sat-facts svg { flex: none; font-size: 2.2rem; color: var(--bonn-blue); }
+.sat-facts strong { color: var(--bonn-blue); }
+
+/* Circles around Sentinel-2A–C on the ESA constellation image (SVG in image pixel coordinates) */
+.intro-satellite-archive .s2-circles { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
+.s2-circles ellipse { fill: none; stroke: var(--bonn-yellow); stroke-width: 7; filter: drop-shadow(0 0 6px rgba(0,0,0,.6)); }
+.laptop-grid-2500 { grid-template-columns: repeat(100, minmax(0, 1fr)); }

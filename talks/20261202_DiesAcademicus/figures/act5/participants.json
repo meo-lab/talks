@@ -1,0 +1,98 @@
+[
+ {
+  "id": "abhishek-singh",
+  "photo": "abhishek-singh.jpg",
+  "name": "Abhishek Singh",
+  "bio": "MSc graduate in Data Science, University of Europe for Applied Sciences",
+  "research": "Vision Foundation Models for Earth Observation, Weak Supervision, and Cross-Dataset Evaluation",
+  "place": "Berlin, Germany"
+ },
+ {
+  "id": "ana-gabriela-mantilla-dulcey",
+  "photo": "ana-dulcey.jpg",
+  "name": "Ana Gabriela Mantilla Dulcey",
+  "bio": "Research Scientist at Universidad Industrial de Santander, with an MSc in Geophysics",
+  "research": "Physics-Guided Machine Learning and Multiphysics Geophysical Inversion",
+  "place": "Colombia"
+ },
+ {
+  "id": "dheeraj-parkash",
+  "photo": "dheeraj-parkash.jpg",
+  "name": "Dheeraj Parkash",
+  "bio": "Machine learning researcher with research experience at INRIA/CNRS",
+  "research": "Multimodal Learning and Continuous Representations for Scientific and Earth Data",
+  "place": "Paris, France"
+ },
+ {
+  "id": "andrea-federici",
+  "photo": "andrea-federici.jpg",
+  "name": "Andrea Federici",
+  "bio": "PhD researcher at UiT The Arctic University of Norway",
+  "research": "Adapting Earth Foundation Models for Weather Downscaling and Regional Generalization",
+  "place": "Tromsø, Norway"
+ },
+ {
+  "id": "frederick-schindlegger",
+  "photo": "frederick-schindlegger.jpg",
+  "name": "Frederick Schindlegger",
+  "bio": "MSc student at the University of Münster and visiting researcher at IBM Research Europe",
+  "research": "Geospatial Foundation Models, Dense Representations, and Sustainable Development Applications",
+  "place": "Münster, Germany"
+ },
+ {
+  "id": "moa-sjoberg",
+  "photo": "moa-sjoberg.jpg",
+  "name": "Moa Sjöberg",
+  "bio": "PhD researcher in Meteorology at Uppsala University",
+  "research": "Satellite-Based Sea Ice Analysis and Machine Learning",
+  "place": "Uppsala, Sweden"
+ },
+ {
+  "id": "sacha-lewin",
+  "photo": "sacha-lewin.jpg",
+  "name": "Sacha Lewin",
+  "bio": "PhD researcher at the University of Liège",
+  "research": "Continuous Generative Models for Spatiotemporal Data and Global Weather Modeling",
+  "place": "Liège, Belgium"
+ },
+ {
+  "id": "daniel-rodrigues-perazzo",
+  "photo": "daniel-rodrigues-perazzo.jpg",
+  "name": "Daniel Rodrigues Perazzo",
+  "bio": "ELLIS PhD researcher at the Italian Institute of Technology, affiliated with the University of Genoa",
+  "research": "Implicit Neural Representations, Neural Fields, and Geometric Modeling",
+  "place": "Genoa, Italy"
+ },
+ {
+  "id": "ananda-krishnan",
+  "photo": "ananda-krishnan.jpg",
+  "name": "Ananda Krishnan",
+  "bio": "PhD researcher at the University of Savoie Mont Blanc, France, and the University of Genoa, Italy",
+  "research": "Self-Supervised Learning and Diffusion-Based Thermal Downscaling",
+  "place": "Salzburg, Austria"
+ },
+ {
+  "id": "haoran-zhang",
+  "photo": "haoran-zhang.jpg",
+  "name": "Haoran Zhang",
+  "bio": "MPhil/PhD researcher at University College London",
+  "research": "Geographic Domain Shifts and Spatial Representation Learning",
+  "place": "London, United Kingdom"
+ },
+ {
+  "id": "moritz-lucas",
+  "photo": "moritz-lucas.jpg",
+  "name": "Moritz Lucas",
+  "bio": "PhD researcher at the Joint Lab for Artificial Intelligence and Data Science, University of Osnabrück",
+  "research": "Deep Learning for Tree Detection and Mapping in Aerial Imagery",
+  "place": "Osnabrück, Germany"
+ },
+ {
+  "id": "titus-top",
+  "photo": "titus-top.jpg",
+  "name": "Titus Top",
+  "bio": "PhD researcher in the EarthMapps research group at KU Leuven",
+  "research": "Graph Neural Network Emulators for Ice-Sheet Dynamics and Sea-Level Projections",
+  "place": "Leuven, Belgium"
+ }
+]

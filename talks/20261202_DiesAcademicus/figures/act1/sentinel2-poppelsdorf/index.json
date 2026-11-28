@@ -1,0 +1,798 @@
+{
+ "source": "Copernicus Sentinel-2 L2A (ESA), true-colour visual product, via Element84 Earth Search on AWS",
+ "centre": {
+  "lat": 50.7251,
+  "lon": 7.0926,
+  "utmEpsg": 32632,
+  "easting": 365374,
+  "northing": 5620991
+ },
+ "sizePixels": 160,
+ "pixelSizeMeters": 10,
+ "tile": "32ULB",
+ "maxCloudFraction": 0.005,
+ "images": [
+  {
+   "date": "2023-02-08",
+   "file": "2023-02-08.png",
+   "scene": "S2A_32ULB_20230208_0_L2A",
+   "sceneCloudCover": 0.3,
+   "snow": 0
+  },
+  {
+   "date": "2023-02-13",
+   "file": "2023-02-13.png",
+   "scene": "S2B_32ULB_20230213_0_L2A",
+   "sceneCloudCover": 0,
+   "snow": 0
+  },
+  {
+   "date": "2023-04-04",
+   "file": "2023-04-04.png",
+   "scene": "S2B_32ULB_20230404_0_L2A",
+   "sceneCloudCover": 0.3,
+   "snow": 0
+  },
+  {
+   "date": "2023-05-27",
+   "file": "2023-05-27.png",
+   "scene": "S2B_32ULB_20230527_0_L2A",
+   "sceneCloudCover": 0.2,
+   "snow": 0
+  },
+  {
+   "date": "2023-06-06",
+   "file": "2023-06-06.png",
+   "scene": "S2B_32ULB_20230606_0_L2A",
+   "sceneCloudCover": 16.3,
+   "snow": 0
+  },
+  {
+   "date": "2023-06-11",
+   "file": "2023-06-11.png",
+   "scene": "S2A_32ULB_20230611_1_L2A",
+   "sceneCloudCover": 2.9,
+   "snow": 0
+  },
+  {
+   "date": "2023-06-13",
+   "file": "2023-06-13.png",
+   "scene": "S2B_32ULB_20230613_0_L2A",
+   "sceneCloudCover": 3.6,
+   "snow": 0
+  },
+  {
+   "date": "2023-06-16",
+   "file": "2023-06-16.png",
+   "scene": "S2B_32ULB_20230616_0_L2A",
+   "sceneCloudCover": 25,
+   "snow": 0
+  },
+  {
+   "date": "2023-06-18",
+   "file": "2023-06-18.png",
+   "scene": "S2A_32ULB_20230618_0_L2A",
+   "sceneCloudCover": 31,
+   "snow": 0
+  },
+  {
+   "date": "2023-07-08",
+   "file": "2023-07-08.png",
+   "scene": "S2A_32ULB_20230708_0_L2A",
+   "sceneCloudCover": 0,
+   "snow": 0
+  },
+  {
+   "date": "2023-07-11",
+   "file": "2023-07-11.png",
+   "scene": "S2A_32ULB_20230711_0_L2A",
+   "sceneCloudCover": 25.1,
+   "snow": 0
+  },
+  {
+   "date": "2023-08-10",
+   "file": "2023-08-10.png",
+   "scene": "S2A_32ULB_20230810_0_L2A",
+   "sceneCloudCover": 0.7,
+   "snow": 0
+  },
+  {
+   "date": "2023-09-06",
+   "file": "2023-09-06.png",
+   "scene": "S2A_32ULB_20230906_1_L2A",
+   "sceneCloudCover": 0,
+   "snow": 0
+  },
+  {
+   "date": "2023-09-09",
+   "file": "2023-09-09.png",
+   "scene": "S2A_32ULB_20230909_0_L2A",
+   "sceneCloudCover": 0.7,
+   "snow": 0
+  },
+  {
+   "date": "2023-09-11",
+   "file": "2023-09-11.png",
+   "scene": "S2B_32ULB_20230911_0_L2A",
+   "sceneCloudCover": 0,
+   "snow": 0
+  },
+  {
+   "date": "2023-09-16",
+   "file": "2023-09-16.png",
+   "scene": "S2A_32ULB_20230916_0_L2A",
+   "sceneCloudCover": 26.4,
+   "snow": 0
+  },
+  {
+   "date": "2023-09-24",
+   "file": "2023-09-24.png",
+   "scene": "S2B_32ULB_20230924_0_L2A",
+   "sceneCloudCover": 2.2,
+   "snow": 0
+  },
+  {
+   "date": "2023-09-26",
+   "file": "2023-09-26.png",
+   "scene": "S2A_32ULB_20230926_0_L2A",
+   "sceneCloudCover": 17.6,
+   "snow": 0
+  },
+  {
+   "date": "2023-10-01",
+   "file": "2023-10-01.png",
+   "scene": "S2B_32ULB_20231001_0_L2A",
+   "sceneCloudCover": 44.5,
+   "snow": 0
+  },
+  {
+   "date": "2023-10-16",
+   "file": "2023-10-16.png",
+   "scene": "S2A_32ULB_20231016_0_L2A",
+   "sceneCloudCover": 74.9,
+   "snow": 0
+  },
+  {
+   "date": "2023-10-21",
+   "file": "2023-10-21.png",
+   "scene": "S2B_32ULB_20231021_0_L2A",
+   "sceneCloudCover": 41.8,
+   "snow": 0
+  },
+  {
+   "date": "2023-12-18",
+   "file": "2023-12-18.png",
+   "scene": "S2A_32ULB_20231218_0_L2A",
+   "sceneCloudCover": 32.3,
+   "snow": 0.004
+  },
+  {
+   "date": "2024-01-09",
+   "file": "2024-01-09.png",
+   "scene": "S2B_32ULB_20240109_0_L2A",
+   "sceneCloudCover": 4,
+   "snow": 0
+  },
+  {
+   "date": "2024-01-27",
+   "file": "2024-01-27.png",
+   "scene": "S2A_32ULB_20240127_0_L2A",
+   "sceneCloudCover": 24,
+   "snow": 0
+  },
+  {
+   "date": "2024-02-13",
+   "file": "2024-02-13.png",
+   "scene": "S2A_32ULB_20240213_0_L2A",
+   "sceneCloudCover": 40.7,
+   "snow": 0
+  },
+  {
+   "date": "2024-03-09",
+   "file": "2024-03-09.png",
+   "scene": "S2B_32ULB_20240309_0_L2A",
+   "sceneCloudCover": 12.4,
+   "snow": 0
+  },
+  {
+   "date": "2024-04-23",
+   "file": "2024-04-23.png",
+   "scene": "S2A_32ULB_20240423_0_L2A",
+   "sceneCloudCover": 43.9,
+   "snow": 0
+  },
+  {
+   "date": "2024-06-25",
+   "file": "2024-06-25.png",
+   "scene": "S2A_32ULB_20240625_0_L2A",
+   "sceneCloudCover": 0.7,
+   "snow": 0
+  },
+  {
+   "date": "2024-07-15",
+   "file": "2024-07-15.png",
+   "scene": "S2A_32ULB_20240715_0_L2A",
+   "sceneCloudCover": 16.1,
+   "snow": 0
+  },
+  {
+   "date": "2024-07-20",
+   "file": "2024-07-20.png",
+   "scene": "S2B_32ULB_20240720_0_L2A",
+   "sceneCloudCover": 1.9,
+   "snow": 0
+  },
+  {
+   "date": "2024-07-30",
+   "file": "2024-07-30.png",
+   "scene": "S2B_32ULB_20240730_0_L2A",
+   "sceneCloudCover": 4.4,
+   "snow": 0
+  },
+  {
+   "date": "2024-08-06",
+   "file": "2024-08-06.png",
+   "scene": "S2B_32ULB_20240806_0_L2A",
+   "sceneCloudCover": 21.8,
+   "snow": 0
+  },
+  {
+   "date": "2024-08-11",
+   "file": "2024-08-11.png",
+   "scene": "S2A_32ULB_20240811_0_L2A",
+   "sceneCloudCover": 3,
+   "snow": 0
+  },
+  {
+   "date": "2024-08-24",
+   "file": "2024-08-24.png",
+   "scene": "S2A_32ULB_20240824_0_L2A",
+   "sceneCloudCover": 1.8,
+   "snow": 0
+  },
+  {
+   "date": "2024-09-18",
+   "file": "2024-09-18.png",
+   "scene": "S2B_32ULB_20240918_0_L2A",
+   "sceneCloudCover": 5.4,
+   "snow": 0
+  },
+  {
+   "date": "2024-09-20",
+   "file": "2024-09-20.png",
+   "scene": "S2A_32ULB_20240920_0_L2A",
+   "sceneCloudCover": 0,
+   "snow": 0
+  },
+  {
+   "date": "2024-10-05",
+   "file": "2024-10-05.png",
+   "scene": "S2B_32ULB_20241005_0_L2A",
+   "sceneCloudCover": 13.2,
+   "snow": 0
+  },
+  {
+   "date": "2024-10-23",
+   "file": "2024-10-23.png",
+   "scene": "S2A_32ULB_20241023_0_L2A",
+   "sceneCloudCover": 5,
+   "snow": 0
+  },
+  {
+   "date": "2024-11-04",
+   "file": "2024-11-04.png",
+   "scene": "S2B_32ULB_20241104_0_L2A",
+   "sceneCloudCover": 3.4,
+   "snow": 0
+  },
+  {
+   "date": "2025-01-13",
+   "file": "2025-01-13.png",
+   "scene": "S2B_32ULB_20250113_0_L2A",
+   "sceneCloudCover": 5.1,
+   "snow": 0.02
+  },
+  {
+   "date": "2025-01-21",
+   "file": "2025-01-21.png",
+   "scene": "S2C_32ULB_20250121_0_L2A",
+   "sceneCloudCover": 34.6,
+   "snow": 0
+  },
+  {
+   "date": "2025-02-17",
+   "file": "2025-02-17.png",
+   "scene": "S2C_32ULB_20250217_0_L2A",
+   "sceneCloudCover": 0.4,
+   "snow": 0
+  },
+  {
+   "date": "2025-03-02",
+   "file": "2025-03-02.png",
+   "scene": "S2C_32ULB_20250302_0_L2A",
+   "sceneCloudCover": 9.9,
+   "snow": 0
+  },
+  {
+   "date": "2025-03-09",
+   "file": "2025-03-09.png",
+   "scene": "S2C_32ULB_20250309_0_L2A",
+   "sceneCloudCover": 0.8,
+   "snow": 0
+  },
+  {
+   "date": "2025-03-19",
+   "file": "2025-03-19.png",
+   "scene": "S2C_32ULB_20250319_0_L2A",
+   "sceneCloudCover": 0,
+   "snow": 0
+  },
+  {
+   "date": "2025-03-27",
+   "file": "2025-03-27.png",
+   "scene": "S2B_32ULB_20250327_0_L2A",
+   "sceneCloudCover": 0,
+   "snow": 0
+  },
+  {
+   "date": "2025-03-29",
+   "file": "2025-03-29.png",
+   "scene": "S2C_32ULB_20250329_0_L2A",
+   "sceneCloudCover": 22.1,
+   "snow": 0
+  },
+  {
+   "date": "2025-04-03",
+   "file": "2025-04-03.png",
+   "scene": "S2B_32ULB_20250403_0_L2A",
+   "sceneCloudCover": 1.8,
+   "snow": 0
+  },
+  {
+   "date": "2025-04-06",
+   "file": "2025-04-06.png",
+   "scene": "S2B_32ULB_20250406_0_L2A",
+   "sceneCloudCover": 2,
+   "snow": 0
+  },
+  {
+   "date": "2025-04-08",
+   "file": "2025-04-08.png",
+   "scene": "S2C_32ULB_20250408_0_L2A",
+   "sceneCloudCover": 27.1,
+   "snow": 0
+  },
+  {
+   "date": "2025-04-11",
+   "file": "2025-04-11.png",
+   "scene": "S2C_32ULB_20250411_0_L2A",
+   "sceneCloudCover": 7.1,
+   "snow": 0
+  },
+  {
+   "date": "2025-04-28",
+   "file": "2025-04-28.png",
+   "scene": "S2C_32ULB_20250428_0_L2A",
+   "sceneCloudCover": 0,
+   "snow": 0
+  },
+  {
+   "date": "2025-04-30",
+   "file": "2025-04-30.png",
+   "scene": "S2A_32ULB_20250430_0_L2A",
+   "sceneCloudCover": 6.6,
+   "snow": 0
+  },
+  {
+   "date": "2025-05-01",
+   "file": "2025-05-01.png",
+   "scene": "S2C_32ULB_20250501_0_L2A",
+   "sceneCloudCover": 0,
+   "snow": 0
+  },
+  {
+   "date": "2025-05-10",
+   "file": "2025-05-10.png",
+   "scene": "S2A_32ULB_20250510_0_L2A",
+   "sceneCloudCover": 1.2,
+   "snow": 0
+  },
+  {
+   "date": "2025-05-11",
+   "file": "2025-05-11.png",
+   "scene": "S2C_32ULB_20250511_0_L2A",
+   "sceneCloudCover": 0.1,
+   "snow": 0
+  },
+  {
+   "date": "2025-05-13",
+   "file": "2025-05-13.png",
+   "scene": "S2B_32ULB_20250513_0_L2A",
+   "sceneCloudCover": 0,
+   "snow": 0
+  },
+  {
+   "date": "2025-06-12",
+   "file": "2025-06-12.png",
+   "scene": "S2B_32ULB_20250612_1_L2A",
+   "sceneCloudCover": 13.1,
+   "snow": 0
+  },
+  {
+   "date": "2025-06-19",
+   "file": "2025-06-19.png",
+   "scene": "S2A_32ULB_20250619_0_L2A",
+   "sceneCloudCover": 0.2,
+   "snow": 0
+  },
+  {
+   "date": "2025-06-22",
+   "file": "2025-06-22.png",
+   "scene": "S2B_32ULB_20250622_0_L2A",
+   "sceneCloudCover": 42,
+   "snow": 0
+  },
+  {
+   "date": "2025-06-29",
+   "file": "2025-06-29.png",
+   "scene": "S2A_32ULB_20250629_0_L2A",
+   "sceneCloudCover": 11.5,
+   "snow": 0
+  },
+  {
+   "date": "2025-06-30",
+   "file": "2025-06-30.png",
+   "scene": "S2C_32ULB_20250630_0_L2A",
+   "sceneCloudCover": 1.3,
+   "snow": 0
+  },
+  {
+   "date": "2025-07-02",
+   "file": "2025-07-02.png",
+   "scene": "S2B_32ULB_20250702_0_L2A",
+   "sceneCloudCover": 0.9,
+   "snow": 0
+  },
+  {
+   "date": "2025-07-05",
+   "file": "2025-07-05.png",
+   "scene": "S2B_32ULB_20250705_0_L2A",
+   "sceneCloudCover": 59,
+   "snow": 0
+  },
+  {
+   "date": "2025-08-11",
+   "file": "2025-08-11.png",
+   "scene": "S2B_32ULB_20250811_0_L2A",
+   "sceneCloudCover": 0,
+   "snow": 0
+  },
+  {
+   "date": "2025-08-14",
+   "file": "2025-08-14.png",
+   "scene": "S2B_32ULB_20250814_0_L2A",
+   "sceneCloudCover": 32.9,
+   "snow": 0
+  },
+  {
+   "date": "2025-08-18",
+   "file": "2025-08-18.png",
+   "scene": "S2A_32ULB_20250818_0_L2A",
+   "sceneCloudCover": 8.8,
+   "snow": 0
+  },
+  {
+   "date": "2025-08-19",
+   "file": "2025-08-19.png",
+   "scene": "S2C_32ULB_20250819_0_L2A",
+   "sceneCloudCover": 4.7,
+   "snow": 0
+  },
+  {
+   "date": "2025-08-29",
+   "file": "2025-08-29.png",
+   "scene": "S2C_32ULB_20250829_0_L2A",
+   "sceneCloudCover": 45.4,
+   "snow": 0
+  },
+  {
+   "date": "2025-09-05",
+   "file": "2025-09-05.png",
+   "scene": "S2C_32ULB_20250905_1_L2A",
+   "sceneCloudCover": 57.6,
+   "snow": 0
+  },
+  {
+   "date": "2025-09-07",
+   "file": "2025-09-07.png",
+   "scene": "S2A_32ULB_20250907_0_L2A",
+   "sceneCloudCover": 15.4,
+   "snow": 0
+  },
+  {
+   "date": "2025-09-13",
+   "file": "2025-09-13.png",
+   "scene": "S2B_32ULB_20250913_0_L2A",
+   "sceneCloudCover": 48.1,
+   "snow": 0
+  },
+  {
+   "date": "2025-09-18",
+   "file": "2025-09-18.png",
+   "scene": "S2C_32ULB_20250918_0_L2A",
+   "sceneCloudCover": 50.4,
+   "snow": 0
+  },
+  {
+   "date": "2025-11-07",
+   "file": "2025-11-07.png",
+   "scene": "S2C_32ULB_20251107_0_L2A",
+   "sceneCloudCover": 24.3,
+   "snow": 0
+  },
+  {
+   "date": "2025-11-22",
+   "file": "2025-11-22.png",
+   "scene": "S2B_32ULB_20251122_0_L2A",
+   "sceneCloudCover": 63.4,
+   "snow": 0
+  },
+  {
+   "date": "2025-12-26",
+   "file": "2025-12-26.png",
+   "scene": "S2A_32ULB_20251226_0_L2A",
+   "sceneCloudCover": 0,
+   "snow": 0
+  },
+  {
+   "date": "2026-02-07",
+   "file": "2026-02-07.png",
+   "scene": "S2B_32ULB_20260207_0_L2A",
+   "sceneCloudCover": 22.8,
+   "snow": 0
+  },
+  {
+   "date": "2026-03-02",
+   "file": "2026-03-02.png",
+   "scene": "S2B_32ULB_20260302_0_L2A",
+   "sceneCloudCover": 0,
+   "snow": 0
+  },
+  {
+   "date": "2026-03-04",
+   "file": "2026-03-04.png",
+   "scene": "S2C_32ULB_20260304_0_L2A",
+   "sceneCloudCover": 12.6,
+   "snow": 0
+  },
+  {
+   "date": "2026-03-09",
+   "file": "2026-03-09.png",
+   "scene": "S2B_32ULB_20260309_0_L2A",
+   "sceneCloudCover": 0.1,
+   "snow": 0
+  },
+  {
+   "date": "2026-03-16",
+   "file": "2026-03-16.png",
+   "scene": "S2A_32ULB_20260316_0_L2A",
+   "sceneCloudCover": 57.4,
+   "snow": 0
+  },
+  {
+   "date": "2026-03-22",
+   "file": "2026-03-22.png",
+   "scene": "S2B_32ULB_20260322_0_L2A",
+   "sceneCloudCover": 0.3,
+   "snow": 0
+  },
+  {
+   "date": "2026-04-08",
+   "file": "2026-04-08.png",
+   "scene": "S2B_32ULB_20260408_0_L2A",
+   "sceneCloudCover": 0.8,
+   "snow": 0
+  },
+  {
+   "date": "2026-04-11",
+   "file": "2026-04-11.png",
+   "scene": "S2B_32ULB_20260411_0_L2A",
+   "sceneCloudCover": 55.7,
+   "snow": 0
+  },
+  {
+   "date": "2026-04-15",
+   "file": "2026-04-15.png",
+   "scene": "S2A_32ULB_20260415_0_L2A",
+   "sceneCloudCover": 35.7,
+   "snow": 0
+  },
+  {
+   "date": "2026-04-18",
+   "file": "2026-04-18.png",
+   "scene": "S2B_32ULB_20260418_0_L2A",
+   "sceneCloudCover": 49.4,
+   "snow": 0
+  },
+  {
+   "date": "2026-04-23",
+   "file": "2026-04-23.png",
+   "scene": "S2C_32ULB_20260423_0_L2A",
+   "sceneCloudCover": 4.4,
+   "snow": 0
+  },
+  {
+   "date": "2026-04-25",
+   "file": "2026-04-25.png",
+   "scene": "S2A_32ULB_20260425_1_L2A",
+   "sceneCloudCover": 9.5,
+   "snow": 0
+  },
+  {
+   "date": "2026-04-26",
+   "file": "2026-04-26.png",
+   "scene": "S2C_32ULB_20260426_0_L2A",
+   "sceneCloudCover": 29.8,
+   "snow": 0
+  },
+  {
+   "date": "2026-04-28",
+   "file": "2026-04-28.png",
+   "scene": "S2B_32ULB_20260428_0_L2A",
+   "sceneCloudCover": 28.7,
+   "snow": 0
+  },
+  {
+   "date": "2026-05-01",
+   "file": "2026-05-01.png",
+   "scene": "S2B_32ULB_20260501_0_L2A",
+   "sceneCloudCover": 0,
+   "snow": 0
+  },
+  {
+   "date": "2026-05-08",
+   "file": "2026-05-08.png",
+   "scene": "S2A_32ULB_20260508_1_L2A",
+   "sceneCloudCover": 68.1,
+   "snow": 0
+  },
+  {
+   "date": "2026-05-25",
+   "file": "2026-05-25.png",
+   "scene": "S2A_32ULB_20260525_0_L2A",
+   "sceneCloudCover": 8.3,
+   "snow": 0
+  },
+  {
+   "date": "2026-05-26",
+   "file": "2026-05-26.png",
+   "scene": "S2C_32ULB_20260526_0_L2A",
+   "sceneCloudCover": 0,
+   "snow": 0
+  },
+  {
+   "date": "2026-05-28",
+   "file": "2026-05-28.png",
+   "scene": "S2B_32ULB_20260528_0_L2A",
+   "sceneCloudCover": 12.8,
+   "snow": 0
+  },
+  {
+   "date": "2026-06-20",
+   "file": "2026-06-20.png",
+   "scene": "S2B_32ULB_20260620_0_L2A",
+   "sceneCloudCover": 0.2,
+   "snow": 0
+  },
+  {
+   "date": "2026-06-25",
+   "file": "2026-06-25.png",
+   "scene": "S2C_32ULB_20260625_0_L2A",
+   "sceneCloudCover": 0.2,
+   "snow": 0
+  },
+  {
+   "date": "2026-06-27",
+   "file": "2026-06-27.png",
+   "scene": "S2B_32ULB_20260627_0_L2A",
+   "sceneCloudCover": 1.6,
+   "snow": 0
+  },
+  {
+   "date": "2026-07-04",
+   "file": "2026-07-04.png",
+   "scene": "S2A_32ULB_20260704_0_L2A",
+   "sceneCloudCover": 4.1,
+   "snow": 0
+  },
+  {
+   "date": "2026-07-12",
+   "file": "2026-07-12.png",
+   "scene": "S2C_32ULB_20260712_0_L2A",
+   "sceneCloudCover": 15,
+   "snow": 0
+  },
+  {
+   "date": "2026-07-14",
+   "file": "2026-07-14.png",
+   "scene": "S2A_32ULB_20260714_0_L2A",
+   "sceneCloudCover": 10.9,
+   "snow": 0
+  },
+  {
+   "date": "2026-07-25",
+   "file": "2026-07-25.png",
+   "scene": "S2C_32ULB_20260725_0_L2A",
+   "sceneCloudCover": 0.2,
+   "snow": 0
+  },
+  {
+   "date": "2026-08-11",
+   "file": "2026-08-11.png",
+   "scene": "S2C_32ULB_20260811_0_L2A",
+   "sceneCloudCover": 0,
+   "snow": 0
+  },
+  {
+   "date": "2026-08-13",
+   "file": "2026-08-13.png",
+   "scene": "S2A_32ULB_20260813_0_L2A",
+   "sceneCloudCover": 0,
+   "snow": 0
+  },
+  {
+   "date": "2026-08-14",
+   "file": "2026-08-14.png",
+   "scene": "S2C_32ULB_20260814_0_L2A",
+   "sceneCloudCover": 0.1,
+   "snow": 0
+  },
+  {
+   "date": "2026-08-16",
+   "file": "2026-08-16.png",
+   "scene": "S2B_32ULB_20260816_0_L2A",
+   "sceneCloudCover": 18.3,
+   "snow": 0
+  },
+  {
+   "date": "2026-09-25",
+   "file": "2026-09-25.png",
+   "scene": "S2B_32ULB_20260925_0_L2A",
+   "sceneCloudCover": 10.3,
+   "snow": 0
+  },
+  {
+   "date": "2026-10-05",
+   "file": "2026-10-05.png",
+   "scene": "S2B_32ULB_20261005_0_L2A",
+   "sceneCloudCover": 1.6,
+   "snow": 0
+  },
+  {
+   "date": "2026-10-30",
+   "file": "2026-10-30.png",
+   "scene": "S2C_32ULB_20261030_0_L2A",
+   "sceneCloudCover": 15.2,
+   "snow": 0
+  },
+  {
+   "date": "2026-11-21",
+   "file": "2026-11-21.png",
+   "scene": "S2A_32ULB_20261121_0_L2A",
+   "sceneCloudCover": 52.2,
+   "snow": 0
+  },
+  {
+   "date": "2026-11-24",
+   "file": "2026-11-24.png",
+   "scene": "S2B_32ULB_20261124_0_L2A",
+   "sceneCloudCover": 0.6,
+   "snow": 0
+  }
+ ],
+ "removedByVisualCheck": {
+  "2024-09-05": "cloud edge in the upper left corner (missed by the scene classification)",
+  "2025-05-03": "haze over the whole image",
+  "2026-02-25": "cloud patches in the upper half"
+ }
+}
