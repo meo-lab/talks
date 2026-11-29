@@ -64,7 +64,7 @@ const segments = computed(() => {
     <div class="w2d-node w2d-model" :class="{ 'is-hidden': step < 2 }" :style="{ left: `${model.left}px`, width: `${model.width}px` }">
       <span class="w2d-label">Models of our world</span>
       <div class="w2d-model-box"><carbon-machine-learning-model /></div>
-      <span class="w2d-tag">Act III · The Limit</span>
+      <span class="w2d-tag">Act III · The Flood</span>
     </div>
 
     <div class="w2d-node w2d-decisions" :class="{ 'is-hidden': step < 3 }" :style="{ left: `${decisions.left}px`, width: `${decisions.width}px` }">

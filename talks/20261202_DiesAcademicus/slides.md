@@ -26,34 +26,80 @@ home: ../
 Marc Rußwurm · Universität Bonn
 </div>
 
+<a class="cover-qr" href="https://meo-lab.com/talks/20261202_DiesAcademicus/" target="_blank" rel="noopener noreferrer">
+  <img src="./figures/intro/qr-slides.svg" alt="QR code linking to the slides: meo-lab.com/talks/20261202_DiesAcademicus" />
+  <span class="cover-qr-text">Folien zum Mitlesen</span>
+  <span class="cover-qr-url">meo-lab.com/talks/<br />20261202_DiesAcademicus</span>
+</a>
+
+<style>
+.cover-qr { position: fixed; right: 92px; top: 140px; width: 212px; display: flex; flex-direction: column; align-items: center; text-align: center; text-decoration: none; border-bottom: none !important; z-index: 2; }
+.cover-qr img { display: block; width: 168px; height: 168px; padding: 20px; background: #fff; border: 2px solid #00457c; border-radius: 10px; box-sizing: content-box; }
+.cover-qr-text { margin-top: 10px; font-size: .95rem; font-weight: 700; color: #00457c; }
+.cover-qr-url { margin-top: 2px; font-size: .66rem; line-height: 1.35; color: #555; }
+</style>
+
 <!--
 Begrüßung. Kurzer Ausblick: Satelliten beobachten die Erde, KI lernt daraus eine "mentale Weltkarte".
 -->
 
 ---
-class: course-intro
+layout: none
 ---
-# Our lab
 
-<div class="meo">
-  <div class="meo-left">
-    <img class="meo-logo" src="./figures/intro/meo-lab-logo.png" alt="MEO Lab – Machine Learning in Earth Observation" />
-    <p class="meo-text">We teach machines to understand our planet from satellite images – at the University of Bonn.</p>
-    <p class="meo-url">meo-lab.com</p>
-  </div>
-  <img class="meo-photo" src="./figures/intro/meo-lab-group.webp" alt="Group photo of the MEO Lab team, five people standing in the botanical garden next to Poppelsdorfer Schloss in autumn sunshine" />
+<div class="cast-full">
+  <img src="./figures/intro/cast-dramatis-personae.webp" alt="Watercolour illustration of a theatre stage titled Dramatis Personae – A Play in Five Acts: five costumed characters with round portrait heads – The Earth, Sentinel-2, A grain of rice, The AI model and GeoGuessr" />
 </div>
 
 <style>
-.meo { display: grid; grid-template-columns: .82fr 1.18fr; gap: 30px; align-items: center; margin-top: 10px; }
-.course-intro .meo-logo { display: block; width: 100%; height: auto; border-radius: 10px; }
-.meo-text { margin: 18px 0 8px; font-size: 1.05rem; line-height: 1.45; color: var(--bonn-text, #333); }
-.meo-url { margin: 0; font-size: .85rem; font-weight: 700; color: var(--bonn-blue, #00457c); }
-.course-intro .meo-photo { display: block; width: 100%; height: 340px; object-fit: cover; object-position: 50% 62%; border-radius: 10px; box-shadow: 0 4px 14px rgba(0,0,0,.18); }
+.cast-full { position: absolute; inset: 0; background: #2a1a2e; display: flex; align-items: center; justify-content: center; }
+.cast-full img { width: 100%; height: 100%; object-fit: cover; }
 </style>
 
 <!--
-Introduce the lab: MEO Lab – Machine Learning in Earth Observation, University of Bonn. The photo was taken in the botanical garden right next to Poppelsdorfer Schloss – the place we will look at in a moment.
+Every play needs a cast. Our protagonist is the Earth itself. Sentinel-2, the satellite that never stops looking. A single grain of rice – one pixel in a pile of billions. The AI model, a student that learns from examples. And GeoGuessr, the game – with a guest star, Trevor Rainbolt.
+-->
+
+---
+class: course-intro
+---
+# Your narrator – and the MEO Lab
+
+<div class="narr">
+  <div class="narr-me">
+    <div class="narr-who">
+      <img class="narr-photo" src="./figures/intro/staff-marc.jpg" alt="Portrait of Marc Rußwurm" />
+      <div><strong>Marc Rußwurm</strong><span>Professor at the University of Bonn –<br>after circling in on Bonn</span><em>Research stays: Oxford · Stanford · Vannes</em></div>
+    </div>
+    <CareerMap class="narr-map" />
+  </div>
+  <div class="narr-lab">
+    <img class="narr-logo" src="./figures/intro/meo-lab-logo.png" alt="MEO Lab – Machine Learning in Earth Observation" />
+    <p class="narr-text">We teach machines to understand our planet from satellite images – at the University of Bonn. <b>meo-lab.com</b></p>
+    <img class="narr-group" src="./figures/intro/meo-lab-group.webp" alt="Group photo of the MEO Lab team, five people standing in the botanical garden next to Poppelsdorfer Schloss in autumn sunshine" />
+  </div>
+</div>
+
+<style>
+.narr { display: grid; grid-template-columns: 1.05fr 1fr; gap: 26px; height: 384px; margin-top: -4px; }
+.narr-me { display: flex; flex-direction: column; gap: 8px; min-height: 0; }
+.narr-who { display: flex; align-items: center; gap: 14px; }
+.course-intro .narr-photo { width: 78px; height: 78px; border-radius: 50%; object-fit: cover; object-position: center top; border: 3px solid #fff; box-shadow: 0 2px 8px rgba(0,0,0,.22); }
+.narr-who strong { display: block; font-size: 1rem; color: var(--bonn-blue, #00457c); }
+.narr-who span { display: block; font-size: .7rem; line-height: 1.35; color: var(--bonn-text, #333); }
+.narr-who em { display: block; margin-top: 2px; font-size: .6rem; color: var(--bonn-muted, #666); }
+.narr-map { flex: 1; min-height: 0; align-items: flex-start !important; }
+.narr-lab { display: flex; flex-direction: column; gap: 10px; min-height: 0; }
+.course-intro .narr-logo { display: block; width: 100%; height: 70px; object-fit: contain; object-position: left center; }
+.course-intro .narr-group { display: block; width: 100%; flex: 1; min-height: 0; object-fit: cover; object-position: 50% 62%; border-radius: 10px; box-shadow: 0 4px 14px rgba(0,0,0,.18); }
+.narr-text { margin: 0; font-size: .74rem; line-height: 1.4; color: var(--bonn-text, #333); }
+.narr-text b { color: var(--bonn-blue, #00457c); }
+</style>
+
+<!--
+I am your narrator tonight. A few words about me: geodesy in Munich (B.Sc., M.Sc., PhD in remote sensing and AI), with research stays in Oxford, Stanford and Vannes. Postdoc at EPFL in Lausanne and Valais, then two years as assistant professor in Wageningen – and now professor here in Bonn. Looking at the map, I circled in on Bonn.
+
+And I am not alone: I represent the MEO Lab – Machine Learning in Earth Observation – at the University of Bonn. We teach machines to understand our planet from satellite images. The photo was taken in the botanical garden right next to Poppelsdorfer Schloss – the place we will look at in a moment.
 -->
 
 ---
@@ -62,31 +108,45 @@ class: course-intro
 # Our research as a play in five acts
 
 <div class="act-overview">
-  <div class="act-overview-card" style="--act-color: #00457c"><span class="act-overview-label">Act I</span><strong>The Place</strong><p>From the street to the sky: one place, many perspectives – and a planet that keeps changing.</p></div>
-  <div class="act-overview-card" style="--act-color: #2f7d32"><span class="act-overview-label">Act II</span><strong>The Data</strong><p>Satellites that never stop looking – a pile of rice taller than the Eiffel Tower, at our fingertips.</p></div>
-  <div class="act-overview-card" style="--act-color: #5f625f"><span class="act-overview-label">Act III</span><strong>The Limit</strong><p>More raw data than we could ever look at – and AI that learns to read it.</p></div>
-  <div class="act-overview-card" style="--act-color: #ff7900"><span class="act-overview-label">Act IV</span><strong>The Game</strong><p>What playing GeoGuessr can teach a machine about the world.</p></div>
-  <div class="act-overview-card" style="--act-color: #00457c"><span class="act-overview-label">Act V</span><strong>Future Outlook</strong><p>What we are building now – and how you can join.</p></div>
+  <div class="act-overview-card" style="--act-color: #00457c"><img class="act-overview-img" src="./figures/acts/act1-stage.webp" alt="" /><span class="act-overview-label">Act I</span><strong>The Place</strong><p>From the street to the sky: one place, many perspectives – and a planet that keeps changing.</p></div>
+  <div class="act-overview-card" style="--act-color: #2f7d32"><img class="act-overview-img" src="./figures/acts/act2-stage.webp" alt="" /><span class="act-overview-label">Act II</span><strong>The Data</strong><p>Satellites that never stop looking – a pile of rice taller than the Eiffel Tower, at our fingertips.</p></div>
+  <div class="act-overview-card" style="--act-color: #5f625f"><img class="act-overview-img" src="./figures/acts/act3-stage.webp" alt="" /><span class="act-overview-label">Act III</span><strong>The Flood</strong><p>More raw data than we could ever look at – and AI that learns to read it.</p></div>
+  <div class="act-overview-card" style="--act-color: #ff7900"><img class="act-overview-img" src="./figures/acts/act4-stage.webp" alt="" /><span class="act-overview-label">Act IV</span><strong>The Game</strong><p>What playing GeoGuessr can teach a machine about the world.</p></div>
+  <div class="act-overview-card" style="--act-color: #00457c"><img class="act-overview-img" src="./figures/acts/act5-stage.webp" alt="" /><span class="act-overview-label">Act V</span><strong>The Work</strong><p>What we are building now – and how you can join.</p></div>
 </div>
+
+<style>
+.course-intro .act-overview { margin-top: 10px; }
+.course-intro .act-overview-card { padding-top: 0; overflow: hidden; }
+.course-intro img.act-overview-img { display: block; width: calc(100% + 28px); max-width: none; height: 132px; margin: 0 -14px 8px; object-fit: cover; object-position: 50% 40%; }
+</style>
 
 <!--
 Overview of the evening: our research, told as a play in five acts.
 Act I – The Place: we start with a place everyone in Bonn knows, look at it from the street, from above and through time, and see that the whole planet has a pulse.
 Act II – The Data: meet the satellites and the sheer amount of data they produce – a pile of rice 350 m tall – and the open infrastructure that lets us pick any image in seconds. But raw data is messy.
-Act III – The Limit: we have more raw data than we could ever look at. Deep learning helps – from crop types to marine litter and forests – but there is no ChatGPT for our planet – yet.
+Act III – The Flood: we have more raw data than we could ever look at. Deep learning helps – from crop types to marine litter and forests – but there is no ChatGPT for our planet – yet.
 Act IV – The Game: an unexpected solution from the world of games.
-Act V – Future Outlook: what my group is building right now, and how you can be part of it.
+Act V – The Work: what my group is building right now, and how you can be part of it.
 -->
 
 ---
 layout: bonn-section
 sectionColor: "#00457c"
 section: act-1
-sectionTitle: Act I
+sectionTitle: Act I · The Place
 ---
 # <span class="act-label">Act I</span> The Place
 
 <p class="act-logline">Everyone knows a place.<br />Few see how it changes.</p>
+
+<div class="act-stage"><img src="./figures/acts/act1-stage.webp" alt="Watercolour stage scene for Act I – The Place: actors in Elizabethan costume around a globe and a map, looking out at a landscape with a castle" /></div>
+
+<style>
+.bonn-section-content > .act-stage { grid-column: 2; grid-row: 1 / 3; position: absolute; inset: 0; margin: 0; overflow: hidden; z-index: 0; }
+.bonn-section-content > .act-stage img { display: block; width: 100%; height: 100%; max-height: none; margin: 0; object-fit: cover; object-position: 50% 42%; }
+.bonn-section-content > .act-logline { grid-column: 1; grid-row: 2; align-self: end; margin: 0 28px 84px 72px; color: var(--bonn-section-text-color); opacity: .9; }
+</style>
 
 <!--
 Act I: from everyday experience to the view from above, and from a single moment to decades.
@@ -95,7 +155,34 @@ Act I: from everyday experience to the view from above, and from a single moment
 ---
 class: course-intro
 section: act-1
-sectionTitle: Act I
+sectionTitle: Act I · The Place
+---
+# One place, many representations
+
+<div class="place-meanings">
+  <figure><img src="./figures/mentalmap.jpeg" alt="Hand-drawn mental map of Munich" /><figcaption>Mental map</figcaption></figure>
+  <figure v-click><img src="./figures/ubahnmunich.jpg" alt="Munich U-Bahn map" /><figcaption>Metro map</figcaption></figure>
+  <figure v-click><img src="./figures/munich.png" alt="Satellite image of Munich" /><figcaption>Satellite image</figcaption></figure>
+</div>
+
+<blockquote v-click class="blockquite1">
+The same place can be described in very different ways – each one serves a different purpose.
+</blockquote>
+
+<!--
+Mirrors slide 49 ("Takeaways – Same city, different maps") of lecture 1 of the GRL course, here as an opening. All three images show Munich.
+
+What is a place? The same city can be described in very different ways.
+A mental map: what a person remembers – their own landmarks, routes and feelings.
+Click: A metro map: only stations and lines; distances and shapes are distorted, but it is perfect for getting from A to B.
+Click: A satellite image: what the place physically looks like from above, measured objectively.
+Click: Each representation serves a different purpose. My research is about finding good descriptions of a location – and letting AI learn them.
+-->
+
+---
+class: course-intro
+section: act-1
+sectionTitle: Act I · The Place
 ---
 # Familiar Perspectives of The World
 
@@ -133,7 +220,7 @@ Click: Every place on Earth has a coordinate. My research is about describing a 
 ---
 class: course-intro
 section: act-1
-sectionTitle: Act I
+sectionTitle: Act I · The Place
 ---
 # One place, many perspectives
 
@@ -154,34 +241,7 @@ Talking points: Looking out of the airplane window we see the same world from ab
 ---
 class: course-intro
 section: act-1
-sectionTitle: Act I
----
-# One place, many representations
-
-<div class="place-meanings">
-  <figure><img src="./figures/mentalmap.jpeg" alt="Hand-drawn mental map of Munich" /><figcaption>Mental map</figcaption></figure>
-  <figure v-click><img src="./figures/ubahnmunich.jpg" alt="Munich U-Bahn map" /><figcaption>Metro map</figcaption></figure>
-  <figure v-click><img src="./figures/munich.png" alt="Satellite image of Munich" /><figcaption>Satellite image</figcaption></figure>
-</div>
-
-<blockquote v-click class="blockquite1">
-The same place can be described in very different ways – each one serves a different purpose.
-</blockquote>
-
-<!--
-Mirrors slide 49 ("Takeaways – Same city, different maps") of lecture 1 of the GRL course, here as an opening. All three images show Munich.
-
-What is a place? The same city can be described in very different ways.
-A mental map: what a person remembers – their own landmarks, routes and feelings.
-Click: A metro map: only stations and lines; distances and shapes are distorted, but it is perfect for getting from A to B.
-Click: A satellite image: what the place physically looks like from above, measured objectively.
-Click: Each representation serves a different purpose. My research is about finding good descriptions of a location – and letting AI learn them.
--->
-
----
-class: course-intro
-section: act-1
-sectionTitle: Act I
+sectionTitle: Act I · The Place
 ---
 # A place in time
 
@@ -202,7 +262,7 @@ Interaction: drag or click the slider; arrow keys on the focused slider move one
 ---
 layout: none
 section: act-1
-sectionTitle: Act I
+sectionTitle: Act I · The Place
 ---
 
 <Sentinel2Mosaic />
@@ -218,7 +278,7 @@ Winter tiles are often weeks away from their target date because clouds hide the
 ---
 class: course-intro
 section: act-1
-sectionTitle: Act I
+sectionTitle: Act I · The Place
 ---
 # Long-term Natural Processes - Meandering Rivers
 
@@ -232,7 +292,7 @@ sectionTitle: Act I
 ---
 class: course-intro
 section: act-1
-sectionTitle: Act I
+sectionTitle: Act I · The Place
 ---
 # Human-driven Processes – Urbanization
 
@@ -246,7 +306,7 @@ sectionTitle: Act I
 ---
 class: course-intro
 section: act-1
-sectionTitle: Act I
+sectionTitle: Act I · The Place
 ---
 # Human-influenced Processes – Ice and Water
 
@@ -264,7 +324,7 @@ The Columbia Glacier retreats as the climate warms; the Aral Sea shrinks because
 ---
 class: course-intro
 section: act-1
-sectionTitle: Act I
+sectionTitle: Act I · The Place
 ---
 # Human-driven Processes – Deforestation
 
@@ -282,7 +342,7 @@ In Rondônia (Brazil) and Ñuflo de Chávez (Bolivia), forest is cleared for agr
 ---
 class: course-intro
 section: act-1
-sectionTitle: Act I
+sectionTitle: Act I · The Place
 ---
 # Our local view hides global processes
 
@@ -328,7 +388,7 @@ Click: To understand these processes, we need to step back – zoom out in space
 ---
 class: course-intro
 section: act-1
-sectionTitle: Act I
+sectionTitle: Act I · The Place
 ---
 # Zooming out makes global processes obvious
 
@@ -360,7 +420,7 @@ Say (not on the slide): We want to understand and model large-scale processes th
 ---
 class: course-intro
 section: act-1
-sectionTitle: Act I
+sectionTitle: Act I · The Place
 clicks: 3
 ---
 # Geodata and Models for Informed Decisions
@@ -382,11 +442,19 @@ Click: Only with both can we make informed decisions.
 layout: bonn-section
 sectionColor: "#2f7d32"
 section: act-2
-sectionTitle: Act II
+sectionTitle: Act II · The Data
 ---
 # <span class="act-label">Act II</span> The Data
 
 <p class="act-logline">A satellite that never stops looking –<br />and a mountain of data.</p>
+
+<div class="act-stage"><img src="./figures/acts/act2-stage.webp" alt="Watercolour stage scene for Act II – The Data: actors in Elizabethan costume holding satellite imagery, maps, weather records, field notes, time series and geospatial layers, a jester juggling rice grains" /></div>
+
+<style>
+.bonn-section-content > .act-stage { grid-column: 2; grid-row: 1 / 3; position: absolute; inset: 0; margin: 0; overflow: hidden; z-index: 0; }
+.bonn-section-content > .act-stage img { display: block; width: 100%; height: 100%; max-height: none; margin: 0; object-fit: cover; object-position: 50% 42%; }
+.bonn-section-content > .act-logline { grid-column: 1; grid-row: 2; align-self: end; margin: 0 28px 84px 72px; color: var(--bonn-section-text-color); opacity: .9; }
+</style>
 
 <!--
 Act II: meet the satellite and the scale of the data it produces.
@@ -395,7 +463,7 @@ Act II: meet the satellite and the scale of the data it produces.
 ---
 class: course-intro
 section: act-2
-sectionTitle: Act II
+sectionTitle: Act II · The Data
 ---
 # We image the entire Earth every 2–5 days
 
@@ -417,7 +485,7 @@ Simplified from "ESA's Sentinel-2 Constellation". Satellites image the entire la
 ---
 class: course-intro
 section: act-2
-sectionTitle: Act II
+sectionTitle: Act II · The Data
 ---
 # With many different Scientific, Earth Observation, and Meteorological Satellites
 
@@ -443,7 +511,7 @@ Click: Sentinel-2A, 2B and 2C are circled – the satellites from the previous s
 ---
 class: course-intro
 section: act-2
-sectionTitle: Act II
+sectionTitle: Act II · The Data
 clicks: 3
 ---
 # <span v-if="$clicks < 2">Imagine every pixel were a grain of rice</span><span v-else>A pile of rice 700 m wide and 350 m tall</span>
@@ -526,7 +594,7 @@ Rendering: drawn to scale over a Google Earth view, scale set by the length of t
 ---
 class: course-intro
 section: act-2
-sectionTitle: Act II
+sectionTitle: Act II · The Data
 ---
 # Finding the 🍚🍚🍚 in the pile ⛰️
 
@@ -545,7 +613,7 @@ Talking points: This mountain of data is not just stored somewhere. Our infrastr
 ---
 class: course-intro
 section: act-2
-sectionTitle: Act II
+sectionTitle: Act II · The Data
 ---
 # Open data infrastructure makes this possible
 
@@ -596,7 +664,7 @@ Say: Open access is a deliberate choice. It makes research like ours possible �
 ---
 class: course-intro
 section: act-2
-sectionTitle: Act II
+sectionTitle: Act II · The Data
 ---
 # Raw data is messy
 
@@ -636,7 +704,7 @@ Say: Yes, we can get a lot of data fast. But this is what it looks like – who 
 ---
 class: course-intro
 section: act-2
-sectionTitle: Act II
+sectionTitle: Act II · The Data
 ---
 # We need experts to visually interpret the data
 
@@ -683,20 +751,18 @@ Say: An expert can tell wheat from meadow, harvest from mowing, just by looking 
 layout: bonn-section
 sectionColor: "#5f625f"
 section: act-3
-sectionTitle: Act III
+sectionTitle: Act III · The Flood
 ---
-# <span class="act-label">Act III</span> The Limit
+# <span class="act-label">Act III</span> The Flood
 
 <p class="act-logline">More raw data than<br />we could ever look at.</p>
 
-<img class="act3-buried" src="./figures/act3/buried-in-rice.webp" alt="Cartoon: a man buried up to his chin in a pile of rice, looking up in panic as more grains of rice keep raining down" />
-
-<div class="act3-credit">Image: generated with ChatGPT 6.2 Sol Light – prompt: “create a comic image of a person being rained on by rice corns and being neck-deep in a pile of rice”</div>
+<div class="act-stage"><img src="./figures/acts/act3-stage.webp" alt="Watercolour stage scene for Act III – The Flood: a scholar in Elizabethan costume buried in sacks and piles of rice labelled maps, satellite observations, geospatial data and field surveys, while rice rains from a satellite" /></div>
 
 <style>
-.bonn-section-content > img.act3-buried { grid-column: 2; grid-row: 1 / 3; position: absolute; top: 0; right: 0; width: 100%; height: 100%; max-height: none; margin: 0; object-fit: cover; object-position: 45% 50%; z-index: 0; }
-.bonn-section-content > .act3-credit { grid-column: 1; grid-row: 2; align-self: end; margin: 0 72px 22px; font-size: .55rem; line-height: 1.35; color: var(--bonn-section-text-color); opacity: .7; }
-.bonn-section-content > .act-logline { grid-column: 1; grid-row: 2; align-self: end; margin: 0 72px 84px; color: var(--bonn-section-text-color); opacity: .9; }
+.bonn-section-content > .act-stage { grid-column: 2; grid-row: 1 / 3; position: absolute; inset: 0; margin: 0; overflow: hidden; z-index: 0; }
+.bonn-section-content > .act-stage img { display: block; width: 100%; height: 100%; max-height: none; margin: 0; object-fit: cover; object-position: 50% 42%; }
+.bonn-section-content > .act-logline { grid-column: 1; grid-row: 2; align-self: end; margin: 0 28px 84px 72px; color: var(--bonn-section-text-color); opacity: .9; }
 </style>
 
 <!--
@@ -710,7 +776,136 @@ Say: We have more data than any human – or any army of experts – could ever 
 ---
 class: course-intro
 section: act-3
-sectionTitle: Act III
+sectionTitle: Act III · The Flood
+---
+# We have more data than we can ever analyze and visually understand
+
+<div class="beyond">
+  <div class="beyond-seen">
+    <div class="beyond-head"><carbon-view /> What we can annotate</div>
+    <img src="./figures/act1/sentinel2-poppelsdorf/2025-06-19.png" alt="True-colour Sentinel-2 image of Bonn-Poppelsdorf" />
+    <p>Images that look like photos – what our eyes are trained for</p>
+  </div>
+  <div v-click class="beyond-hidden">
+    <div class="beyond-head"><carbon-view-off /> What is hard for us to read</div>
+    <div class="beyond-grid">
+      <div><carbon-satellite-radar /><strong>Radar</strong><span>sees through clouds, at night</span></div>
+      <div><carbon-layers /><strong>13 spectral bands</strong><span>colours beyond the visible</span></div>
+      <div><carbon-chart-line-data /><strong>Time series</strong><span>every few days, for years</span></div>
+      <div><carbon-mountain /><strong>Elevation</strong><span>terrain and height</span></div>
+      <div><carbon-temperature /><strong>Weather &amp; climate</strong><span>rain, temperature, wind</span></div>
+      <div><carbon-sprout /><strong>Field data</strong><span>soil, species, crops</span></div>
+    </div>
+  </div>
+</div>
+
+<div v-click class="beyond-message">Many patterns only appear <strong>across these modalities</strong> – beyond what any of us can perceive.<br />Geospatial foundation models can learn them.</div>
+
+<style>
+.beyond { display: grid; grid-template-columns: .8fr 1.5fr; gap: 26px; margin-top: 8px; align-items: start; }
+.beyond-head { display: flex; align-items: center; gap: 8px; font-size: .9rem; font-weight: 700; color: var(--bonn-blue, #00457c); padding-bottom: 5px; margin-bottom: 10px; border-bottom: 2px solid var(--bonn-blue, #00457c); }
+.beyond-head svg { font-size: 1.2rem; }
+.course-intro .beyond-seen img { display: block; width: 100%; height: 205px; object-fit: cover; image-rendering: pixelated; filter: brightness(1.6); border-radius: 8px; }
+.beyond-seen p { margin: 8px 0 0; font-size: .72rem; color: var(--bonn-text, #333); }
+.beyond-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.beyond-grid > div { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; padding: 12px; border-radius: 10px; background: #f3f6f9; }
+.beyond-grid svg { font-size: 1.7rem; color: var(--bonn-blue, #00457c); margin-bottom: 4px; }
+.beyond-grid strong { font-size: .8rem; color: var(--bonn-blue, #00457c); }
+.beyond-grid span { font-size: .66rem; color: var(--bonn-text, #333); line-height: 1.3; }
+.beyond-message { margin-top: 16px; text-align: center; font-size: 1.05rem; line-height: 1.45; color: var(--bonn-text, #222); }
+.beyond-message strong { color: var(--bonn-blue, #00457c); }
+</style>
+
+<!--
+Opening of Act III – The Flood: we have more data than we can ever analyze and visually understand. Experts can only annotate what they can see – and much of the pile is hard for us to read.
+
+Left: we are good at images that look like photos – that is what our eyes are trained for.
+Click: but geodata is much more: radar that sees through clouds and at night, 13 spectral bands (and more) beyond visible colours, dense time series over years, elevation, weather and climate, field measurements. These are hard to interpret for us – even for experts.
+Click: many patterns only become visible when you combine these modalities – they are hidden in any single one, and beyond what any one of us can perceive. There is a lot of potential in these patterns – and this is where geospatial foundation models come in: they merge the patterns from different modalities.
+-->
+
+---
+class: course-intro
+section: act-3
+sectionTitle: Act III · The Flood
+---
+# Expert-led studies use only a slice of the pile
+
+<div class="slice">
+  <div class="slice-left">
+    <div class="slice-experts">
+      <div class="slice-card">
+        <img class="slice-result" src="./figures/course-introduction/image10.png" alt="Map of blue ice in Antarctica" />
+        <div class="slice-who"><img class="slice-face" src="./figures/course-introduction/image12.png" alt="Veronica Tollenaar" /><div><strong>Blue ice in Antarctica</strong><span>Veronica Tollenaar</span></div></div>
+      </div>
+      <div class="slice-card">
+        <img class="slice-result" src="./figures/course-introduction/image16.png" alt="Drifting litter patches off Accra" />
+        <div class="slice-who"><img class="slice-face" src="./figures/course-introduction/image17.png" alt="Gabrielė Tijūnaitytė" /><div><strong>Marine litter</strong><span>Gabrielė Tijūnaitytė</span></div></div>
+      </div>
+      <div class="slice-card">
+        <img class="slice-result slice-result-forest" src="./figures/act3/forest-gain-tce.webp" alt="Forest gain in the Swiss Alps mapped by a model" />
+        <div class="slice-who"><img class="slice-face" src="./figures/act3/thien-anh-nguyen.jpeg" alt="Thien-Anh Nguyen" /><div><strong>Forest change in the Alps</strong><span>Thien-Anh Nguyen</span></div></div>
+      </div>
+      <div class="slice-card">
+        <img class="slice-result" src="./figures/act3/slice-plastics.webp" alt="Plastic litter detected among water hyacinths in a river" />
+        <div class="slice-who"><img class="slice-face" src="./figures/course-introduction/image9.png" alt="Giel Hagenbeek" /><div><strong>Plastics in rivers</strong><span>Giel Hagenbeek</span></div></div>
+      </div>
+      <div class="slice-card">
+        <img class="slice-result" src="./figures/act3/slice-wildclip.webp" alt="Camera-trap photos of lions retrieved by a text query" />
+        <div class="slice-who"><img class="slice-face" src="./figures/course-introduction/image19.jpg" alt="Valentin Gabeff" /><div><strong>Wildlife in camera traps</strong><span>Valentin Gabeff</span></div></div>
+      </div>
+      <div class="slice-card">
+        <img class="slice-result" src="./figures/act3/slice-trees.webp" alt="Map of tree species in a Dutch forest region" />
+        <div class="slice-who"><img class="slice-face" src="./figures/course-introduction/image21.jpeg" alt="Takayuki Ishikawa" /><div><strong>Tree species</strong><span>Takayuki Ishikawa</span></div></div>
+      </div>
+    </div>
+    <p class="slice-caption">One expert, one problem, one study at a time</p>
+  </div>
+  <div v-click class="slice-right">
+    <p class="slice-claim">Remote sensing data is <strong>not fully used yet</strong></p>
+    <div class="slice-hero"><span class="slice-num">13×</span><span>downloads per Sentinel-2 image on average …</span></div>
+    <div class="slice-hero"><span class="slice-num">8&nbsp;%</span><span>… but only 8 % of downloads are images older than one year</span></div>
+  </div>
+</div>
+
+<div class="intro-credit">Statistics: Copernicus Sentinel Data Access Annual Report 2022 (Serco for ESA, 2023): Archive Exploitation Ratio for Sentinel-2 (all hubs, since start of operations); age of downloaded Sentinel-2 data (Copernicus Open Access Hub, 2022).</div>
+
+<style>
+.slice { display: grid; grid-template-columns: 1.75fr 1fr; gap: 26px; margin: 2px -20px 0 -30px; align-items: center; }
+.slice-experts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.slice-card { border-radius: 12px; background: #f3f6f9; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+.course-intro .slice-result { display: block; width: 100%; height: 86px; object-fit: cover; }
+.course-intro .slice-result-forest { object-position: 100% 100%; }
+.slice-who { display: flex; align-items: center; gap: 8px; padding: 6px 9px 7px; }
+.course-intro .slice-face { flex: 0 0 auto; width: 36px; height: 36px; border-radius: 50%; object-fit: cover; border: 2px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,.2); }
+.slice-who strong { display: block; font-size: .7rem; line-height: 1.2; color: var(--bonn-blue, #00457c); }
+.slice-who span { display: block; font-size: .58rem; color: var(--bonn-muted, #666); }
+.slice-caption { margin: 10px 0 0; text-align: center; font-size: .95rem; color: var(--bonn-text, #333); }
+.slice-right { padding: 22px 22px; border-radius: 14px; background: #f3f6f9; border-top: 4px solid var(--bonn-blue, #00457c); }
+.slice-claim { margin: 0 0 16px; font-size: 1.25rem; line-height: 1.35; color: var(--bonn-text, #222); }
+.slice-claim strong { color: var(--bonn-blue, #00457c); }
+.slice-hero + .slice-hero { margin-top: 14px; }
+.slice-hero { display: flex; align-items: center; gap: 14px; font-size: .82rem; line-height: 1.35; color: var(--bonn-text, #333); }
+.slice-num { flex: 0 0 auto; min-width: 2.05em; white-space: nowrap; font-size: 2.6rem; font-weight: 700; line-height: 1; color: var(--bonn-blue, #00457c); font-variant-numeric: tabular-nums; }
+</style>
+
+<!--
+Opening of Act III – The Flood: how we use the pile today. Each expert-led study takes only a small slice of it.
+
+Left: six researchers and their results – blue ice (Veronica Tollenaar), marine litter (Gabrielė Tijūnaitytė), forest change (Thien-Anh Nguyen), river plastics among water hyacinths (Giel Hagenbeek), wildlife in camera-trap images (Valentin Gabeff), tree species in the Dutch Forest Inventory (Takayuki Ishikawa). The environmental studies we just saw are super important, and we can measure amazing things with Sentinel-2. But they are expert-driven: an expert reads into a particular problem, acquires the data for one region and period, annotates examples and shows an AI model what to classify in the raw data, and produces a result. With deep learning, too – the AI model needs this guidance. It is a long, work-intensive process, specific to one use case. Industry works much the same way.
+Click – right: this is why we are not using the data to its full potential. ESA's own statistics (Copernicus Sentinel Data Access Annual Report 2022, the last one with these numbers):
+- On average, each Sentinel-2 image was downloaded about 13 times since the start of operations ("Archive Exploitation Ratio" 1:13) …
+- … but almost only when it is fresh: on the Copernicus Open Access Hub, 75 % of Sentinel-2 downloads in 2022 were of images at most 2 days old (on the hubs used by Copernicus services and partners: more than 85–90 %) …
+- … and only 8 % were of images older than one year. (Partly because older images are moved offline after a while and must be requested – but that is exactly the point: the archive is treated as an archive.)
+So: ten years of observations of every place on Earth stay largely untouched – each study takes a small, hand-labelled slice.
+
+Background: newer CDSE reports (2023, 2024) no longer report the age of downloaded data; in 2024, about 20.7 PB were published (Sentinel-2: 84 %) and more than 200 PB delivered to users – including federated clouds.
+-->
+
+---
+class: course-intro
+section: act-3
+sectionTitle: Act III · The Flood
 ---
 # Teaching AI by example: supervised deep learning
 
@@ -794,7 +989,7 @@ Say: Instead of experts looking at every field, we teach a model with examples �
 ---
 class: course-intro
 section: act-3
-sectionTitle: Act III
+sectionTitle: Act III · The Flood
 ---
 # AI models learn patterns from many examples
 
@@ -843,7 +1038,7 @@ Say: We did not teach the model what clouds are – it learned by itself that th
 ---
 class: course-intro
 section: act-3
-sectionTitle: Act III
+sectionTitle: Act III · The Flood
 ---
 # Experts teach – models replicate
 
@@ -885,7 +1080,7 @@ Now: three examples from our work.
 ---
 class: course-intro
 section: act-3
-sectionTitle: Act III
+sectionTitle: Act III · The Flood
 ---
 # Finding meteorites in Antarctic blue ice
 
@@ -900,7 +1095,7 @@ sectionTitle: Act III
 ---
 class: course-intro
 section: act-3
-sectionTitle: Act III
+sectionTitle: Act III · The Flood
 ---
 # Detecting litter in open waters
 
@@ -933,7 +1128,7 @@ Right: work by Gabrielė Tijūnaitytė (Wageningen, Bonn). Off Accra, Ghana, the
 ---
 class: course-intro
 section: act-3
-sectionTitle: Act III
+sectionTitle: Act III · The Flood
 ---
 # Detecting litter in open waters: the Marine Debris Explorer
 
@@ -954,7 +1149,7 @@ Live demo – needs internet. The Marine Debris Explorer (Google Earth Engine ap
 ---
 class: course-intro
 section: act-3
-sectionTitle: Act III
+sectionTitle: Act III · The Flood
 ---
 # Forest change in the Swiss Alps
 
@@ -996,136 +1191,7 @@ Say: No expert could compare 2,660 places through 75 years by eye – the model 
 ---
 class: course-intro
 section: act-3
-sectionTitle: Act III
----
-# Expert-led studies use only a slice of the pile
-
-<div class="slice">
-  <div class="slice-left">
-    <div class="slice-experts">
-      <div class="slice-card">
-        <img class="slice-result" src="./figures/course-introduction/image10.png" alt="Map of blue ice in Antarctica" />
-        <div class="slice-who"><img class="slice-face" src="./figures/course-introduction/image12.png" alt="Veronica Tollenaar" /><div><strong>Blue ice in Antarctica</strong><span>Veronica Tollenaar</span></div></div>
-      </div>
-      <div class="slice-card">
-        <img class="slice-result" src="./figures/course-introduction/image16.png" alt="Drifting litter patches off Accra" />
-        <div class="slice-who"><img class="slice-face" src="./figures/course-introduction/image17.png" alt="Gabrielė Tijūnaitytė" /><div><strong>Marine litter</strong><span>Gabrielė Tijūnaitytė</span></div></div>
-      </div>
-      <div class="slice-card">
-        <img class="slice-result slice-result-forest" src="./figures/act3/forest-gain-tce.webp" alt="Forest gain in the Swiss Alps mapped by a model" />
-        <div class="slice-who"><img class="slice-face" src="./figures/act3/thien-anh-nguyen.jpeg" alt="Thien-Anh Nguyen" /><div><strong>Forest change in the Alps</strong><span>Thien-Anh Nguyen</span></div></div>
-      </div>
-      <div class="slice-card">
-        <img class="slice-result" src="./figures/act3/slice-plastics.webp" alt="Plastic litter detected among water hyacinths in a river" />
-        <div class="slice-who"><img class="slice-face" src="./figures/course-introduction/image9.png" alt="Giel Hagenbeek" /><div><strong>Plastics in rivers</strong><span>Giel Hagenbeek</span></div></div>
-      </div>
-      <div class="slice-card">
-        <img class="slice-result" src="./figures/act3/slice-wildclip.webp" alt="Camera-trap photos of lions retrieved by a text query" />
-        <div class="slice-who"><img class="slice-face" src="./figures/course-introduction/image19.jpg" alt="Valentin Gabeff" /><div><strong>Wildlife in camera traps</strong><span>Valentin Gabeff</span></div></div>
-      </div>
-      <div class="slice-card">
-        <img class="slice-result" src="./figures/act3/slice-trees.webp" alt="Map of tree species in a Dutch forest region" />
-        <div class="slice-who"><img class="slice-face" src="./figures/course-introduction/image21.jpeg" alt="Takayuki Ishikawa" /><div><strong>Tree species</strong><span>Takayuki Ishikawa</span></div></div>
-      </div>
-    </div>
-    <p class="slice-caption">One expert, one problem, one study at a time</p>
-  </div>
-  <div v-click class="slice-right">
-    <p class="slice-claim">Remote sensing data is <strong>not fully used yet</strong></p>
-    <div class="slice-hero"><span class="slice-num">13×</span><span>downloads per Sentinel-2 image on average …</span></div>
-    <div class="slice-hero"><span class="slice-num">8&nbsp;%</span><span>… but only 8 % of downloads are images older than one year</span></div>
-  </div>
-</div>
-
-<div class="intro-credit">Statistics: Copernicus Sentinel Data Access Annual Report 2022 (Serco for ESA, 2023): Archive Exploitation Ratio for Sentinel-2 (all hubs, since start of operations); age of downloaded Sentinel-2 data (Copernicus Open Access Hub, 2022).</div>
-
-<style>
-.slice { display: grid; grid-template-columns: 1.75fr 1fr; gap: 26px; margin: 2px -20px 0 -30px; align-items: center; }
-.slice-experts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-.slice-card { border-radius: 12px; background: #f3f6f9; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
-.course-intro .slice-result { display: block; width: 100%; height: 86px; object-fit: cover; }
-.course-intro .slice-result-forest { object-position: 100% 100%; }
-.slice-who { display: flex; align-items: center; gap: 8px; padding: 6px 9px 7px; }
-.course-intro .slice-face { flex: 0 0 auto; width: 36px; height: 36px; border-radius: 50%; object-fit: cover; border: 2px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,.2); }
-.slice-who strong { display: block; font-size: .7rem; line-height: 1.2; color: var(--bonn-blue, #00457c); }
-.slice-who span { display: block; font-size: .58rem; color: var(--bonn-muted, #666); }
-.slice-caption { margin: 10px 0 0; text-align: center; font-size: .95rem; color: var(--bonn-text, #333); }
-.slice-right { padding: 22px 22px; border-radius: 14px; background: #f3f6f9; border-top: 4px solid var(--bonn-blue, #00457c); }
-.slice-claim { margin: 0 0 16px; font-size: 1.25rem; line-height: 1.35; color: var(--bonn-text, #222); }
-.slice-claim strong { color: var(--bonn-blue, #00457c); }
-.slice-hero + .slice-hero { margin-top: 14px; }
-.slice-hero { display: flex; align-items: center; gap: 14px; font-size: .82rem; line-height: 1.35; color: var(--bonn-text, #333); }
-.slice-num { flex: 0 0 auto; min-width: 2.05em; white-space: nowrap; font-size: 2.6rem; font-weight: 700; line-height: 1; color: var(--bonn-blue, #00457c); font-variant-numeric: tabular-nums; }
-</style>
-
-<!--
-Limitation of supervised deep learning – and of how we use the pile.
-
-Left: six researchers and their results – blue ice (Veronica Tollenaar), marine litter (Gabrielė Tijūnaitytė), forest change (Thien-Anh Nguyen), river plastics among water hyacinths (Giel Hagenbeek), wildlife in camera-trap images (Valentin Gabeff), tree species in the Dutch Forest Inventory (Takayuki Ishikawa). The environmental studies we just saw are super important, and we can measure amazing things with Sentinel-2. But they are expert-driven: an expert reads into a particular problem, acquires the data for one region and period, annotates examples and shows an AI model what to classify in the raw data, and produces a result. With deep learning, too – the AI model needs this guidance. It is a long, work-intensive process, specific to one use case. Industry works much the same way.
-Click – right: this is why we are not using the data to its full potential. ESA's own statistics (Copernicus Sentinel Data Access Annual Report 2022, the last one with these numbers):
-- On average, each Sentinel-2 image was downloaded about 13 times since the start of operations ("Archive Exploitation Ratio" 1:13) …
-- … but almost only when it is fresh: on the Copernicus Open Access Hub, 75 % of Sentinel-2 downloads in 2022 were of images at most 2 days old (on the hubs used by Copernicus services and partners: more than 85–90 %) …
-- … and only 8 % were of images older than one year. (Partly because older images are moved offline after a while and must be requested – but that is exactly the point: the archive is treated as an archive.)
-So: ten years of observations of every place on Earth stay largely untouched – each study takes a small, hand-labelled slice.
-
-Background: newer CDSE reports (2023, 2024) no longer report the age of downloaded data; in 2024, about 20.7 PB were published (Sentinel-2: 84 %) and more than 200 PB delivered to users – including federated clouds.
--->
-
----
-class: course-intro
-section: act-3
-sectionTitle: Act III
----
-# Beyond what experts can see
-
-<div class="beyond">
-  <div class="beyond-seen">
-    <div class="beyond-head"><carbon-view /> What we can annotate</div>
-    <img src="./figures/act1/sentinel2-poppelsdorf/2025-06-19.png" alt="True-colour Sentinel-2 image of Bonn-Poppelsdorf" />
-    <p>Images that look like photos – what our eyes are trained for</p>
-  </div>
-  <div v-click class="beyond-hidden">
-    <div class="beyond-head"><carbon-view-off /> What is hard for us to read</div>
-    <div class="beyond-grid">
-      <div><carbon-satellite-radar /><strong>Radar</strong><span>sees through clouds, at night</span></div>
-      <div><carbon-layers /><strong>13 spectral bands</strong><span>colours beyond the visible</span></div>
-      <div><carbon-chart-line-data /><strong>Time series</strong><span>every few days, for years</span></div>
-      <div><carbon-mountain /><strong>Elevation</strong><span>terrain and height</span></div>
-      <div><carbon-temperature /><strong>Weather &amp; climate</strong><span>rain, temperature, wind</span></div>
-      <div><carbon-sprout /><strong>Field data</strong><span>soil, species, crops</span></div>
-    </div>
-  </div>
-</div>
-
-<div v-click class="beyond-message">Many patterns only appear <strong>across these modalities</strong> – beyond what any of us can perceive.<br />Geospatial foundation models can learn them.</div>
-
-<style>
-.beyond { display: grid; grid-template-columns: .8fr 1.5fr; gap: 26px; margin-top: 8px; align-items: start; }
-.beyond-head { display: flex; align-items: center; gap: 8px; font-size: .9rem; font-weight: 700; color: var(--bonn-blue, #00457c); padding-bottom: 5px; margin-bottom: 10px; border-bottom: 2px solid var(--bonn-blue, #00457c); }
-.beyond-head svg { font-size: 1.2rem; }
-.course-intro .beyond-seen img { display: block; width: 100%; height: 205px; object-fit: cover; image-rendering: pixelated; filter: brightness(1.6); border-radius: 8px; }
-.beyond-seen p { margin: 8px 0 0; font-size: .72rem; color: var(--bonn-text, #333); }
-.beyond-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
-.beyond-grid > div { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; padding: 12px; border-radius: 10px; background: #f3f6f9; }
-.beyond-grid svg { font-size: 1.7rem; color: var(--bonn-blue, #00457c); margin-bottom: 4px; }
-.beyond-grid strong { font-size: .8rem; color: var(--bonn-blue, #00457c); }
-.beyond-grid span { font-size: .66rem; color: var(--bonn-text, #333); line-height: 1.3; }
-.beyond-message { margin-top: 16px; text-align: center; font-size: 1.05rem; line-height: 1.45; color: var(--bonn-text, #222); }
-.beyond-message strong { color: var(--bonn-blue, #00457c); }
-</style>
-
-<!--
-Transition to foundation models. The examples we just saw – meteorites, litter, forests – have one thing in common: experts annotated what they could see, and the model learned to replicate it. So supervised learning is limited by what we can process and understand visually.
-
-Left: we are good at images that look like photos – that is what our eyes are trained for.
-Click: but geodata is much more: radar that sees through clouds and at night, 13 spectral bands (and more) beyond visible colours, dense time series over years, elevation, weather and climate, field measurements. These are hard to interpret for us – even for experts.
-Click: many patterns only become visible when you combine these modalities – they are hidden in any single one, and beyond what any one of us can perceive. There is a lot of potential in these patterns – and this is where geospatial foundation models come in: they merge the patterns from different modalities.
--->
-
----
-class: course-intro
-section: act-3
-sectionTitle: Act III
+sectionTitle: Act III · The Flood
 ---
 # Remote sensing foundation models
 
@@ -1151,7 +1217,7 @@ Say: These models are a big step – they merge all the different sensors. But t
 ---
 class: course-intro
 section: act-3
-sectionTitle: Act III
+sectionTitle: Act III · The Flood
 ---
 # There is no ChatGPT for our planet – yet.
 
@@ -1198,7 +1264,7 @@ Click: The question is: how could such a model learn, without an expert labellin
 ---
 class: course-intro
 section: act-3
-sectionTitle: Act III
+sectionTitle: Act III · The Flood
 ---
 # Two things we need to change in AI for geodata
 
@@ -1245,7 +1311,7 @@ Click: 2. We don't use geospatial training objectives. Today's foundation models
 ---
 class: course-intro
 section: act-3
-sectionTitle: Act III
+sectionTitle: Act III · The Flood
 ---
 # My take: Why Geospatial Foundation Models fail
 
@@ -1295,13 +1361,33 @@ Click – right: we should ask a different question: what makes this place uniqu
 layout: bonn-section
 sectionColor: "#ff7900"
 section: act-4
-sectionTitle: Act IV
+sectionTitle: Act IV · The Game
 ---
 # <span class="act-label">Act IV</span> The Game
 
-<p class="act-logline">What a game can teach<br />a machine about the world.<span class="act4-explain"><strong>GeoGuessR:</strong> you see a single street-level photo from somewhere on Earth – and have to guess where it was taken.</span></p>
+<p class="act-logline">What a game can teach<br />a machine about the world.</p>
 
-<div class="act4-video">
+<div class="act-stage"><img src="./figures/acts/act4-stage.webp" alt="Watercolour stage scene for Act IV – The Game: a jester with a telescope looks at photos of places and a map with a location pin, like a game of GeoGuessr" /></div>
+
+<style>
+.bonn-section-content > .act-stage { grid-column: 2; grid-row: 1 / 3; position: absolute; inset: 0; margin: 0; overflow: hidden; z-index: 0; }
+.bonn-section-content > .act-stage img { display: block; width: 100%; height: 100%; max-height: none; margin: 0; object-fit: cover; object-position: 50% 42%; }
+.bonn-section-content > .act-logline { grid-column: 1; grid-row: 2; align-self: end; margin: 0 28px 84px 72px; color: var(--bonn-section-text-color); opacity: .9; }
+</style>
+
+<!--
+Act IV: the solution comes from an unexpected place – a game.
+-->
+
+---
+class: course-intro
+section: act-4
+sectionTitle: Act IV · The Game
+---
+# We can learn an amazing mental map of our environment
+
+<div class="rb">
+<div class="act4-video rb-video">
   <video src="./figures/rainbolt.mp4" poster="./figures/rainbolt-poster.jpg" playsinline preload="auto" aria-label="YouTube short: Trevor Rainbolt plays GeoGuessr and recognises the island from the rocks in a single image"
     @click="e => { const v = e.currentTarget; if (v.paused) v.play(); else v.pause(); }"
     @play="e => e.currentTarget.parentElement.classList.add('is-playing')"
@@ -1311,34 +1397,50 @@ sectionTitle: Act IV
   <div class="act4-video-mask" aria-hidden="true"></div>
   <button class="act4-play" type="button" aria-label="Play video" @click="e => { const v = e.currentTarget.parentElement.querySelector('video'); v.muted = false; v.currentTime = v.ended ? 0 : v.currentTime; v.play(); }"><carbon-play-filled-alt /> Play</button>
 </div>
+  <div class="rb-text">
+    <img class="rb-gg" src="./figures/geoguessr-logo.png" alt="GeoGuessR" />
+    <p class="rb-explain"><strong>GeoGuessR:</strong> you see a single street-level photo from somewhere on Earth – and have to guess where it was taken. Trevor Rainbolt is one of the best players in the world.</p>
+    <div class="rb-icons">
+      <svg viewBox="0 0 100 60" aria-hidden="true"><path d="M2 18 H58 V2 L98 30 L58 58 V42 H2 Z" fill="#5f625f" stroke="#222" stroke-width="2" /></svg>
+      <img src="./figures/icon-brain.svg" alt="Brain" />
+      <img src="./figures/icon-map.svg" alt="Map" />
+    </div>
+    <p class="rb-claim">A detailed <strong><em>mental map</em></strong><br />allows Trevor Rainbolt to<br />connect unique <strong>concepts</strong><br />to precise locations</p>
+    <div class="act4-credit">Video: Trevor Rainbolt – professional GeoGuessr player · YouTube Short: <a href="https://youtube.com/shorts/OV6SYabHM_w" target="_blank" rel="noopener noreferrer">youtube.com/shorts/OV6SYabHM_w</a></div>
+  </div>
+</div>
 
-<div class="act4-credit">Video: Trevor Rainbolt – professional GeoGuessr player · YouTube Short: <a href="https://youtube.com/shorts/OV6SYabHM_w" target="_blank" rel="noopener noreferrer">youtube.com/shorts/OV6SYabHM_w</a></div>
 
 <style>
-.bonn-section-content > .act4-video { grid-column: 2; grid-row: 1 / 3; align-self: center; justify-self: center; position: relative; height: 470px; aspect-ratio: 9 / 16; border-radius: 14px; overflow: hidden; box-shadow: 0 6px 22px rgba(0,0,0,.25); background: #000; }
-.act4-video video { display: block; width: 100%; height: 100%; object-fit: cover; }
-.act4-video video { cursor: pointer; }
+.rb { display: grid; grid-template-columns: auto 1fr; gap: 44px; align-items: center; height: 344px; margin-top: -6px; }
+.rb-explain { margin: 0 0 14px; font-size: .9rem; line-height: 1.45; color: var(--bonn-text, #333); }
+.rb-explain strong { color: #ff7900; }
+.rb-icons { display: flex; align-items: center; justify-content: flex-end; gap: 20px; margin: 0 0 10px; }
+.course-intro .rb-icons img { width: 70px; height: 70px; }
+.rb-icons svg { width: 70px; height: 44px; }
+.rb-claim { margin: 0; text-align: right; font-size: 1.25rem; line-height: 1.35; color: var(--bonn-text, #222); }
+.rb-claim strong { color: var(--bonn-blue, #00457c); }
+.course-intro img.rb-gg { display: block; height: 30px; width: auto; margin: 0 0 10px; }
+.rb-video { position: relative; height: 344px; aspect-ratio: 9 / 16; border-radius: 14px; overflow: hidden; box-shadow: 0 6px 22px rgba(0,0,0,.25); background: #000; }
+.act4-video video { display: block; width: 100%; height: 100%; object-fit: cover; cursor: pointer; }
 .act4-play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: flex; align-items: center; gap: 8px; padding: 12px 22px; border: 0; border-radius: 999px; background: #ff7900; color: #fff; font-size: 1.05rem; font-weight: 700; box-shadow: 0 4px 16px rgba(0,0,0,.35); cursor: pointer; z-index: 3; transition: opacity .3s ease, transform .2s ease; }
 .act4-play:hover { transform: translate(-50%, -50%) scale(1.05); }
 .act4-play svg { font-size: 1.3rem; }
 .act4-video.is-playing .act4-play { opacity: 0; pointer-events: none; }
 .act4-video-mask { position: absolute; left: 0; right: 0; top: 38.7%; height: 9.5%; background: #fff; pointer-events: none; }
-.bonn-section-content > .act-logline { grid-column: 1; grid-row: 2; align-self: end; margin: 0 72px 84px; color: var(--bonn-section-text-color); opacity: .9; }
-.act4-explain { display: block; margin-top: 14px; font-size: .8rem; line-height: 1.45; font-weight: 400; opacity: .95; max-width: 340px; }
-.act4-explain strong { font-weight: 700; }
-.bonn-section-content > .act4-credit { grid-column: 1; grid-row: 2; align-self: end; margin: 0 72px 22px; font-size: .55rem; color: var(--bonn-section-text-color); opacity: .7; }
-.bonn-section-content > .act4-credit a { color: inherit; border-bottom: 1px solid currentColor; }
+.act4-credit { margin-top: 14px; text-align: right; font-size: .55rem; color: var(--bonn-muted, #666); }
+.act4-credit a { color: inherit; border-bottom: 1px solid currentColor; }
 </style>
 
 <!--
-Act IV: the solution comes from an unexpected place – a game.
-
-Right: Trevor Rainbolt, one of the best GeoGuessr players in the world, sees a single image – a few rocks and bushes – and knows which island he is on. Press the orange Play button to start the video (with sound); click the video to pause or resume.
+GeoGuessR: you see a single street-level photo from somewhere on Earth and have to guess where it was taken.
+Left: Trevor Rainbolt, one of the best GeoGuessr players in the world, sees a single image – a few rocks and bushes – and knows which island he is on. Press the orange Play button to start the video (with sound); click the video to pause or resume.
+Right: what makes this possible is a detailed mental map – it connects unique concepts (rocks, vegetation, road markings) to precise locations.
 -->
 
 ---
 section: act-4
-sectionTitle: Act IV
+sectionTitle: Act IV · The Game
 ---
 # GeoGuessR
 
@@ -1359,50 +1461,9 @@ sectionTitle: Act IV
 </div>
 
 ---
-section: act-4
-sectionTitle: Act IV
----
-# We can learn an amazing mental map of our environment
-
-<div class="mt-2 grid grid-cols-[210px_1fr] gap-8 items-start">
-
-<div class="relative h-[340px] w-[191px] overflow-hidden rounded-lg shadow">
-  <video controls muted playsinline preload="metadata" poster="./figures/rainbolt-poster.jpg" class="h-full w-full object-cover">
-    <source src="./figures/rainbolt.mp4" type="video/mp4" />
-  </video>
-  <!-- hides the burned-in caption of the original short -->
-  <div class="pointer-events-none absolute inset-x-0 bg-white" style="top: 38.7%; height: 9.5%;"></div>
-</div>
-
-<div>
-  <div class="flex items-center gap-6">
-    <svg viewBox="0 0 100 60" class="h-[70px] w-[90px]" aria-hidden="true"><path d="M2 18 H58 V2 L98 30 L58 58 V42 H2 Z" fill="#5f625f" stroke="#222" stroke-width="2" /></svg>
-    <img src="./figures/icon-brain.svg" class="h-[90px] w-[90px]" alt="Brain" />
-    <img src="./figures/icon-map.svg" class="h-[90px] w-[90px]" alt="Map" />
-  </div>
-
-  <div class="mt-8 text-right text-2xl leading-snug">
-    Detailed <strong><em>mental map</em></strong><br />
-    allows Trevor Rainbolt to<br />
-    connect unique <strong>concepts</strong><br />
-    to precise locations
-  </div>
-
-  <div class="mt-6 flex items-end justify-between text-[0.7rem] leading-snug text-gray-600">
-    <img src="./figures/geoguessr-logo.png" class="h-[40px] w-auto" alt="GeoGuessr" />
-    <div>
-      Trevor Rainbolt – Professional GeoGuessr player<br />
-      YouTube Short: <a href="https://youtube.com/shorts/OV6SYabHM_w" target="_blank" rel="noopener noreferrer">youtube.com/shorts/OV6SYabHM_w</a>
-    </div>
-  </div>
-</div>
-
-</div>
-
----
 class: course-intro
 section: act-4
-sectionTitle: Act IV
+sectionTitle: Act IV · The Game
 ---
 # Geolocalization: vision and a mental map
 
@@ -1461,7 +1522,7 @@ Next slide: we can teach exactly this to AI models.
 ---
 class: course-intro
 section: act-4
-sectionTitle: Act IV
+sectionTitle: Act IV · The Game
 ---
 # Emulating GeoGuessR with AI models
 
@@ -1530,7 +1591,7 @@ Once trained, the location encoder holds a mental map of the whole Earth.
 ---
 class: course-intro
 section: act-4
-sectionTitle: Act IV
+sectionTitle: Act IV · The Game
 ---
 # Teaching a neural network to play GeoGuessr
 
@@ -1554,7 +1615,7 @@ In a collaboration with Microsoft we emulate playing GeoGuessr: the network sees
 ---
 class: course-intro
 section: act-4
-sectionTitle: Act IV
+sectionTitle: Act IV · The Game
 ---
 # Explore SatCLIP AI's Mental Map of Similar Places
 
@@ -1572,14 +1633,79 @@ Suggested story: click Bonn – the similar places are not only near Bonn, but a
 -->
 
 ---
+class: course-intro
+section: act-4
+sectionTitle: Act IV · The Game
+---
+# What is SatCLIP's mental map good for?
+
+<div class="use-grid">
+  <div class="use-card"><div class="use-head"><carbon-ai-generate class="use-icon" /><strong>Image generation</strong></div><span>Synthetic satellite images that fit the place</span><em><a href="https://doi.org/10.1109/CVPRW63382.2024.00051" target="_blank" rel="noopener noreferrer">GeoSynth, CVPRW 2024</a></em></div>
+  <div class="use-card"><div class="use-head"><carbon-zoom-in class="use-icon" /><strong>Sharper images</strong></div><span>Super-resolution that knows the landscape</span><em><a href="https://doi.org/10.1109/WACV61041.2025.00598" target="_blank" rel="noopener noreferrer">Panangian &amp; Bittner, WACV 2025</a></em></div>
+  <div class="use-card"><div class="use-head"><carbon-sprout class="use-icon" /><strong>Species ranges</strong></div><span>Where plant species live across Europe</span><em><a href="https://doi.org/10.1111/2041-210x.70200" target="_blank" rel="noopener noreferrer">MaskSDM, Zbinden et al. 2025</a></em></div>
+  <div class="use-card"><div class="use-head"><carbon-earth-filled class="use-icon" /><strong>Plant traits</strong></div><span>Global trait maps from citizen-science photos</span><em><a href="https://doi.org/10.1609/aaai.v40i46.41272" target="_blank" rel="noopener noreferrer">PlantTraitNet, AAAI 2026</a></em></div>
+  <div class="use-card"><div class="use-head"><carbon-tree class="use-icon" /><strong>Individual trees</strong></div><span>Single trees mapped across whole countries</span><em><a href="https://arxiv.org/abs/2508.21437" target="_blank" rel="noopener noreferrer">Trees as Gaussians, 2025</a></em></div>
+  <div class="use-card"><div class="use-head"><carbon-windy class="use-icon" /><strong>Air quality</strong></div><span>PM2.5 – even at brand-new stations</span><em><a href="https://doi.org/10.1080/15481603.2025.2594797" target="_blank" rel="noopener noreferrer">GIScience &amp; RS 2025</a> · <a href="https://doi.org/10.1109/M2GARSS67833.2026.11582769" target="_blank" rel="noopener noreferrer">M2GARSS 2026</a></em></div>
+  <div class="use-card"><div class="use-head"><carbon-user-multiple class="use-icon" /><strong>Health &amp; society</strong></div><span>Filling gaps in health and socio-economic data</span><em><a href="https://arxiv.org/abs/2411.07207" target="_blank" rel="noopener noreferrer">Google PDFM, 2024</a></em></div>
+  <div class="use-card"><div class="use-head"><carbon-snowflake class="use-icon" /><strong>Arctic</strong></div><span>Permafrost landforms and infrastructure</span><em><a href="https://doi.org/10.1109/JSTARS.2025.3648673" target="_blank" rel="noopener noreferrer">Perera et al., IEEE JSTARS 2025</a></em></div>
+  <div class="use-card"><div class="use-head"><carbon-building class="use-icon" /><strong>Cultural heritage</strong></div><span>Spotting looted archaeological sites</span><em><a href="https://doi.org/10.1109/WACVW68408.2026.00093" target="_blank" rel="noopener noreferrer">Tadesse et al., WACVW 2026</a></em></div>
+  <div class="use-card"><div class="use-head"><carbon-umbrella class="use-icon" /><strong>Insurance</strong></div><span>Location knowledge for natural risks</span><em><a href="https://arxiv.org/abs/2511.17954" target="_blank" rel="noopener noreferrer">Holvoet et al. 2025</a></em></div>
+  <div class="use-card use-ongoing"><div class="use-head"><carbon-rain-drop class="use-icon" /><strong>Amazon forests</strong></div><span>Plant functional types where field data are scarce</span><em>ongoing, Wageningen</em></div>
+  <div class="use-card use-summary"><span class="use-big">≈300</span><strong>citations of SatCLIP</strong><span>One model – many applications</span></div>
+</div>
+
+<div class="intro-credit">Sastry et al. (2024) GeoSynth, CVPRW · Panangian &amp; Bittner (2025) WACV · Zbinden et al. (2025) Methods Ecol. Evol. · Sharma et al. (2026) PlantTraitNet, AAAI · Gominski et al. (2025) Trees as Gaussians · Karimzadeh et al. (2025) GIScience &amp; RS · SATCLIP-GNN (2026) M2GARSS · Agarwal et al. (2024) PDFM · Perera et al. (2025) IEEE JSTARS · Tadesse et al. (2026) WACVW · Holvoet et al. (2025)</div>
+
+<style>
+.use-grid { position: absolute; left: 128px; right: 128px; top: 136px; bottom: 74px; display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: repeat(3, 1fr); gap: 8px; }
+.use-card { display: flex; flex-direction: column; gap: 3px; padding: 7px 10px; border-radius: 10px; background: #f3f6f9; border-top: 3px solid var(--bonn-blue, #00457c); min-height: 0; }
+.use-head { display: flex; align-items: center; gap: 7px; }
+.use-icon { flex: 0 0 auto; font-size: 1.2rem; color: var(--bonn-blue, #00457c); }
+.use-card strong { font-size: .7rem; line-height: 1.15; color: var(--bonn-blue, #00457c); }
+.use-card span { font-size: .58rem; line-height: 1.3; color: var(--bonn-text, #333); }
+.use-card em { margin-top: auto; font-size: .5rem; font-style: normal; color: var(--bonn-muted, #777); }
+.use-ongoing { border-top-color: #ff7900; background: #fff4ea; }
+.use-ongoing .use-icon { color: #ff7900; }
+.use-summary { justify-content: center; align-items: center; text-align: center; background: var(--bonn-blue, #00457c); border-top-color: var(--bonn-blue, #00457c); }
+.use-summary .use-big { font-size: 1.8rem; font-weight: 700; line-height: 1; color: #fff; }
+.use-summary strong { color: #fff; }
+.use-summary span { color: #d6e4f2; }
+.intro-credit { font-size: .46rem !important; }
+.use-card em a { color: inherit; text-decoration: none; border-bottom: 1px dotted currentColor; }
+.use-card em a:hover { color: var(--bonn-blue, #00457c); }
+</style>
+
+<!--
+Why are we doing this? A mental map of the Earth is useful far beyond the game. SatCLIP – the location encoder you just explored – is already used by many other groups, for very different applications. Every card is a published study that uses SatCLIP (checked in the full text), except the orange one, which is ongoing work.
+
+- Generating satellite images: GeoSynth conditions an image generator on SatCLIP, so it knows what a place should look like.
+- Sharper satellite images: super-resolution that takes the location into account.
+- Species distributions: where plant species live across Europe (Zbinden, Tuia et al.) – SatCLIP features as predictors.
+- Plant traits worldwide, mapping individual trees.
+- Air quality: PM2.5 predictions, even at new measuring stations without history.
+- Population, health and society: Google's Population Dynamics Foundation Model uses SatCLIP as an extra signal.
+- Arctic infrastructure, looted archaeological sites, insurance risk.
+- Ongoing: plant functional types in the Amazon (Wageningen) – not yet published.
+About 300 papers cite SatCLIP (Semantic Scholar, November 2026). Not all of them use it, but many build on it – one model, many applications.
+-->
+
+---
 layout: bonn-section
 sectionColor: "#00457c"
 section: act-5
-sectionTitle: Act V
+sectionTitle: Act V · The Work
 ---
-# <span class="act-label">Act V</span> Future Outlook
+# <span class="act-label">Act V</span> The Work
 
 <p class="act-logline">What we are building now –<br />and how you can join.</p>
+
+<div class="act-stage"><img src="./figures/acts/act5-stage.webp" alt="Watercolour stage scene for Act V – The Work: a scholar in Elizabethan costume writing at a desk under a banner reading From Complexity to Insight" /></div>
+
+<style>
+.bonn-section-content > .act-stage { grid-column: 2; grid-row: 1 / 3; position: absolute; inset: 0; margin: 0; overflow: hidden; z-index: 0; }
+.bonn-section-content > .act-stage img { display: block; width: 100%; height: 100%; max-height: none; margin: 0; object-fit: cover; object-position: 50% 42%; }
+.bonn-section-content > .act-logline { grid-column: 1; grid-row: 2; align-self: end; margin: 0 28px 84px 72px; color: var(--bonn-section-text-color); opacity: .9; }
+</style>
 
 <!--
 Act V: a look at what my group is doing right now.
@@ -1588,7 +1714,7 @@ Act V: a look at what my group is doing right now.
 ---
 class: course-intro
 section: act-5
-sectionTitle: Act V
+sectionTitle: Act V · The Work
 ---
 # Earth Embeddings: Learning Mental Maps in Neural Nets
 
@@ -1649,7 +1775,72 @@ The programme is named after Emmy Noether (1882–1935), one of the most importa
 ---
 class: course-intro
 section: act-5
-sectionTitle: Act V
+sectionTitle: Act V · The Work
+---
+# Neural Earth Fields Hackathon in Bonn
+
+<p class="nef-facts"><strong>Benchmark &amp; Hackathon</strong> · 7–8 December 2026 · University of Bonn · 24-hour sprint · <a href="https://neuralearthfields.github.io" target="_blank" rel="noopener noreferrer">neuralearthfields.github.io</a></p>
+
+<div class="nef-stage"><NeuralFieldsParticipants /></div>
+
+<div class="nef-sponsors">
+  <span class="nef-sponsors-label">Main sponsors</span>
+  <img src="./figures/act5/sponsors/tra-modelling.webp" alt="TRA Modelling – University of Bonn" />
+  <img src="./figures/act5/sponsors/taylor-geospatial.svg" alt="Taylor Geospatial" />
+  <span class="nef-sponsor-pair"><img src="./figures/act5/sponsors/asterisk-labs.png" alt="Asterisk Labs" /><img src="./figures/act5/sponsors/asterisk-labs_1.png" alt="Earth Compress" /><small>Asterisk Labs<br />through Earth Compress</small></span>
+</div>
+
+<style>
+.nef-facts { margin: -2px 0 10px; font-size: .78rem; color: var(--bonn-text, #333); }
+.nef-facts strong { color: #ff7900; }
+.nef-stage { position: absolute; left: 128px; right: 50px; top: 160px; bottom: 96px; }
+.nef-sponsors { position: absolute; left: 128px; right: 200px; bottom: 34px; height: 52px; display: flex; align-items: center; gap: 30px; padding: 0 16px; border-radius: 10px; background: #f3f6f9; }
+.nef-sponsors-label { font-size: .7rem; font-weight: 700; color: #ff7900; white-space: nowrap; }
+.course-intro .nef-sponsors img { height: 34px; width: auto; }
+.nef-sponsor-pair { display: flex; align-items: center; gap: 8px; }
+.course-intro .nef-sponsor-pair img { height: 34px; }
+.nef-sponsor-pair small { font-size: .55rem; line-height: 1.25; color: var(--bonn-text, #333); }
+</style>
+
+<!--
+Main sponsors: TRA Modelling (University of Bonn), Taylor Geospatial, and Asterisk Labs through Earth Compress.
+
+Next week (7–8 December 2026) we bring twelve excellent early-career researchers from across Europe – and one from Colombia – to Bonn for the Neural Earth Fields benchmark and hackathon: a 24-hour overnight sprint, six teams, learning continuous representations of our planet.
+Hover over a participant card or a dot on the map: their line to Bonn lights up. Tromsø, Uppsala, London, Paris, Liège, Leuven, Genoa, Salzburg, Berlin, Münster, Osnabrück – and Santander in Colombia.
+-->
+
+---
+class: course-intro
+section: act-5
+sectionTitle: Act V · The Work
+---
+# Research across borders and disciplines
+
+<div class="stl">
+  <figure class="stl-main"><img src="./figures/act5/stlouis-freqsphere.jpg" alt="Two researchers present their project idea 'FreqSphere' in front of a whiteboard: a frequency analysis of SatCLIP L10 and L40 embeddings" /></figure>
+  <figure class="stl-side"><img src="./figures/act5/stlouis-team.jpg" alt="About twenty researchers sit around tables in a meeting room and listen to the presentation" /></figure>
+</div>
+
+<p class="stl-caption"><strong>St. Louis, November 2026</strong> – researchers from different countries and disciplines plan together how to advance the research. Here: a team pitches "FreqSphere", a frequency analysis of the SatCLIP embeddings you just explored.</p>
+
+<style>
+.stl { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 8px; }
+.stl figure { margin: 0; }
+.course-intro .stl img { display: block; width: 100%; height: 290px; object-fit: cover; border-radius: 10px; box-shadow: 0 3px 12px rgba(0,0,0,.18); }
+.course-intro .stl-main img { object-position: 50% 45%; }
+.stl-caption { margin: 14px 0 0; font-size: .85rem; line-height: 1.45; color: var(--bonn-text, #333); }
+.stl-caption strong { color: var(--bonn-blue, #00457c); }
+</style>
+
+<!--
+What our work looks like in practice. Two weeks ago in St. Louis, at Taylor Geospatial: an international, multidisciplinary group – computer scientists, geographers, remote sensing and environmental researchers – planning how to advance the research together.
+Left: one team pitches its idea "FreqSphere" – they take SatCLIP embeddings (L10 and L40), run a 2D Fourier transform per embedding dimension and compare which spatial frequencies each model captures. Exactly the kind of mental map you just explored on the interactive globe.
+-->
+
+---
+class: course-intro
+section: act-5
+sectionTitle: Act V · The Work
 ---
 # Neural Fields of the World – Taylor Geospatial
 
@@ -1700,72 +1891,72 @@ Neural Fields of the World (NeuralFTW) by the Taylor Geospatial: a neural field 
 ---
 class: course-intro
 section: act-5
-sectionTitle: Act V
+sectionTitle: Act V · The Work
 ---
-# Neural Earth Fields Hackathon in Bonn
+# Become part of it: study with us in Bonn
 
-<p class="nef-facts"><strong>Benchmark &amp; Hackathon</strong> · 7–8 December 2026 · University of Bonn · 24-hour sprint · <a href="https://neuralearthfields.github.io" target="_blank" rel="noopener noreferrer">neuralearthfields.github.io</a></p>
+<p class="join-lead">Many paths lead into this research:</p>
 
-<div class="nef-stage"><NeuralFieldsParticipants /></div>
-
-<div class="nef-sponsors">
-  <span class="nef-sponsors-label">Main sponsors</span>
-  <img src="./figures/act5/sponsors/tra-modelling.webp" alt="TRA Modelling – University of Bonn" />
-  <img src="./figures/act5/sponsors/taylor-geospatial.svg" alt="Taylor Geospatial" />
-  <span class="nef-sponsor-pair"><img src="./figures/act5/sponsors/asterisk-labs.png" alt="Asterisk Labs" /><img src="./figures/act5/sponsors/asterisk-labs_1.png" alt="Earth Compress" /><small>Asterisk Labs<br />through Earth Compress</small></span>
+<div class="join">
+  <div class="join-paths">
+    <div><carbon-earth /><strong>Geography</strong></div>
+    <div><carbon-code /><strong>Computer Science</strong></div>
+    <div><carbon-function-math /><strong>Mathematics</strong></div>
+    <div><carbon-chemistry /><strong>Physics</strong></div>
+    <div><carbon-tools /><strong>Engineering</strong></div>
+    <p class="join-contact">Questions? Talk to us – <strong>meo-lab.com</strong></p>
+  </div>
+  <div class="join-highlights">
+    <div class="join-card join-geodesy">
+      <div class="join-head"><carbon-satellite /><strong>Geodesy and Geoinformation</strong></div>
+      <p>A long tradition in Bonn – and very few students: plenty of professors per student and a personal, high-quality education. <strong>Guaranteed.</strong></p>
+      <div class="join-btns"><a class="join-btn" href="https://www.uni-bonn.de/de/studium/studienangebot/studiengaenge-a-z/geodasie-und-geoinformation-bsc" target="_blank" rel="noopener noreferrer">B.Sc. <carbon-arrow-up-right /></a><a class="join-btn" href="https://www.uni-bonn.de/de/studium/studienangebot/studiengaenge-a-z/geodasie-und-geoinformation-msc" target="_blank" rel="noopener noreferrer">M.Sc. <carbon-arrow-up-right /></a></div>
+    </div>
+    <div class="join-card">
+      <div class="join-head"><carbon-wheat /><strong>Agricultural Economics</strong></div>
+      <p>Where satellite data meets farms, food and markets – an adjacent programme with direct links to this research.</p>
+      <div class="join-btns"><a class="join-btn" href="https://www.uni-bonn.de/en/studying/degree-programs/degree-programs-a-z/agricultural-and-food-economics-msc" target="_blank" rel="noopener noreferrer">M.Sc. Agricultural and Food Economics (AFECO) <carbon-arrow-up-right /></a></div>
+    </div>
+    <div class="join-dynamic"><carbon-direction-fork /><p>There is no single right degree: this field changes fast. <strong>Stay curious, change topics, move into new fields.</strong></p></div>
+  </div>
 </div>
 
+
 <style>
-.nef-facts { margin: -2px 0 10px; font-size: .78rem; color: var(--bonn-text, #333); }
-.nef-facts strong { color: #ff7900; }
-.nef-stage { position: absolute; left: 50px; right: 50px; top: 160px; bottom: 96px; }
-.nef-sponsors { position: absolute; left: 50px; right: 200px; bottom: 34px; height: 52px; display: flex; align-items: center; gap: 30px; padding: 0 16px; border-radius: 10px; background: #f3f6f9; }
-.nef-sponsors-label { font-size: .7rem; font-weight: 700; color: #ff7900; white-space: nowrap; }
-.course-intro .nef-sponsors img { height: 34px; width: auto; }
-.nef-sponsor-pair { display: flex; align-items: center; gap: 8px; }
-.course-intro .nef-sponsor-pair img { height: 34px; }
-.nef-sponsor-pair small { font-size: .55rem; line-height: 1.25; color: var(--bonn-text, #333); }
+.join-lead { margin: -6px 0 8px; font-size: 1rem; color: var(--bonn-text, #333); }
+.join { display: grid; grid-template-columns: .85fr 1.15fr; gap: 26px; align-items: start; }
+.join-paths { display: grid; grid-template-columns: 1fr; gap: 8px; }
+.join-paths > div { display: flex; align-items: center; gap: 12px; padding: 9px 14px; border-radius: 10px; background: #f3f6f9; }
+.join-paths svg { font-size: 1.5rem; color: var(--bonn-blue, #00457c); flex: 0 0 auto; }
+.join-paths strong { font-size: .9rem; color: var(--bonn-blue, #00457c); }
+.join-highlights { display: grid; gap: 8px; }
+.join-card { padding: 9px 14px; border-radius: 12px; background: #f3f6f9; border-left: 5px solid var(--bonn-blue, #00457c); }
+.join-geodesy { background: #fff6e0; border-left-color: var(--bonn-yellow, #fcba00); }
+.join-head { display: flex; align-items: center; gap: 10px; }
+.join-head svg { font-size: 1.6rem; color: var(--bonn-blue, #00457c); flex: 0 0 auto; }
+.join-head strong { font-size: 1.05rem; color: var(--bonn-blue, #00457c); }
+.join-card p { margin: 8px 0 0; font-size: .8rem; line-height: 1.45; color: var(--bonn-text, #333); }
+.join-card p strong { color: var(--bonn-blue, #00457c); }
+.join-btns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.join-btn { display: inline-flex; align-items: center; gap: 5px; padding: 4px 12px; border-radius: 999px; background: var(--bonn-blue, #00457c); color: #fff !important; font-size: .7rem; font-weight: 700; text-decoration: none; border-bottom: none !important; }
+.join-btn:hover { background: #ff7900; }
+.join-btn svg { font-size: .8rem; }
+.join-card p { margin-top: 6px !important; }
+.join-dynamic { display: flex; align-items: center; gap: 12px; padding: 8px 14px; border-radius: 12px; background: var(--bonn-blue, #00457c); color: #fff; }
+.join-dynamic svg { flex: 0 0 auto; font-size: 1.7rem; color: var(--bonn-yellow, #fcba00); }
+.join-dynamic p { margin: 0; font-size: .8rem; line-height: 1.45; }
+.join-dynamic strong { color: var(--bonn-yellow, #fcba00); }
+.join-contact { margin: 10px 0 0 4px; font-size: .85rem; color: var(--bonn-text, #333); }
+.join-contact strong { color: var(--bonn-blue, #00457c); }
 </style>
 
 <!--
-Main sponsors: TRA Modelling (University of Bonn), Taylor Geospatial, and Asterisk Labs through Earth Compress.
-
-Next week (7–8 December 2026) we bring twelve excellent early-career researchers from across Europe – and one from Colombia – to Bonn for the Neural Earth Fields benchmark and hackathon: a 24-hour overnight sprint, six teams, learning continuous representations of our planet.
-Hover over a participant card or a dot on the map: their line to Bonn lights up. Tromsø, Uppsala, London, Paris, Liège, Leuven, Genoa, Salzburg, Berlin, Münster, Osnabrück – and Santander in Colombia.
--->
-
----
-class: course-intro
-section: act-5
-sectionTitle: Act V
----
-# Teaching AI a mental map of our planet
-
-<div class="grid grid-cols-3 gap-4 mt-5">
-  <img
-    src="./figures/mentalmap.jpeg"
-    class="w-full h-[220px] object-cover rounded-xl border"
-    alt="Mental map of Munich"
-  />
-  <img v-click
-    src="./figures/ubahnmunich.jpg"
-    class="w-full h-[220px] object-cover rounded-xl border"
-    alt="Munich U-Bahn map"
-  />
-  <img v-click
-    src="./figures/munich.png"
-    class="w-full h-[220px] object-cover rounded-xl border"
-    alt="Map of Munich"
-  />
-</div>
-
-<blockquote v-click class="blockquite1">
-To be continued – and you're invited.
-</blockquote>
-
-<!--
-Closing, adapted from "Takeaways – Same city, different maps" (original in the hidden appendix).
-The same city can be described by very different maps: a hand-drawn mental map, a subway map, a street map. Each one is useful for a different purpose. We are teaching AI to build its own mental map of our planet. The story is not finished – it is to be continued, and you are invited to be part of it.
+Closing – how to become part of this. You can come into this research from many directions: geography, computer science, mathematics, physics, engineering – all good entry points.
+Two programmes I want to highlight:
+- Geodesy and Geoinformation: a field with a very long history – and today very few students. That means plenty of professors for very few students and a high-quality, personal education. I guarantee it.
+- Agricultural Economics: an adjacent programme that is very relevant here – where satellite data meets farms, food and markets.
+And most importantly: this field changes dynamically. There is not one study programme to do – what matters is being open to changing topics and moving into new fields as they appear.
+Come and talk to us.
 -->
 
 ---
@@ -2198,7 +2389,7 @@ We need to select or learn a suitable representation for the problem-at-hand.
 ---
 class: course-intro
 section: act-1
-sectionTitle: Act I
+sectionTitle: Act I · The Place
 hide: true
 ---
 # Poppelsdorfer Schloss
@@ -2214,7 +2405,7 @@ Talking points: We all know this place. We know how it feels to walk here, we ha
 ---
 class: course-intro
 section: act-1
-sectionTitle: Act I
+sectionTitle: Act I · The Place
 hide: true
 ---
 # From the airplane window
@@ -2233,7 +2424,7 @@ Talking points: Looking out of the airplane window we see the same world from ev
 ---
 class: course-intro
 section: act-1
-sectionTitle: Act I
+sectionTitle: Act I · The Place
 hide: true
 ---
 # Google Earth Engine Timelapse
@@ -2274,7 +2465,7 @@ The Place: a street everyone in Bonn knows. The Satellite: Sentinel-2, watching 
 ---
 class: course-intro
 section: act-1
-sectionTitle: Act I
+sectionTitle: Act I · The Place
 hide: true
 ---
 # We need models to make informed decisions
@@ -2313,7 +2504,7 @@ Source: DETECT_Land_and_Climate_Seminar.pptx, slide 13 (notes lightly edited). I
 ---
 class: course-intro
 section: act-1
-sectionTitle: Act I
+sectionTitle: Act I · The Place
 hide: true
 ---
 # We need effective representations of heterogeneous geodata
@@ -2332,7 +2523,7 @@ hide: true
 ---
 class: course-intro
 section: act-1
-sectionTitle: Act I
+sectionTitle: Act I · The Place
 hide: true
 ---
 # The Earth faces global challenges
@@ -2364,7 +2555,7 @@ Source: DETECT_Land_and_Climate_Seminar.pptx, slide 3 (notes); why_need_represen
 ---
 class: course-intro
 section: act-3
-sectionTitle: Act III
+sectionTitle: Act III · The Flood
 hide: true
 ---
 # Deep learning models learn to ignore clouds
