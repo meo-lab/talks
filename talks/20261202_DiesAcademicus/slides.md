@@ -1960,6 +1960,32 @@ Come and talk to us.
 -->
 
 ---
+class: course-intro closing-slide
+section: act-5
+sectionTitle: Act V · The Work
+---
+
+# Thank you!
+
+<div class="closing">
+  <img class="closing-logo" src="./figures/closing/meo-lab-logo.png" alt="MEO Lab – Machine Learning in Earth Observation" />
+  <div class="closing-qrs">
+    <figure>
+      <img src="./figures/closing/qr-website.svg" alt="QR code to meo-lab.com" />
+      <figcaption><strong>MEO Lab</strong><br><a href="https://meo-lab.com">meo-lab.com</a></figcaption>
+    </figure>
+    <figure>
+      <img src="./figures/closing/qr-slides.svg" alt="QR code to these slides" />
+      <figcaption><strong>Slides</strong><br><a href="https://meo-lab.github.io/talks/20261202_DiesAcademicus/">meo-lab.github.io/talks</a></figcaption>
+    </figure>
+  </div>
+</div>
+
+<!--
+Thank the audience. Point to the MEO Lab website and the slides for later reading.
+-->
+
+---
 layout: bonn-section
 sectionColor: "#5f625f"
 section: appendix
