@@ -45,3 +45,4 @@ that turns annotations into source edits through Claude Code. Open the printed U
 ## Talks
 
 - `20261202_DiesAcademicus` — Wie KI durch GeoGuessr-Spielen die Welt verstehen lernt (Dies Academicus, 2 Dec 2026)
+- `20261207_NEF_Hackathon` — NEF Hackathon (7 Dec 2026)

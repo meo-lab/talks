@@ -1,0 +1,1 @@
+{"model": "facebook/dinov2-with-registers-base", "gw": 64, "gh": 64, "dims": 64, "patch": 14, "width": 160, "height": 160}
