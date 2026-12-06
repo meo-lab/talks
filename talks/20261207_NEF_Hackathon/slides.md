@@ -8,7 +8,7 @@ export:
   wait: 1000
   timeout: 120000
 title: Neural Earth Fields Hackathon
-author: Marc Rußwurm
+author: Marc Rußwurm, Jürgen Gall, Jürgen Kusche, Konstantin Klemmer, Alistair Francis, Isaac Corley, Kyle Gao, Arjun Rao, Gabrielė Tijūnaitytė, Sawssen Hannachi, Sirui Hu
 event: NEF Hackathon 2026
 date: 2026-12-07
 license: CC BY-NC 4.0
@@ -16,15 +16,44 @@ lang: en
 defaults:
   layout: bonn-content
 layout: bonn-cover
-subhead: 7-8 December 2026
 home: ../
 ---
 
-# Neural Earth Fields Hackathon
-
-<div class="mt-8 text-xl text-gray-600 font-semibold">
-Marc Rußwurm · University of Bonn
+<div class="hero">
+  <div class="hero-kicker">Benchmark &amp; Hackathon</div>
+  <h1 class="hero-title">Neural<br>Earth Fields</h1>
+  <img class="hero-globes" src="./figures/nef-globes.webp" alt="Four globes in a row, linked by flowing blue light: a satellite view of the Earth, the Earth under a coordinate grid, the Earth as coloured points, and the Earth as a glowing neural network" />
+  <p class="hero-tag">Learning continuous representations of our planet.</p>
+  <div class="hero-pills">
+    <span>7–8 December 2026</span><span>University of Bonn</span><span>24-hour overnight sprint</span><span>6 teams</span><span>English</span>
+    <a class="hero-btn" href="https://huggingface.co/spaces/taylor-geospatial/neural-earth-fields-competition" target="_blank" rel="noopener noreferrer">Competition submission ↗</a>
+  </div>
+  <div class="hero-authors">
+    <span class="ca-lead">Marc Rußwurm</span> <span>Jürgen Gall</span> <span>Jürgen Kusche</span> <span>Konstantin Klemmer</span> <span>Alistair Francis</span> <span>Isaac Corley</span> <span>Kyle Gao</span> <span>Arjun Rao</span> <span>Gabrielė Tijūnaitytė</span> <span>Sawssen Hannachi</span> <span>Sirui Hu</span>
+  </div>
+  <div class="hero-affils"><span>University of Bonn</span> <span>University College London</span> <span>Asterisk Labs</span> <span>Taylor Geospatial</span> <span>Aalto University</span> <span>University of British Columbia</span></div>
 </div>
+
+<style>
+/* light, Uni Bonn version of the neuralearthfields.github.io hero */
+:global(.bonn-cover-layout) { background: #ffffff !important; }
+:global(.bonn-cover-layout .bonn-cover-panel) { position: static !important; width: auto !important; min-height: 0 !important; padding: 0 !important; background: transparent !important; }
+.hero { position: absolute; inset: 0; }
+.hero-kicker { position: absolute; left: 56px; top: 40px; font-size: .74rem; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: var(--bonn-blue, #00457c); }
+.hero-kicker::before { content: ""; display: inline-block; width: 26px; height: 4px; margin-right: 10px; vertical-align: middle; background: var(--bonn-yellow, #fcba00); }
+.bonn-cover-panel h1.hero-title { position: absolute; left: 52px; top: 62px; margin: 0; font-size: 4.3rem; font-weight: 800; line-height: .98; letter-spacing: -.03em; text-transform: none; color: var(--bonn-blue, #00457c); z-index: 2; }
+.hero-globes { position: absolute; left: 420px; top: 64px; width: 540px; height: auto; z-index: 1; pointer-events: none; }
+.hero-tag { position: absolute; left: 56px; top: 258px; margin: 0; font-size: 1.15rem; color: var(--bonn-muted, #5f625f); }
+.hero-pills { position: absolute; left: 56px; top: 298px; width: 860px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.hero-pills span { padding: 3px 12px; border: 1.5px solid #d3dbe3; border-radius: 999px; background: #f3f6f9; font-size: .66rem; color: var(--bonn-text, #333); }
+.hero-btn { margin-left: 8px; padding: 5px 14px; border-radius: 6px; background: var(--bonn-yellow, #fcba00); color: var(--bonn-blue, #00457c) !important; font-size: .68rem; font-weight: 700; text-decoration: none; border-bottom: none !important; }
+.hero-authors { position: absolute; left: 56px; top: 350px; width: 560px; font-size: .74rem; line-height: 1.55; font-weight: 600; color: #4b5563; }
+.hero-authors span, .hero-affils span { white-space: nowrap; }
+.hero-authors span:not(:last-child)::after { content: " ·"; font-size: .74rem; font-weight: 400; color: #9ca3af; }
+.hero-authors .ca-lead { font-size: .95rem; color: var(--bonn-blue, #00457c); }
+.hero-affils { position: absolute; left: 56px; top: 400px; width: 560px; font-size: .58rem; line-height: 1.4; color: #6b7280; }
+.hero-affils span:not(:last-child)::after { content: " ·"; }
+</style>
 
 <!--
 Welcome.
@@ -33,7 +62,7 @@ Welcome.
 ---
 class: course-intro
 ---
-# GeoGuessr - Let's explore the world!
+# Let's Explore the World – GeoGuessr
 
 <div class="pp">
   <div v-click="2" class="pp-line " style="left:374px;top:368px;width:310px;height:4px;--c:var(--bonn-blue)"></div>
@@ -107,7 +136,7 @@ Next slide: we can teach exactly this to AI models.
 ---
 class: course-intro
 ---
-# Computer Vision is Solved 
+# Computer Vision Is Solved
 ## We can extract descriptive patterns in pixel embeddings
 
 <div class="pp">
@@ -162,8 +191,8 @@ These are the concepts – rocks, vegetation, water – that the mental map then
 ---
 class: course-intro
 ---
-# Remote Sensing borrows from Vision
-## We can embed pixel-locations to Earth embeddings
+# Remote Sensing Borrows from Vision
+## We can embed pixel locations into Earth embeddings
 
 <div class="pp">
   <div class="pp-line pp-arrow-right" style="left:365px;top:274px;width:127px;height:4px;--c:var(--bonn-blue)"></div>
@@ -215,8 +244,8 @@ Click (or drag) on a park or a block of houses: every patch the model considers 
 ---
 class: course-intro
 ---
-# Remote Sensing Foundation Models (RSFM) 
-## are Multi-Modal Vision models
+# Remote Sensing Foundation Models (RSFMs)
+## are multi-modal vision models
 
 <div class="mm">
   <figure>
@@ -251,7 +280,7 @@ Right: AlphaEarth Foundations (Google DeepMind) is trained on many sources at on
 ---
 class: course-intro
 ---
-# Remote Sensing FMs are trained to answer: 
+# Remote Sensing FMs Are Trained to Answer:
 
 <div class="objective">
   <div class="objective-col">
@@ -329,7 +358,7 @@ Fair caveat: with only 10% of the labels, CROMA leads (top-2 on 6) and the UNet 
 ---
 class: course-intro
 ---
-# But if we ask instead:
+# But If We Ask Instead:
 
 <div class="objective">
   <div class="objective-col">
@@ -391,7 +420,7 @@ Click – right: we should ask a different question: what makes this place uniqu
 ---
 class: course-intro
 ---
-# There is no ChatGPT for our planet – yet.
+# There Is No ChatGPT for Our Planet – Yet
 
 <div class="parallel">
   <div class="parallel-row">
@@ -441,7 +470,7 @@ Click: The question is: how could such a model learn, without an expert labellin
 ---
 class: course-intro
 ---
-# GeoGuessr - Let's explore the world!
+# GeoGuessr – Let's Explore the World!
 
 <div class="pp">
   <div v-click="1" class="pp-line " style="left:374px;top:208px;width:310px;height:4px;--c:var(--bonn-yellow)"></div>
@@ -520,7 +549,7 @@ Next slide: we can teach exactly this to AI models.
 ---
 class: course-intro
 ---
-# SatCLIP: Learn a mental map of unique places.
+# SatCLIP: Learn a Mental Map of Unique Places
 
 <div class="pp">
   <div class="pp-line " style="left:320px;top:370px;width:284px;height:4px;--c:var(--bonn-blue)"></div>
@@ -582,7 +611,7 @@ Once trained, the location encoder holds a mental map of the whole Earth.
 class: course-intro
 ---
 
-# Can GeoINRs to Unlock Scaling Laws?
+# Can GeoINRs Unlock Scaling Laws?
 
 <div class="ir-col ir-col-left"><carbon-earth /> Geospatial data</div>
 
@@ -771,7 +800,7 @@ One thing this hackathon is not about: embeddings. A high-resolution neural fiel
 class: course-intro
 ---
 
-# Hackathon Awards: Interpolate efficiently and effectively
+# Hackathon Awards: Interpolate Efficiently and Effectively
 
 <div class="aw">
   <div class="aw-card">
@@ -937,7 +966,7 @@ hide: true
   <h3>ESA WorldCover 2021</h3>
   <p>The source map has 10 m pixels and 11 land-cover classes. Class frequencies are uneven.</p>
   <h3>5 km training grid</h3>
-  <p>5,504,940 labeled locations on the equal-area HEALPix grid. Use these labels to train and score reconstruction.</p>
+  <p>5,504,940 labelled locations on the equal-area HEALPix grid. Use these labels to train and score reconstruction.</p>
   <h3>1 km reference grid</h3>
   <p>About 137 million locations in the finer HEALPix dataset. Use held-out 1 km locations to measure interpolation.</p>
 </div>
@@ -977,7 +1006,7 @@ hide: true
   <p>Predict land cover at held-out 1 km locations. Exclude any coordinates that coincide with the 5 km training points.</p>
   <h3>Random test-point design</h3>
   <p>The dataset proposal also describes equal-area random sampling and recording the distance to the nearest training point for filtering.</p>
-  <h3>Nearest-neighbor baseline</h3>
+  <h3>Nearest-neighbour baseline</h3>
   <p>Compare with the class of the nearest observed 5 km point. Distance to that point can help explain where models improve.</p>
 </div>
 
@@ -1007,7 +1036,7 @@ The reference is nearest neighbour: take the class of the closest 5 km point. Wh
 class: course-intro
 ---
 
-# Let's kick off the hackathon
+# Let's Kick Off the Hackathon
 
 <a class="ko-shot" href="https://docs.google.com/presentation/d/1XmWrWVxCgl5wJtVHNgKpOWaDc7ivdOpcBARZfLLsYEk/edit?slide=id.nef_slide_cover#slide=id.nef_slide_cover" target="_blank" rel="noopener">
   <img src="./figures/data/hackathon-cover.webp" alt="Title slide of the hackathon deck: Neural Earth Fields – Benchmark &amp; Hackathon" />
