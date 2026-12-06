@@ -582,7 +582,7 @@ Once trained, the location encoder holds a mental map of the whole Earth.
 class: course-intro
 ---
 
-# Implicit Representations to Unlock Scaling Laws
+# Can GeoINRs to Unlock Scaling Laws?
 
 <div class="ir-col ir-col-left"><carbon-earth /> Geospatial data</div>
 
@@ -709,6 +709,68 @@ Synthetic test: two crossing roads, with the crossing hidden from training (red 
 class: course-intro
 ---
 
+# Our Mission: Fit the Earth into a Neural Network
+
+<div class="ms-lead">Find the <strong>location encoder architecture</strong> that stores a geospatial field <strong>implicitly in its weights</strong> – at <strong>high resolution</strong>, with <strong>as few parameters as possible</strong> – and <strong>interpolates</strong> it continuously between observations.</div>
+
+<div class="ms-pipe">
+  <div class="ms-in"><carbon-location-filled /><span><strong>Location</strong><br>(longitude, latitude)</span></div>
+  <div class="ms-arrow" aria-hidden="true"></div>
+  <div class="ms-enc"><carbon-map /><span>Location encoder<br><em>neural field f<sub>θ</sub></em></span></div>
+  <div class="ms-arrow" aria-hidden="true"></div>
+  <div class="ms-out"><carbon-earth /><span><strong>Field value</strong><br>land cover, at any point on Earth</span></div>
+</div>
+
+<div class="ms-cards">
+  <div class="ms-card"><div class="ms-ct"><carbon-zoom-in /> High resolution</div><p>Reconstruct fine spatial detail, not a smoothed-out summary of the planet.</p></div>
+  <div class="ms-card"><div class="ms-ct"><carbon-meter /> Parameter efficient</div><p>Store the field in <strong>as few weights</strong> as possible: quality <em>per parameter</em> counts.</p></div>
+  <div class="ms-card"><div class="ms-ct"><carbon-chart-line-smooth /> Continuous</div><p>Query any coordinate and <strong>interpolate</strong> between observed locations.</p></div>
+</div>
+
+<div class="ms-not"><carbon-information /><span><strong>Not about embeddings.</strong> A high-resolution neural field can later <em>serve</em> as an embedding – but here we look for the encoder that represents the data itself.</span></div>
+
+<div class="intro-credit ms-credit"><carbon-link /> <a href="https://neuralearthfields.github.io" target="_blank" rel="noopener noreferrer">neuralearthfields.github.io</a> · Neural Earth Fields – Benchmark &amp; Hackathon: learning continuous representations of our planet</div>
+
+<style>
+.course-intro .bonn-content h1 { font-size: 1.85rem; margin-bottom: 18px; }
+.ms-lead { position: absolute; left: 126px; top: 134px; width: 770px; font-size: .95rem; line-height: 1.45; color: var(--bonn-text, #333); }
+.ms-lead strong { color: var(--bonn-blue, #00457c); }
+.ms-pipe { position: absolute; left: 126px; top: 210px; width: 770px; display: flex; align-items: center; gap: 12px; }
+.ms-pipe svg { width: 26px; height: 26px; flex: none; }
+.ms-in, .ms-out { display: flex; align-items: center; gap: 8px; font-size: .72rem; line-height: 1.3; color: var(--bonn-blue, #00457c); }
+.ms-in { width: 170px; }
+.ms-out { width: 220px; }
+.ms-out span { color: var(--bonn-text, #333); }
+.ms-out strong { color: var(--bonn-blue, #00457c); }
+.ms-arrow { position: relative; flex: 1; height: 3px; background: var(--bonn-blue, #00457c); }
+.ms-arrow::after { content: ""; position: absolute; right: -10px; top: 50%; transform: translateY(-50%); border: 6px solid transparent; border-left: 10px solid var(--bonn-blue, #00457c); }
+.ms-enc { display: flex; align-items: center; gap: 8px; padding: 10px 26px 10px 16px; background: var(--bonn-yellow, #f2c300); color: var(--bonn-blue, #00457c); clip-path: polygon(0 0, 100% 18%, 100% 82%, 0 100%); font-size: .8rem; font-weight: 700; line-height: 1.25; }
+.ms-enc em { font-weight: 400; font-size: .7rem; }
+.ms-cards { position: absolute; left: 126px; top: 292px; width: 770px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.ms-card { padding: 14px 18px; border-radius: 18px; background: #eef3f9; }
+.ms-ct { display: flex; align-items: center; gap: 6px; font-size: .9rem; font-weight: 700; color: var(--bonn-blue, #00457c); margin-bottom: 6px; }
+.ms-ct svg { width: 18px; height: 18px; }
+.ms-card p { margin: 0; font-size: .7rem; line-height: 1.4; color: var(--bonn-text, #333); }
+.ms-card p strong { color: var(--bonn-blue, #00457c); }
+.ms-not { position: absolute; left: 126px; top: 412px; width: 770px; box-sizing: border-box; display: flex; align-items: center; gap: 10px; padding: 8px 14px; border-left: 4px solid var(--bonn-yellow, #f2c300); background: #fffbea; font-size: .72rem; line-height: 1.4; color: var(--bonn-text, #333); }
+.ms-not svg { width: 18px; height: 18px; flex: none; color: var(--bonn-blue, #00457c); }
+.ms-not strong { color: var(--bonn-blue, #00457c); }
+.course-intro .intro-credit { position: absolute; left: 72px; right: 100px; bottom: 42px; font-size: .54rem; line-height: 1.3; color: #666; }
+.ms-credit { left: 126px !important; display: flex; align-items: center; gap: 4px; }
+.ms-credit a { color: var(--bonn-blue, #00457c); }
+</style>
+
+<!--
+So what is this hackathon about? Our mission, in one question from neuralearthfields.github.io: can we fit the Earth into a neural network?
+Concretely: we are looking for the location encoder architecture – an implicit neural representation, a neural field – that takes longitude and latitude and returns the value of a geospatial field, here land cover, for any point on Earth.
+Three things matter. High resolution: the model should reconstruct fine spatial detail. Parameter efficiency: store the field in as few weights as possible – quality per parameter counts. And continuity: query any coordinate and interpolate between the observed locations, as in the previous slide.
+One thing this hackathon is not about: embeddings. A high-resolution neural field like this can later serve as an embedding for downstream tasks – but today we look for the encoder architecture that represents the data itself, at high resolution and efficiently.
+-->
+
+---
+class: course-intro
+---
+
 # Hackathon Awards: Interpolate efficiently and effectively
 
 <div class="aw">
@@ -750,6 +812,123 @@ Most Creative Approach: an ambitious, original idea – even one that may not ha
 class: course-intro
 ---
 
+# Our Mentors
+
+<div class="mt-cards">
+  <div class="mt-card">
+    <img src="./figures/mentors/konstantin-klemmer.jpg" alt="Portrait of Konstantin Klemmer" />
+    <div class="mt-name">Konstantin Klemmer</div>
+    <div class="mt-aff">University College London &amp; LGND</div>
+    <div class="mt-tags"><span>location encoders</span><span>Earth embeddings</span></div>
+    <p>Expert in location encoders, Earth embeddings and <strong>geospatial representations</strong>.</p>
+  </div>
+  <div class="mt-card">
+    <img src="./figures/mentors/alistair-francis.jpg" alt="Portrait of Alistair Francis" />
+    <div class="mt-name">Alistair Francis</div>
+    <div class="mt-aff">Asterisk Labs · Earth Compress PI</div>
+    <div class="mt-tags"><span>compression</span><span>data formats</span></div>
+    <p>Expert in <strong>compression</strong> and efficient representation of geospatial data, in data formats and in embeddings.</p>
+  </div>
+  <div class="mt-card">
+    <img src="./figures/mentors/arjun-rao.jpg" alt="Portrait of Arjun Rao" />
+    <div class="mt-name">Arjun Rao</div>
+    <div class="mt-aff">University of British Columbia &amp; Pioneer Centre for AI, Copenhagen</div>
+    <div class="mt-tags"><span>positional encodings</span><span>location encoders</span></div>
+    <p>Expert in <strong>positional encodings</strong>, location encoder models and geospatial embeddings.</p>
+  </div>
+  <div class="mt-card">
+    <img src="./figures/mentors/kyle-gao.jpg" alt="Portrait of Kyle Gao" />
+    <div class="mt-name">Kyle Gao</div>
+    <div class="mt-aff">Aalto University</div>
+    <div class="mt-tags"><span>INRs</span><span>3D scenes</span><span>vision</span></div>
+    <p>Expert in <strong>INRs for 3D scene modelling</strong> and computer vision: transferring functional models of 3D scenes to the Earth.</p>
+  </div>
+</div>
+
+<div class="intro-credit mt-credit">Photos: <a href="https://neuralearthfields.github.io" target="_blank" rel="noopener noreferrer">neuralearthfields.github.io</a></div>
+
+<style>
+.course-intro .bonn-content h1 { font-size: 1.85rem; margin-bottom: 18px; }
+.mt-cards { position: absolute; left: 126px; top: 140px; width: 770px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.mt-card { height: 286px; box-sizing: border-box; padding: 18px 14px 14px; border-radius: 20px; background: #eef3f9; display: flex; flex-direction: column; align-items: center; text-align: center; }
+.course-intro .mt-card img { display: block; width: 84px; height: 84px; border-radius: 50%; object-fit: cover; border: 3px solid var(--bonn-yellow, #f2c300); margin-bottom: 10px; }
+.mt-name { font-size: .88rem; font-weight: 700; line-height: 1.2; color: var(--bonn-blue, #00457c); }
+.mt-aff { min-height: 30px; margin-top: 3px; font-size: .56rem; line-height: 1.3; color: var(--bonn-muted, #5f625f); }
+.mt-tags { display: flex; flex-wrap: wrap; justify-content: center; align-content: flex-start; gap: 4px; min-height: 42px; margin: 8px 0 4px; }
+.mt-tags span { padding: 1px 7px; border-radius: 999px; background: var(--bonn-blue, #00457c); color: #fff; font-size: .5rem; font-weight: 600; line-height: 1.6; }
+.mt-card p { margin: 0; font-size: .64rem; line-height: 1.4; color: var(--bonn-text, #333); }
+.mt-card p strong { color: var(--bonn-blue, #00457c); }
+.course-intro .intro-credit { position: absolute; left: 72px; right: 100px; bottom: 42px; font-size: .54rem; line-height: 1.3; color: #666; }
+.mt-credit { left: 126px !important; }
+.mt-credit a { color: var(--bonn-blue, #00457c); }
+</style>
+
+<!--
+Four mentors are with us through the night – each brings a different angle on the same question.
+Konstantin Klemmer, UCL and LGND: location encoders, Earth embeddings and geospatial representations – he co-developed SatCLIP, which we saw earlier.
+Alistair Francis, Asterisk Labs and PI of Earth Compress: compression and efficient representation of geospatial data – in data formats and in embeddings. Ask him when you think about parameter efficiency.
+Arjun Rao, University of British Columbia and the Pioneer Centre for AI in Copenhagen: positional encodings, location encoder models and geospatial embeddings.
+Kyle Gao, Aalto University: implicit neural representations for 3D scene modelling and computer vision – inspiration from vision, transferring functional models of 3D scenes to the Earth.
+-->
+
+---
+class: course-intro
+---
+# Neural Earth Fields Hackathon in Bonn
+
+<p class="nef-facts"><strong>Benchmark &amp; Hackathon</strong> · 7–8 December 2026 · University of Bonn · 24-hour sprint · <a href="https://neuralearthfields.github.io" target="_blank" rel="noopener noreferrer">neuralearthfields.github.io</a></p>
+
+<div class="nef-stage"><NeuralFieldsParticipants /></div>
+
+<div class="nef-sponsors">
+  <div class="nef-sp-group">
+    <span class="nef-sponsors-label">Financial sponsors</span>
+    <div class="nef-sp-logos">
+      <img src="./figures/sponsors/tra-modelling.webp" alt="TRA Modelling – University of Bonn" />
+      <img src="./figures/sponsors/taylor-geospatial.svg" alt="Taylor Geospatial" />
+      <span class="nef-sponsor-pair"><img src="./figures/sponsors/asterisk-labs.png" alt="Asterisk Labs" /><img src="./figures/sponsors/asterisk-labs_1.png" alt="Earth Compress" /><small>Asterisk Labs<br />through Earth Compress</small></span>
+    </div>
+  </div>
+  <div class="nef-sp-sep" aria-hidden="true"></div>
+  <div class="nef-sp-group">
+    <span class="nef-sponsors-label">Supporters</span>
+    <div class="nef-sp-logos">
+      <img src="./figures/sponsors/uni-bonn.jpg" alt="University of Bonn" />
+      <img src="./figures/sponsors/meo-lab.png" alt="MEO Lab" />
+      <img src="./figures/sponsors/isprs.jpg" alt="ISPRS – information from imagery" />
+      <img src="./figures/sponsors/impulse.png" alt="IMPULSE House" />
+    </div>
+  </div>
+</div>
+
+<style>
+.nef-facts { margin: -2px 0 10px; font-size: .78rem; color: var(--bonn-text, #333); }
+.nef-facts strong { color: #ff7900; }
+.nef-stage { position: absolute; left: 128px; right: 50px; top: 160px; bottom: 96px; }
+.nef-sponsors { position: absolute; left: 128px; right: 180px; bottom: 30px; height: 60px; box-sizing: border-box; display: flex; align-items: center; gap: 18px; padding: 0 16px; border-radius: 10px; background: #f3f6f9; }
+.nef-sp-group { display: flex; flex-direction: column; gap: 3px; }
+.nef-sp-logos { display: flex; align-items: center; gap: 16px; }
+.nef-sp-sep { align-self: stretch; width: 1.5px; margin: 8px 0; background: #d3dbe3; }
+.nef-sponsors-label { font-size: .56rem; font-weight: 700; color: #ff7900; white-space: nowrap; text-transform: uppercase; letter-spacing: .04em; }
+.course-intro .nef-sponsors img { height: 28px; width: auto; mix-blend-mode: multiply; }
+.nef-sponsor-pair { display: flex; align-items: center; gap: 6px; }
+.course-intro .nef-sponsor-pair img { height: 28px; }
+.nef-sponsor-pair small { font-size: .5rem; line-height: 1.25; color: var(--bonn-text, #333); }
+</style>
+
+<!--
+Main sponsors: TRA Modelling (University of Bonn), Taylor Geospatial, and Asterisk Labs through Earth Compress. Technical sponsors: University of Bonn, MEO Lab, ISPRS and IMPULSE House.
+
+Twelve excellent early-career researchers from across Europe – and one from Colombia – in Bonn for the Neural Earth Fields benchmark and hackathon: a 24-hour overnight sprint, six teams, learning continuous representations of our planet.
+Hover over a participant card or a dot on the map: their line to Bonn lights up. Tromsø, Uppsala, Paris, Liège, Leuven, Genoa, Salzburg, Berlin, Münster, Osnabrück, Bonn – and Santander in Colombia.
+The map also shows where our mentors come from: London, Espoo, Vancouver – and Bonn.
+-->
+
+---
+class: course-intro
+hide: true
+---
+
 # Hackathon Data: Land Cover
 
 <div class="ld-sub">Land cover and the HEALPix grids</div>
@@ -786,6 +965,7 @@ The finer 1 km grid has about 137 million locations; held-out 1 km locations mea
 
 ---
 class: course-intro
+hide: true
 ---
 
 # Hackathon Data: Land Cover
