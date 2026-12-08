@@ -1,0 +1,1780 @@
+{
+ "source": "https://taylor-geospatial-neural-earth-fields-competition.hf.space/nef/leaderboards.json",
+ "fetched": "2026-12-08T08:28:22.151Z",
+ "updated": 1796718483,
+ "points": [
+  {
+   "team": "T5",
+   "name": "wrap-mlp-baseline-team5",
+   "submitted": "2026-12-07 15:57:25",
+   "size_mb": 4.021459,
+   "errors": 1983135,
+   "efficiency": 3932824428229.0215,
+   "interpolator": 0.6402675610702443
+  },
+  {
+   "team": "T1",
+   "name": "wrap-mlp-baseline",
+   "submitted": "2026-12-07 16:27:13",
+   "size_mb": 4.022005,
+   "errors": 1983927,
+   "efficiency": 3935966341333.022,
+   "interpolator": 0.6401995607982431
+  },
+  {
+   "team": "T4",
+   "name": "wrap-mlp-baseline-team4",
+   "submitted": "2026-12-07 16:37:28",
+   "size_mb": 4.02085,
+   "errors": 1983927,
+   "efficiency": 3935966341333.021,
+   "interpolator": 0.6401995607982431
+  },
+  {
+   "team": "T3",
+   "name": "wrap-mlp-baseline",
+   "submitted": "2026-12-07 16:55:27",
+   "size_mb": 4.020934,
+   "errors": 1983927,
+   "efficiency": 3935966341333.021,
+   "interpolator": 0.6401995607982431
+  },
+  {
+   "team": "T6",
+   "name": "wrap-mlp-baseline",
+   "submitted": "2026-12-07 17:10:14",
+   "size_mb": 4.020927,
+   "errors": 1983927,
+   "efficiency": 3935966341333.021,
+   "interpolator": 0.6401995607982431
+  },
+  {
+   "team": "T2",
+   "name": "t2-hashgrid-T20-514135c",
+   "submitted": "2026-12-07 17:12:27",
+   "size_mb": 53.372485,
+   "errors": 0,
+   "efficiency": 53.372485,
+   "interpolator": 0.6349655398621594
+  },
+  {
+   "team": "T2",
+   "name": "t2-m02-fa75c42",
+   "submitted": "2026-12-07 17:20:29",
+   "size_mb": 7.897295,
+   "errors": 0,
+   "efficiency": 7.897295,
+   "interpolator": 0.6348305393221573
+  },
+  {
+   "team": "T6",
+   "name": "wrap-mlp-baseline2",
+   "submitted": "2026-12-07 17:22:07",
+   "size_mb": 4.021039,
+   "errors": 1983927,
+   "efficiency": 3935966341333.021,
+   "interpolator": 0.6401995607982431
+  },
+  {
+   "team": "T4",
+   "name": "hello-there",
+   "submitted": "2026-12-07 17:23:52",
+   "size_mb": 5.809387,
+   "errors": 1473555,
+   "efficiency": 2171364338030.8093,
+   "interpolator": 0.7181498725994904
+  },
+  {
+   "team": "T3",
+   "name": "starter_spherical_harmonics_exp1",
+   "submitted": "2026-12-07 17:49:42",
+   "size_mb": 4.905717,
+   "errors": 1848050,
+   "efficiency": 3415288802504.906,
+   "interpolator": 0.6648026592106369
+  },
+  {
+   "team": "T5",
+   "name": "sh40-siren-v1",
+   "submitted": "2026-12-07 17:51:16",
+   "size_mb": 5.917158,
+   "errors": 1462640,
+   "efficiency": 2139315769605.9172,
+   "interpolator": 0.7269509078036313
+  },
+  {
+   "team": "T4",
+   "name": "woooow",
+   "submitted": "2026-12-07 17:59:50",
+   "size_mb": 5.815988,
+   "errors": 1471410,
+   "efficiency": 2165047388105.816,
+   "interpolator": 0.7159648638594555
+  },
+  {
+   "team": "T4",
+   "name": "smol-nn",
+   "submitted": "2026-12-07 18:02:06",
+   "size_mb": 7.433208,
+   "errors": 0,
+   "efficiency": 7.433208,
+   "interpolator": 0.6800257201028804
+  },
+  {
+   "team": "T2",
+   "name": "t2-m03-2bd2c2e",
+   "submitted": "2026-12-07 18:02:15",
+   "size_mb": 5.311554,
+   "errors": 0,
+   "efficiency": 5.311554,
+   "interpolator": 0.6424535698142793
+  },
+  {
+   "team": "T2",
+   "name": "t2-m04-2bd2c2e",
+   "submitted": "2026-12-07 18:10:20",
+   "size_mb": 4.14167,
+   "errors": 0,
+   "efficiency": 4.14167,
+   "interpolator": 0.624308497233989
+  },
+  {
+   "team": "T4",
+   "name": "mr-tiny",
+   "submitted": "2026-12-07 18:49:07",
+   "size_mb": 5.513306,
+   "errors": 0,
+   "efficiency": 5.513306,
+   "interpolator": 0.6790437161748647
+  },
+  {
+   "team": "T4",
+   "name": "precise-boi",
+   "submitted": "2026-12-07 18:49:12",
+   "size_mb": 103.259783,
+   "errors": 1394782,
+   "efficiency": 1945416827627.2598,
+   "interpolator": 0.7380149520598083
+  },
+  {
+   "team": "T3",
+   "name": "sh-siren-baseline",
+   "submitted": "2026-12-07 18:55:44",
+   "size_mb": 4.906135,
+   "errors": 1843106,
+   "efficiency": 3397039727240.9062,
+   "interpolator": 0.6652666610666442
+  },
+  {
+   "team": "T3",
+   "name": "exp1_fourier_steps5000_seed0_s4-16-64-256_n16",
+   "submitted": "2026-12-07 19:21:12",
+   "size_mb": 4.029487,
+   "errors": 1608157,
+   "efficiency": 2586168936653.0293,
+   "interpolator": 0.7029618118472474
+  },
+  {
+   "team": "T1",
+   "name": "instant-ngp-T18-F4-L12-mlp32",
+   "submitted": "2026-12-07 19:21:53",
+   "size_mb": 27.029785,
+   "errors": 0,
+   "efficiency": 27.029785,
+   "interpolator": 0.6547546190184761
+  },
+  {
+   "team": "T1",
+   "name": "team 5",
+   "submitted": "2026-12-07 19:23:38",
+   "size_mb": 27.029785,
+   "errors": 0,
+   "efficiency": 27.029785,
+   "interpolator": 0.6547546190184761
+  },
+  {
+   "team": "T1",
+   "name": "quiet-otter",
+   "submitted": "2026-12-07 19:34:14",
+   "size_mb": 1.198663,
+   "errors": 1305544,
+   "efficiency": 1704445135937.1987,
+   "interpolator": 0.7342919371677487
+  },
+  {
+   "team": "T4",
+   "name": "secret-a",
+   "submitted": "2026-12-07 19:39:36",
+   "size_mb": 52.087406,
+   "errors": 1410045,
+   "efficiency": 1988226902077.0874,
+   "interpolator": 0.7353889415557662
+  },
+  {
+   "team": "T4",
+   "name": "secret-b",
+   "submitted": "2026-12-07 19:39:40",
+   "size_mb": 17.055985,
+   "errors": 1362985,
+   "efficiency": 1857728110242.056,
+   "interpolator": 0.735311941247765
+  },
+  {
+   "team": "T4",
+   "name": "secret-c",
+   "submitted": "2026-12-07 19:39:42",
+   "size_mb": 1.979893,
+   "errors": 1404649,
+   "efficiency": 1973038813202.98,
+   "interpolator": 0.7325799303197212
+  },
+  {
+   "team": "T2",
+   "name": "t2-m05-b7aad7a",
+   "submitted": "2026-12-07 19:40:10",
+   "size_mb": 53.098347,
+   "errors": 1250281,
+   "efficiency": 1563202579014.0984,
+   "interpolator": 0.7370729482917932
+  },
+  {
+   "team": "T3",
+   "name": "exp1_fourier_steps5000_seed0_s4-16-64-256_n162",
+   "submitted": "2026-12-07 19:42:07",
+   "size_mb": 11.033857,
+   "errors": 1582862,
+   "efficiency": 2505452111055.0337,
+   "interpolator": 0.7075348301393205
+  },
+  {
+   "team": "T1",
+   "name": "still-heron",
+   "submitted": "2026-12-07 19:51:25",
+   "size_mb": 25.598385,
+   "errors": 1253760,
+   "efficiency": 1571914137625.5984,
+   "interpolator": 0.7388029552118208
+  },
+  {
+   "team": "T5",
+   "name": "team5-harmonics16-vote-01",
+   "submitted": "2026-12-07 20:02:35",
+   "size_mb": 0.796299,
+   "errors": 1515596,
+   "efficiency": 2297031235216.7964,
+   "interpolator": 0.7191968767875071
+  },
+  {
+   "team": "T1",
+   "name": "team_1",
+   "submitted": "2026-12-07 20:04:58",
+   "size_mb": 13.813768,
+   "errors": 0,
+   "efficiency": 13.813768,
+   "interpolator": 0.6547606190424762
+  },
+  {
+   "team": "T6",
+   "name": "sh40-siren512x3-ls0.1-15k",
+   "submitted": "2026-12-07 20:09:59",
+   "size_mb": 5.989364,
+   "errors": 1462729,
+   "efficiency": 2139576127446.9893,
+   "interpolator": 0.7261529046116184
+  },
+  {
+   "team": "T3",
+   "name": "exp1_fourier_steps25000_seed0_s4-16-64-256_n162",
+   "submitted": "2026-12-07 20:12:58",
+   "size_mb": 11.033857,
+   "errors": 1420545,
+   "efficiency": 2017948097036.034,
+   "interpolator": 0.7228338913355653
+  },
+  {
+   "team": "T3",
+   "name": "exp1_fourier_steps25000_seed0_s4-16-64-256_n16",
+   "submitted": "2026-12-07 20:32:44",
+   "size_mb": 42.980291,
+   "errors": 1454055,
+   "efficiency": 2114275943067.9802,
+   "interpolator": 0.7195478781915128
+  },
+  {
+   "team": "T2",
+   "name": "t2-m06-8faa97f",
+   "submitted": "2026-12-07 20:36:26",
+   "size_mb": 102.892779,
+   "errors": 1265179,
+   "efficiency": 1600677902143.8928,
+   "interpolator": 0.7353669414677658
+  },
+  {
+   "team": "T2",
+   "name": "t2-m06-8316046",
+   "submitted": "2026-12-07 20:40:47",
+   "size_mb": 2.663789,
+   "errors": 0,
+   "efficiency": 2.663789,
+   "interpolator": 0.6363345453381813
+  },
+  {
+   "team": "T5",
+   "name": "team5-learned-waves-01",
+   "submitted": "2026-12-07 20:48:12",
+   "size_mb": 1.00959,
+   "errors": 1447609,
+   "efficiency": 2095571816882.0095,
+   "interpolator": 0.72562790251161
+  },
+  {
+   "team": "T3",
+   "name": "exp1_fourier_steps25000_seed0_s4-16-64-256_n16_2",
+   "submitted": "2026-12-07 20:54:21",
+   "size_mb": 42.980291,
+   "errors": 1452489,
+   "efficiency": 2109724295163.9802,
+   "interpolator": 0.7200168800675203
+  },
+  {
+   "team": "T5",
+   "name": "team5-learned-waves-2048-01",
+   "submitted": "2026-12-07 20:57:31",
+   "size_mb": 2.514755,
+   "errors": 1390962,
+   "efficiency": 1934775285446.5146,
+   "interpolator": 0.7297729190916764
+  },
+  {
+   "team": "T5",
+   "name": "team5-learned-waves-big-01",
+   "submitted": "2026-12-07 21:13:41",
+   "size_mb": 4.933142,
+   "errors": 1330156,
+   "efficiency": 1769314984340.933,
+   "interpolator": 0.7335969343877375
+  },
+  {
+   "team": "T4",
+   "name": "overfitter-sub5-b3e8cdfc97",
+   "submitted": "2026-12-07 21:19:41",
+   "size_mb": 4.842712,
+   "errors": 0,
+   "efficiency": 4.842712,
+   "interpolator": 0.6786497145988584
+  },
+  {
+   "team": "T4",
+   "name": "i_need_pizza",
+   "submitted": "2026-12-07 21:41:27",
+   "size_mb": 17.066348,
+   "errors": 1407067,
+   "efficiency": 1979837542506.0664,
+   "interpolator": 0.7354169416677667
+  },
+  {
+   "team": "T4",
+   "name": "bring-pizza-pls",
+   "submitted": "2026-12-07 21:41:44",
+   "size_mb": 17.066348,
+   "errors": 1406665,
+   "efficiency": 1978706422242.0664,
+   "interpolator": 0.7358019432077728
+  },
+  {
+   "team": "T6",
+   "name": "rff-resmlp-interpolator",
+   "submitted": "2026-12-07 21:47:25",
+   "size_mb": 10.622654,
+   "errors": 1265837,
+   "efficiency": 1602343310579.6226,
+   "interpolator": 0.7341199364797459
+  },
+  {
+   "team": "T4",
+   "name": "help",
+   "submitted": "2026-12-07 21:49:42",
+   "size_mb": 17.066348,
+   "errors": 1462224,
+   "efficiency": 2138099026193.0664,
+   "interpolator": 0.7283659134636539
+  },
+  {
+   "team": "T6",
+   "name": "rff-resmlp-overfitter",
+   "submitted": "2026-12-07 21:55:38",
+   "size_mb": 0.183954,
+   "errors": 1706090,
+   "efficiency": 2910743088100.184,
+   "interpolator": 0.6892397569590278
+  },
+  {
+   "team": "T5",
+   "name": "team5-learned-waves-big-1024-01",
+   "submitted": "2026-12-07 21:58:31",
+   "size_mb": 5.926062,
+   "errors": 1325718,
+   "efficiency": 1757528215529.926,
+   "interpolator": 0.7335299341197364
+  },
+  {
+   "team": "T4",
+   "name": "modis-frontier-holdout",
+   "submitted": "2026-12-07 21:58:36",
+   "size_mb": 151.921097,
+   "errors": 1303422,
+   "efficiency": 1698908910235.9211,
+   "interpolator": 0.7443179772719091
+  },
+  {
+   "team": "T2",
+   "name": "t2-m08-f69171e",
+   "submitted": "2026-12-07 21:59:43",
+   "size_mb": 783.15373,
+   "errors": 108105,
+   "efficiency": 11686691808.15373,
+   "interpolator": 0.8030412121648487
+  },
+  {
+   "team": "T2",
+   "name": "t2-m08-bcd16a8",
+   "submitted": "2026-12-07 22:00:34",
+   "size_mb": 103.068887,
+   "errors": 1300893,
+   "efficiency": 1692322597552.0688,
+   "interpolator": 0.7423239692958772
+  },
+  {
+   "team": "T4",
+   "name": "modis-frontier-regional",
+   "submitted": "2026-12-07 22:07:12",
+   "size_mb": 215.341813,
+   "errors": 1287928,
+   "efficiency": 1658758533399.3418,
+   "interpolator": 0.7455379821519286
+  },
+  {
+   "team": "T4",
+   "name": "large",
+   "submitted": "2026-12-07 22:11:27",
+   "size_mb": 805.410042,
+   "errors": 1126692,
+   "efficiency": 1269434863669.4102,
+   "interpolator": 0.7162898651594607
+  },
+  {
+   "team": "T3",
+   "name": "fit like orignal",
+   "submitted": "2026-12-07 22:14:14",
+   "size_mb": 98.194043,
+   "errors": 0,
+   "efficiency": 98.194043,
+   "interpolator": 0.660066640266561
+  },
+  {
+   "team": "T4",
+   "name": "overfitter-t20-q3-f1b9533477",
+   "submitted": "2026-12-07 22:14:45",
+   "size_mb": 3.563953,
+   "errors": 0,
+   "efficiency": 3.563953,
+   "interpolator": 0.6600096400385601
+  },
+  {
+   "team": "T4",
+   "name": "modis-frontier",
+   "submitted": "2026-12-07 22:19:38",
+   "size_mb": 151.921097,
+   "errors": 1298225,
+   "efficiency": 1685388150776.9211,
+   "interpolator": 0.745568982275929
+  },
+  {
+   "team": "T3",
+   "name": "fit like orignal_1",
+   "submitted": "2026-12-07 22:23:23",
+   "size_mb": 9.412921,
+   "errors": 657811,
+   "efficiency": 432715311730.4129,
+   "interpolator": 0.6433765735062941
+  },
+  {
+   "team": "T3",
+   "name": "fit-like-orignal",
+   "submitted": "2026-12-07 22:28:55",
+   "size_mb": 98.194043,
+   "errors": 0,
+   "efficiency": 98.194043,
+   "interpolator": 0.660066640266561
+  },
+  {
+   "team": "T6",
+   "name": "rff-resmlp-interpolator-soft",
+   "submitted": "2026-12-07 22:36:20",
+   "size_mb": 10.622654,
+   "errors": 1265837,
+   "efficiency": 1602343310579.6226,
+   "interpolator": 0.7341199364797459
+  },
+  {
+   "team": "T4",
+   "name": "modis-frontier-full-regional",
+   "submitted": "2026-12-07 22:41:38",
+   "size_mb": 215.341813,
+   "errors": 1283252,
+   "efficiency": 1646735695719.3418,
+   "interpolator": 0.7466539866159465
+  },
+  {
+   "team": "T2",
+   "name": "t2-m09-d0888e4",
+   "submitted": "2026-12-07 22:42:58",
+   "size_mb": 968.928833,
+   "errors": 101497,
+   "efficiency": 10301641977.928833,
+   "interpolator": 0.8152702610810443
+  },
+  {
+   "team": "T2",
+   "name": "t2-m09-56af738",
+   "submitted": "2026-12-07 22:47:55",
+   "size_mb": 102.904224,
+   "errors": 1325716,
+   "efficiency": 1757522912758.9043,
+   "interpolator": 0.7424239696958788
+  },
+  {
+   "team": "T4",
+   "name": "modis-latent-regional-mix",
+   "submitted": "2026-12-07 22:57:05",
+   "size_mb": 667.232525,
+   "errors": 1288333,
+   "efficiency": 1659801919556.2324,
+   "interpolator": 0.7586920347681391
+  },
+  {
+   "team": "T4",
+   "name": "modis-latent-grid",
+   "submitted": "2026-12-07 22:57:17",
+   "size_mb": 467.275975,
+   "errors": 1338569,
+   "efficiency": 1791766968228.276,
+   "interpolator": 0.7541340165360662
+  },
+  {
+   "team": "T4",
+   "name": "sub3-yay-2",
+   "submitted": "2026-12-07 22:59:18",
+   "size_mb": 2.889983,
+   "errors": 0,
+   "efficiency": 2.889983,
+   "interpolator": 0.6597136388545555
+  },
+  {
+   "team": "T4",
+   "name": "sub3-yayy",
+   "submitted": "2026-12-07 22:59:36",
+   "size_mb": 2.889983,
+   "errors": 0,
+   "efficiency": 2.889983,
+   "interpolator": 0.6597136388545555
+  },
+  {
+   "team": "T3",
+   "name": "fit-like_orignal",
+   "submitted": "2026-12-07 23:01:40",
+   "size_mb": 98.194043,
+   "errors": 0,
+   "efficiency": 98.194043,
+   "interpolator": 0.660066640266561
+  },
+  {
+   "team": "T1",
+   "name": "team_1 byte table pruned",
+   "submitted": "2026-12-07 23:02:47",
+   "size_mb": 5.517989,
+   "errors": 0,
+   "efficiency": 5.517989,
+   "interpolator": 0.6548726194904779
+  },
+  {
+   "team": "T4",
+   "name": "transfer-2021-regional-0276ec84",
+   "submitted": "2026-12-07 23:07:24",
+   "size_mb": 1815.82822,
+   "errors": 1320627,
+   "efficiency": 1744055674944.8281,
+   "interpolator": 0.7423199692798771
+  },
+  {
+   "team": "T3",
+   "name": "fit-like-Orignal_2",
+   "submitted": "2026-12-07 23:12:01",
+   "size_mb": 90.427251,
+   "errors": 0,
+   "efficiency": 90.427251,
+   "interpolator": 0.660066640266561
+  },
+  {
+   "team": "T3",
+   "name": "fit-like-Orignal_1",
+   "submitted": "2026-12-07 23:13:12",
+   "size_mb": 90.427251,
+   "errors": 0,
+   "efficiency": 90.427251,
+   "interpolator": 0.660066640266561
+  },
+  {
+   "team": "T3",
+   "name": "fit-like-Orignal-",
+   "submitted": "2026-12-07 23:23:27",
+   "size_mb": 44.610495,
+   "errors": 0,
+   "efficiency": 44.610495,
+   "interpolator": 0.6600726402905611
+  },
+  {
+   "team": "T3",
+   "name": "team3_lookup_table3",
+   "submitted": "2026-12-07 23:26:49",
+   "size_mb": 3.012515,
+   "errors": 0,
+   "efficiency": 3.012515,
+   "interpolator": 0.09283237132948532
+  },
+  {
+   "team": "T2",
+   "name": "t2-m11-d7a0189",
+   "submitted": "2026-12-07 23:37:21",
+   "size_mb": 2.297355,
+   "errors": 0,
+   "efficiency": 2.297355,
+   "interpolator": 0.6506496025984104
+  },
+  {
+   "team": "T3",
+   "name": "fitLike_Orignal-",
+   "submitted": "2026-12-07 23:41:38",
+   "size_mb": 7.218615,
+   "errors": 1811024,
+   "efficiency": 3279807928583.2188,
+   "interpolator": 0.5699412797651191
+  },
+  {
+   "team": "T4",
+   "name": "modis-multiscale-29df7e159910",
+   "submitted": "2026-12-07 23:47:38",
+   "size_mb": 928.580231,
+   "errors": 1276901,
+   "efficiency": 1630476164729.5803,
+   "interpolator": 0.7644070576282305
+  },
+  {
+   "team": "T1",
+   "name": "slow-river",
+   "submitted": "2026-12-07 23:57:37",
+   "size_mb": 4.510956,
+   "errors": 0,
+   "efficiency": 4.510956,
+   "interpolator": 0.6879457517830071
+  },
+  {
+   "team": "T4",
+   "name": "modis-multiscale-neighborhood-r2",
+   "submitted": "2026-12-07 23:59:39",
+   "size_mb": 959.733312,
+   "errors": 1250466,
+   "efficiency": 1563665218115.7334,
+   "interpolator": 0.7659500638002552
+  },
+  {
+   "team": "T4",
+   "name": "pls-work",
+   "submitted": "2026-12-08 00:00:55",
+   "size_mb": 2.698551,
+   "errors": 0,
+   "efficiency": 2.698551,
+   "interpolator": 0.659744638978556
+  },
+  {
+   "team": "T3",
+   "name": "fitLike_Orignal--",
+   "submitted": "2026-12-08 00:03:50",
+   "size_mb": 10.253994,
+   "errors": 605527,
+   "efficiency": 366662947739.25397,
+   "interpolator": 0.6429135716542866
+  },
+  {
+   "team": "T4",
+   "name": "fatigue",
+   "submitted": "2026-12-08 00:05:27",
+   "size_mb": 2.45122,
+   "errors": 0,
+   "efficiency": 2.45122,
+   "interpolator": 0.6573396293585174
+  },
+  {
+   "team": "T3",
+   "name": "fitLike_Orignal-_",
+   "submitted": "2026-12-08 00:18:05",
+   "size_mb": 12.257177,
+   "errors": 201565,
+   "efficiency": 40628449237.25718,
+   "interpolator": 0.652996611986448
+  },
+  {
+   "team": "T3",
+   "name": "A2_residual_sine_safe_1c1e97491aba",
+   "submitted": "2026-12-08 00:29:09",
+   "size_mb": 39.799659,
+   "errors": 1794128,
+   "efficiency": 3218895280423.8,
+   "interpolator": 0.6704786819147277
+  },
+  {
+   "team": "T4",
+   "name": "naurrr",
+   "submitted": "2026-12-08 00:29:48",
+   "size_mb": 2.408444,
+   "errors": 0,
+   "efficiency": 2.408444,
+   "interpolator": 0.6621946487785951
+  },
+  {
+   "team": "T1",
+   "name": "team1",
+   "submitted": "2026-12-08 00:31:42",
+   "size_mb": 3.544245,
+   "errors": 0,
+   "efficiency": 3.544245,
+   "interpolator": 0.6547366189464758
+  },
+  {
+   "team": "T5",
+   "name": "team5-satellite-teacher-05b",
+   "submitted": "2026-12-08 00:32:55",
+   "size_mb": 4.917581,
+   "errors": 1189300,
+   "efficiency": 1414434490004.9175,
+   "interpolator": 0.7482879931519726
+  },
+  {
+   "team": "T1",
+   "name": "bright-wren",
+   "submitted": "2026-12-08 00:33:50",
+   "size_mb": 3.095629,
+   "errors": 0,
+   "efficiency": 3.095629,
+   "interpolator": 0.6878007512030048
+  },
+  {
+   "team": "T2",
+   "name": "t2-m13-d9803c0",
+   "submitted": "2026-12-08 00:34:14",
+   "size_mb": 2.175796,
+   "errors": 0,
+   "efficiency": 2.175796,
+   "interpolator": 0.6312705250821004
+  },
+  {
+   "team": "T3",
+   "name": "fitLike_Orignal-_-",
+   "submitted": "2026-12-08 00:35:49",
+   "size_mb": 12.257177,
+   "errors": 201565,
+   "efficiency": 40628449237.25718,
+   "interpolator": 0.652996611986448
+  },
+  {
+   "team": "T2",
+   "name": "t2-m13-b0dd3ec",
+   "submitted": "2026-12-08 00:36:30",
+   "size_mb": 945.198998,
+   "errors": 91386,
+   "efficiency": 8351401941.198998,
+   "interpolator": 0.8336453345813383
+  },
+  {
+   "team": "T6",
+   "name": "starter-grid-small-t19f2",
+   "submitted": "2026-12-08 00:36:42",
+   "size_mb": 35.727238,
+   "errors": 132865,
+   "efficiency": 17653108260.727238,
+   "interpolator": 0.6631546526186105
+  },
+  {
+   "team": "T6",
+   "name": "starter-grid-small-t18f2",
+   "submitted": "2026-12-08 00:36:47",
+   "size_mb": 10.849653,
+   "errors": 658337,
+   "efficiency": 433407605579.8497,
+   "interpolator": 0.6931107724430897
+  },
+  {
+   "team": "T6",
+   "name": "starter-grid-small-t19f1",
+   "submitted": "2026-12-08 00:36:48",
+   "size_mb": 18.50441,
+   "errors": 771699,
+   "efficiency": 595519346619.5044,
+   "interpolator": 0.6942367769471078
+  },
+  {
+   "team": "T6",
+   "name": "starter-grid-small-t17f2",
+   "submitted": "2026-12-08 00:37:06",
+   "size_mb": 6.540251,
+   "errors": 1030844,
+   "efficiency": 1062639352342.5403,
+   "interpolator": 0.7123688494753979
+  },
+  {
+   "team": "T5",
+   "name": "team5-satellite-teacher-05-1024b",
+   "submitted": "2026-12-08 00:37:22",
+   "size_mb": 5.900332,
+   "errors": 1133180,
+   "efficiency": 1284096912405.9004,
+   "interpolator": 0.7460389841559366
+  },
+  {
+   "team": "T5",
+   "name": "team5-satellite-teacher-01b",
+   "submitted": "2026-12-08 00:39:08",
+   "size_mb": 4.918243,
+   "errors": 1230072,
+   "efficiency": 1513077125188.9182,
+   "interpolator": 0.7418559674238697
+  },
+  {
+   "team": "T6",
+   "name": "starter-grid-small-t20f2",
+   "submitted": "2026-12-08 00:39:52",
+   "size_mb": 31.9589,
+   "errors": 319,
+   "efficiency": 101792.9589,
+   "interpolator": 0.667437669750679
+  },
+  {
+   "team": "T2",
+   "name": "t2-m14-0482354",
+   "submitted": "2026-12-08 00:49:26",
+   "size_mb": 1313.139279,
+   "errors": 89555,
+   "efficiency": 8020099338.139279,
+   "interpolator": 0.8368823475293902
+  },
+  {
+   "team": "T3",
+   "name": "hybrid_balanced_v2_",
+   "submitted": "2026-12-08 00:50:48",
+   "size_mb": 31.021742,
+   "errors": 38303,
+   "efficiency": 1467119840.021742,
+   "interpolator": 0.6643786575146301
+  },
+  {
+   "team": "T3",
+   "name": "hybrid_balanced_v2",
+   "submitted": "2026-12-08 00:51:47",
+   "size_mb": 31.021742,
+   "errors": 38303,
+   "efficiency": 1467119840.021742,
+   "interpolator": 0.6643786575146301
+  },
+  {
+   "team": "T5",
+   "name": "scale-it",
+   "submitted": "2026-12-08 00:56:05",
+   "size_mb": 42.738727,
+   "errors": 1387803,
+   "efficiency": 1925997166851.7388,
+   "interpolator": 0.7289509158036632
+  },
+  {
+   "team": "T3",
+   "name": "hybrid_balanced_",
+   "submitted": "2026-12-08 00:57:43",
+   "size_mb": 31.021742,
+   "errors": 38303,
+   "efficiency": 1467119840.021742,
+   "interpolator": 0.6643786575146301
+  },
+  {
+   "team": "T4",
+   "name": "yay",
+   "submitted": "2026-12-08 01:03:29",
+   "size_mb": 2.140586,
+   "errors": 0,
+   "efficiency": 2.140586,
+   "interpolator": 0.659189636758547
+  },
+  {
+   "team": "T5",
+   "name": "team5-satellite-average-2",
+   "submitted": "2026-12-08 01:04:47",
+   "size_mb": 9.831464,
+   "errors": 1167674,
+   "efficiency": 1363462570285.8315,
+   "interpolator": 0.7560350241400966
+  },
+  {
+   "team": "T2",
+   "name": "t2-m14-542dd73",
+   "submitted": "2026-12-08 01:06:36",
+   "size_mb": 2.10206,
+   "errors": 0,
+   "efficiency": 2.10206,
+   "interpolator": 0.6334455337821351
+  },
+  {
+   "team": "T1",
+   "name": "calm-ibis",
+   "submitted": "2026-12-08 01:10:48",
+   "size_mb": 2.605663,
+   "errors": 0,
+   "efficiency": 2.605663,
+   "interpolator": 0.6874457497829991
+  },
+  {
+   "team": "T3",
+   "name": "exp11_spatial_regularized_2c0c931f13-p1",
+   "submitted": "2026-12-08 01:13:59",
+   "size_mb": 324.180053,
+   "errors": 268508,
+   "efficiency": 72096546388.18005,
+   "interpolator": 0.715313861255445
+  },
+  {
+   "team": "T3",
+   "name": "packed_g64_b4-4-4",
+   "submitted": "2026-12-08 01:20:57",
+   "size_mb": 12.257177,
+   "errors": 201565,
+   "efficiency": 40628449237.25718,
+   "interpolator": 0.652996611986448
+  },
+  {
+   "team": "T5",
+   "name": "team5-satellite-average-3",
+   "submitted": "2026-12-08 01:26:47",
+   "size_mb": 15.728095,
+   "errors": 1129088,
+   "efficiency": 1274839711759.728,
+   "interpolator": 0.7575920303681215
+  },
+  {
+   "team": "T3",
+   "name": "spatial_soft_",
+   "submitted": "2026-12-08 01:30:30",
+   "size_mb": 31.021742,
+   "errors": 38303,
+   "efficiency": 1467119840.021742,
+   "interpolator": 0.6643786575146301
+  },
+  {
+   "team": "T3",
+   "name": "spatial_soft",
+   "submitted": "2026-12-08 01:32:16",
+   "size_mb": 31.021742,
+   "errors": 1258122,
+   "efficiency": 1582870966915.0217,
+   "interpolator": 0.7323889295557182
+  },
+  {
+   "team": "T4",
+   "name": "heehee",
+   "submitted": "2026-12-08 01:37:08",
+   "size_mb": 2.0533,
+   "errors": 0,
+   "efficiency": 2.0533,
+   "interpolator": 0.6604546418185673
+  },
+  {
+   "team": "T1",
+   "name": "t1-aef160-hashgrid-g1-s2000",
+   "submitted": "2026-12-08 01:37:21",
+   "size_mb": 850.233489,
+   "errors": 5972,
+   "efficiency": 35665634.233489,
+   "interpolator": 0.7946211784847139
+  },
+  {
+   "team": "T2",
+   "name": "t2-m15-148f855",
+   "submitted": "2026-12-08 01:39:29",
+   "size_mb": 2.048777,
+   "errors": 0,
+   "efficiency": 2.048777,
+   "interpolator": 0.6350955403821615
+  },
+  {
+   "team": "T6",
+   "name": "rff-resmlp-interpolator-soft2",
+   "submitted": "2026-12-08 01:40:07",
+   "size_mb": 10.622654,
+   "errors": 1281475,
+   "efficiency": 1642178175635.6226,
+   "interpolator": 0.7362479449917799
+  },
+  {
+   "team": "T4",
+   "name": "whoops",
+   "submitted": "2026-12-08 01:41:30",
+   "size_mb": 1.997189,
+   "errors": 0,
+   "efficiency": 1.997189,
+   "interpolator": 0.6587376349505398
+  },
+  {
+   "team": "T3",
+   "name": "exp12a_smooth_fa9f29f4d0-p1",
+   "submitted": "2026-12-08 01:44:47",
+   "size_mb": 324.180053,
+   "errors": 499409,
+   "efficiency": 249409349605.18005,
+   "interpolator": 0.7183148732594931
+  },
+  {
+   "team": "T5",
+   "name": "team5-probe-average-7",
+   "submitted": "2026-12-08 01:48:41",
+   "size_mb": 39.403507,
+   "errors": 1150742,
+   "efficiency": 1324207150603.4036,
+   "interpolator": 0.7565560262241049
+  },
+  {
+   "team": "T3",
+   "name": "spatial_soft_v2",
+   "submitted": "2026-12-08 01:49:36",
+   "size_mb": 31.021742,
+   "errors": 1325008,
+   "efficiency": 1755646200095.0217,
+   "interpolator": 0.7324449297797191
+  },
+  {
+   "team": "T3",
+   "name": "B1_spatial_final_949c38421d11",
+   "submitted": "2026-12-08 01:55:39",
+   "size_mb": 52.444599,
+   "errors": 29785,
+   "efficiency": 887146277.444599,
+   "interpolator": 0.709504838019352
+  },
+  {
+   "team": "T5",
+   "name": "team5-satellite-average-5",
+   "submitted": "2026-12-08 01:56:56",
+   "size_mb": 25.120357,
+   "errors": 1155691,
+   "efficiency": 1335621687506.1204,
+   "interpolator": 0.7582090328361314
+  },
+  {
+   "team": "T2",
+   "name": "t2-m16-ddc98ba",
+   "submitted": "2026-12-08 01:58:37",
+   "size_mb": 1.949207,
+   "errors": 0,
+   "efficiency": 1.949207,
+   "interpolator": 0.6347625390501562
+  },
+  {
+   "team": "T4",
+   "name": "i did it again",
+   "submitted": "2026-12-08 02:03:06",
+   "size_mb": 1.924097,
+   "errors": 0,
+   "efficiency": 1.924097,
+   "interpolator": 0.6581306325225301
+  },
+  {
+   "team": "T3",
+   "name": "regional_experts_run01",
+   "submitted": "2026-12-08 02:13:02",
+   "size_mb": 340.735561,
+   "errors": 1207722,
+   "efficiency": 1458592429624.7356,
+   "interpolator": 0.7367049468197873
+  },
+  {
+   "team": "T1",
+   "name": "genau",
+   "submitted": "2026-12-08 02:15:19",
+   "size_mb": 1521.322412,
+   "errors": 1032753,
+   "efficiency": 1066578760530.3224,
+   "interpolator": 0.8117442469769879
+  },
+  {
+   "team": "T4",
+   "name": "r2-alphaearth160-256train-96tiles",
+   "submitted": "2026-12-08 02:15:35",
+   "size_mb": 977.395071,
+   "errors": 1249678,
+   "efficiency": 1561695104661.395,
+   "interpolator": 0.7661130644522578
+  },
+  {
+   "team": "T4",
+   "name": "modis-3x3-eight-code-s0",
+   "submitted": "2026-12-08 02:16:15",
+   "size_mb": 928.542107,
+   "errors": 1281458,
+   "efficiency": 1642134606692.542,
+   "interpolator": 0.7637140548562195
+  },
+  {
+   "team": "T1",
+   "name": "genau-2",
+   "submitted": "2026-12-08 02:29:38",
+   "size_mb": 3892.875944,
+   "errors": 369974,
+   "efficiency": 136880764568.87595,
+   "interpolator": 0.8172842691370765
+  },
+  {
+   "team": "T5",
+   "name": "team5-satellite-average-6",
+   "submitted": "2026-12-08 02:40:32",
+   "size_mb": 30.662753,
+   "errors": 1129917,
+   "efficiency": 1276712426919.6628,
+   "interpolator": 0.7584640338561355
+  },
+  {
+   "team": "T5",
+   "name": "team5-satellite-average-8",
+   "submitted": "2026-12-08 02:42:44",
+   "size_mb": 41.037348,
+   "errors": 1136700,
+   "efficiency": 1292086890041.0374,
+   "interpolator": 0.7585980343921376
+  },
+  {
+   "team": "T5",
+   "name": "team5-satellite-single-best",
+   "submitted": "2026-12-08 02:43:21",
+   "size_mb": 5.911108,
+   "errors": 1160979,
+   "efficiency": 1347872238446.9111,
+   "interpolator": 0.7424869699478798
+  },
+  {
+   "team": "T3",
+   "name": "_joint_local_run01",
+   "submitted": "2026-12-08 02:43:54",
+   "size_mb": 400.913046,
+   "errors": 1312029,
+   "efficiency": 1721420097241.913,
+   "interpolator": 0.728557914231657
+  },
+  {
+   "team": "T3",
+   "name": "exp16_multiscale_spatial_grid_d5a7c1dfe2",
+   "submitted": "2026-12-08 02:51:39",
+   "size_mb": 788.471701,
+   "errors": 1254448,
+   "efficiency": 1573639785492.4717,
+   "interpolator": 0.7266189064756259
+  },
+  {
+   "team": "T3",
+   "name": "local_field__run01",
+   "submitted": "2026-12-08 03:04:19",
+   "size_mb": 556.23441,
+   "errors": 1310050,
+   "efficiency": 1716231003056.2344,
+   "interpolator": 0.7359319437277749
+  },
+  {
+   "team": "T3",
+   "name": "ensemble_dev",
+   "submitted": "2026-12-08 03:06:10",
+   "size_mb": 340.735561,
+   "errors": 1207722,
+   "efficiency": 1458592429624.7356,
+   "interpolator": 0.7367049468197873
+  },
+  {
+   "team": "T3",
+   "name": "ensemble_dev_",
+   "submitted": "2026-12-08 03:09:05",
+   "size_mb": 371.96822,
+   "errors": 1247600,
+   "efficiency": 1556505760371.9683,
+   "interpolator": 0.7377429509718039
+  },
+  {
+   "team": "T6",
+   "name": "cap-deep",
+   "submitted": "2026-12-08 03:26:06",
+   "size_mb": 38.102443,
+   "errors": 1264520,
+   "efficiency": 1599010830438.1025,
+   "interpolator": 0.73686994747979
+  },
+  {
+   "team": "T3",
+   "name": "sine_ridge_run01_",
+   "submitted": "2026-12-08 03:26:10",
+   "size_mb": 196.158096,
+   "errors": 1124646,
+   "efficiency": 1264828625512.1582,
+   "interpolator": 0.7350259401037604
+  },
+  {
+   "team": "T1",
+   "name": "genau-3",
+   "submitted": "2026-12-08 03:30:15",
+   "size_mb": 3892.942647,
+   "errors": 358230,
+   "efficiency": 128328736792.94264,
+   "interpolator": 0.8214672858691435
+  },
+  {
+   "team": "T4",
+   "name": "aef-v2",
+   "submitted": "2026-12-08 03:31:59",
+   "size_mb": 1081.071442,
+   "errors": 17742,
+   "efficiency": 314779645.071442,
+   "interpolator": 0.8644214576858308
+  },
+  {
+   "team": "T3",
+   "name": "C3_residual_1024_fe686b6da7",
+   "submitted": "2026-12-08 03:36:30",
+   "size_mb": 1665.850951,
+   "errors": 1063847,
+   "efficiency": 1131770441074.8508,
+   "interpolator": 0.7405509622038489
+  },
+  {
+   "team": "T4",
+   "name": "qv14",
+   "submitted": "2026-12-08 03:37:18",
+   "size_mb": 1.688659,
+   "errors": 0,
+   "efficiency": 1.688659,
+   "interpolator": 0.6580726322905291
+  },
+  {
+   "team": "T3",
+   "name": "score2_balanced_v1_a5e79d2d41",
+   "submitted": "2026-12-08 03:43:43",
+   "size_mb": 313.268306,
+   "errors": 1313487,
+   "efficiency": 1725248099482.2683,
+   "interpolator": 0.7286219144876579
+  },
+  {
+   "team": "T3",
+   "name": "christmas time format fixed",
+   "submitted": "2026-12-08 03:55:01",
+   "size_mb": 1.840963,
+   "errors": 0,
+   "efficiency": 1.840963,
+   "interpolator": 0.6152114608458434
+  },
+  {
+   "team": "T4",
+   "name": "qv15",
+   "submitted": "2026-12-08 03:58:42",
+   "size_mb": 1.666004,
+   "errors": 0,
+   "efficiency": 1.666004,
+   "interpolator": 0.6580076320305281
+  },
+  {
+   "team": "T3",
+   "name": "christmas time lossless compact",
+   "submitted": "2026-12-08 03:59:28",
+   "size_mb": 1.755586,
+   "errors": 0,
+   "efficiency": 1.755586,
+   "interpolator": 0.6152114608458434
+  },
+  {
+   "team": "T6",
+   "name": "cap-widedeep12",
+   "submitted": "2026-12-08 04:12:59",
+   "size_mb": 109.468672,
+   "errors": 1193880,
+   "efficiency": 1425349454509.4688,
+   "interpolator": 0.7373349493397974
+  },
+  {
+   "team": "T6",
+   "name": "moe4",
+   "submitted": "2026-12-08 04:13:03",
+   "size_mb": 50.933339,
+   "errors": 1249766,
+   "efficiency": 1561915054806.9333,
+   "interpolator": 0.7368819475277901
+  },
+  {
+   "team": "T6",
+   "name": "moe16",
+   "submitted": "2026-12-08 04:13:11",
+   "size_mb": 203.69187,
+   "errors": 1212453,
+   "efficiency": 1470042277412.692,
+   "interpolator": 0.7369239476957908
+  },
+  {
+   "team": "T6",
+   "name": "starter-ens-jitter-g2s2-fp16",
+   "submitted": "2026-12-08 04:30:23",
+   "size_mb": 42.176126,
+   "errors": 1399469,
+   "efficiency": 1958513482003.176,
+   "interpolator": 0.7322079288317154
+  },
+  {
+   "team": "T4",
+   "name": "qv16",
+   "submitted": "2026-12-08 04:37:15",
+   "size_mb": 1.66454,
+   "errors": 0,
+   "efficiency": 1.66454,
+   "interpolator": 0.6580086320345281
+  },
+  {
+   "team": "T3",
+   "name": "morning",
+   "submitted": "2026-12-08 04:37:59",
+   "size_mb": 1.825388,
+   "errors": 0,
+   "efficiency": 1.825388,
+   "interpolator": 0.6152444609778439
+  },
+  {
+   "team": "T4",
+   "name": "qv17",
+   "submitted": "2026-12-08 04:43:12",
+   "size_mb": 1.663846,
+   "errors": 0,
+   "efficiency": 1.663846,
+   "interpolator": 0.6579946319785279
+  },
+  {
+   "team": "T6",
+   "name": "starter-grid-small-t20f2-long-int8-snap0545",
+   "submitted": "2026-12-08 04:45:27",
+   "size_mb": 16.351278,
+   "errors": 0,
+   "efficiency": 16.351278,
+   "interpolator": 0.6417105668422673
+  },
+  {
+   "team": "T3",
+   "name": "Team3-Neural-Error-Codec",
+   "submitted": "2026-12-08 04:46:56",
+   "size_mb": 1.748036,
+   "errors": 0,
+   "efficiency": 1.748036,
+   "interpolator": 0.6152444609778439
+  },
+  {
+   "team": "T4",
+   "name": "qv18",
+   "submitted": "2026-12-08 04:54:14",
+   "size_mb": 1.662492,
+   "errors": 0,
+   "efficiency": 1.662492,
+   "interpolator": 0.6579176316705266
+  },
+  {
+   "team": "T1",
+   "name": "genau-4",
+   "submitted": "2026-12-08 05:03:20",
+   "size_mb": 4072.189444,
+   "errors": 369343,
+   "efficiency": 136414255721.18944,
+   "interpolator": 0.8273903095612383
+  },
+  {
+   "team": "T4",
+   "name": "qv19",
+   "submitted": "2026-12-08 05:04:24",
+   "size_mb": 1.660411,
+   "errors": 0,
+   "efficiency": 1.660411,
+   "interpolator": 0.657875631502526
+  },
+  {
+   "team": "T6",
+   "name": "starter-ens-jitter-g2s2-30k",
+   "submitted": "2026-12-08 05:07:40",
+   "size_mb": 42.176126,
+   "errors": 1366532,
+   "efficiency": 1867409707066.176,
+   "interpolator": 0.7340159360637443
+  },
+  {
+   "team": "T6",
+   "name": "starter-ens-jitter-s4-30k",
+   "submitted": "2026-12-08 05:08:04",
+   "size_mb": 22.590084,
+   "errors": 1376999,
+   "efficiency": 1896126246023.59,
+   "interpolator": 0.7337809351237405
+  },
+  {
+   "team": "T6",
+   "name": "starter-ens-jitter-s2x4-30k",
+   "submitted": "2026-12-08 05:13:54",
+   "size_mb": 22.590084,
+   "errors": 1378529,
+   "efficiency": 1900342203863.59,
+   "interpolator": 0.7339609358437433
+  },
+  {
+   "team": "T6",
+   "name": "starter-ens-jitter-s1-60k",
+   "submitted": "2026-12-08 05:19:05",
+   "size_mb": 6.329362,
+   "errors": 1325242,
+   "efficiency": 1756266358570.3293,
+   "interpolator": 0.7316749266997068
+  },
+  {
+   "team": "T4",
+   "name": "qv20",
+   "submitted": "2026-12-08 05:20:59",
+   "size_mb": 1.658852,
+   "errors": 0,
+   "efficiency": 1.658852,
+   "interpolator": 0.6579896319585279
+  },
+  {
+   "team": "T4",
+   "name": "qv21",
+   "submitted": "2026-12-08 05:31:34",
+   "size_mb": 1.653373,
+   "errors": 0,
+   "efficiency": 1.653373,
+   "interpolator": 0.6579476317905272
+  },
+  {
+   "team": "T6",
+   "name": "starter-ens-jitter-s-smooth-30k",
+   "submitted": "2026-12-08 05:34:21",
+   "size_mb": 22.590084,
+   "errors": 1433470,
+   "efficiency": 2054836240922.59,
+   "interpolator": 0.7292229168916675
+  },
+  {
+   "team": "T1",
+   "name": "genau-5",
+   "submitted": "2026-12-08 05:49:24",
+   "size_mb": 3221.952844,
+   "errors": 926813,
+   "efficiency": 858982340190.9529,
+   "interpolator": 0.8307773231092924
+  },
+  {
+   "team": "T4",
+   "name": "aef-random-80k",
+   "submitted": "2026-12-08 05:52:59",
+   "size_mb": 1080.755307,
+   "errors": 77589,
+   "efficiency": 6020054001.755307,
+   "interpolator": 0.7626350505402022
+  },
+  {
+   "team": "T6",
+   "name": "starter-grid-small-t20f1-long",
+   "submitted": "2026-12-08 06:07:41",
+   "size_mb": 16.61849,
+   "errors": 55,
+   "efficiency": 3041.61849,
+   "interpolator": 0.6309775239100957
+  },
+  {
+   "team": "T6",
+   "name": "starter-grid-small-t19f2-long",
+   "submitted": "2026-12-08 06:09:53",
+   "size_mb": 18.516987,
+   "errors": 0,
+   "efficiency": 18.516987,
+   "interpolator": 0.6432245728982916
+  },
+  {
+   "team": "T5",
+   "name": "team5-strip-networks-16",
+   "submitted": "2026-12-08 06:15:26",
+   "size_mb": 94.275639,
+   "errors": 196,
+   "efficiency": 38510.275639,
+   "interpolator": 0.6310945243780975
+  },
+  {
+   "team": "T4",
+   "name": "aef-random-4k",
+   "submitted": "2026-12-08 06:18:21",
+   "size_mb": 1080.755307,
+   "errors": 920356,
+   "efficiency": 847055167816.7552,
+   "interpolator": 0.7744150976603906
+  },
+  {
+   "team": "T2",
+   "name": "t2-m17-b94ae92",
+   "submitted": "2026-12-08 06:19:22",
+   "size_mb": 2169.879643,
+   "errors": 82794,
+   "efficiency": 6854848605.879643,
+   "interpolator": 0.8571144284577138
+  },
+  {
+   "team": "T2",
+   "name": "t2-m18-22ad54f",
+   "submitted": "2026-12-08 06:23:56",
+   "size_mb": 1.599907,
+   "errors": 0,
+   "efficiency": 1.599907,
+   "interpolator": 0.6347615390461562
+  },
+  {
+   "team": "T4",
+   "name": "qv22",
+   "submitted": "2026-12-08 06:27:08",
+   "size_mb": 1.653101,
+   "errors": 0,
+   "efficiency": 1.653101,
+   "interpolator": 0.6579476317905272
+  },
+  {
+   "team": "T4",
+   "name": "qv23",
+   "submitted": "2026-12-08 06:28:17",
+   "size_mb": 1.652921,
+   "errors": 0,
+   "efficiency": 1.652921,
+   "interpolator": 0.6579696318785275
+  },
+  {
+   "team": "T4",
+   "name": "qv24",
+   "submitted": "2026-12-08 06:28:50",
+   "size_mb": 1.652224,
+   "errors": 0,
+   "efficiency": 1.652224,
+   "interpolator": 0.6579316317265269
+  },
+  {
+   "team": "T4",
+   "name": "qv25",
+   "submitted": "2026-12-08 06:29:28",
+   "size_mb": 1.650092,
+   "errors": 0,
+   "efficiency": 1.650092,
+   "interpolator": 0.657875631502526
+  },
+  {
+   "team": "T4",
+   "name": "qv26",
+   "submitted": "2026-12-08 06:31:18",
+   "size_mb": 1.646354,
+   "errors": 0,
+   "efficiency": 1.646354,
+   "interpolator": 0.6577946311785248
+  },
+  {
+   "team": "T4",
+   "name": "qv27",
+   "submitted": "2026-12-08 06:49:49",
+   "size_mb": 1.645027,
+   "errors": 0,
+   "efficiency": 1.645027,
+   "interpolator": 0.6576336305345222
+  },
+  {
+   "team": "T6",
+   "name": "starter-grid-small-t20f2-long-b",
+   "submitted": "2026-12-08 07:01:48",
+   "size_mb": 31.9589,
+   "errors": 0,
+   "efficiency": 31.9589,
+   "interpolator": 0.6474835899343597
+  },
+  {
+   "team": "T6",
+   "name": "starter-grid-small-t19f2-long-int8",
+   "submitted": "2026-12-08 07:02:30",
+   "size_mb": 18.516987,
+   "errors": 0,
+   "efficiency": 18.516987,
+   "interpolator": 0.6432245728982916
+  },
+  {
+   "team": "T1",
+   "name": "klein-1",
+   "submitted": "2026-12-08 07:06:34",
+   "size_mb": 1.814265,
+   "errors": 0,
+   "efficiency": 1.814265,
+   "interpolator": 0.6823667294669179
+  },
+  {
+   "team": "T6",
+   "name": "starter-grid-small-t20f2-long",
+   "submitted": "2026-12-08 07:07:10",
+   "size_mb": 16.351278,
+   "errors": 0,
+   "efficiency": 16.351278,
+   "interpolator": 0.6393875575502302
+  },
+  {
+   "team": "T2",
+   "name": "t2-m19-ca4d494",
+   "submitted": "2026-12-08 07:12:17",
+   "size_mb": 1.522311,
+   "errors": 0,
+   "efficiency": 1.522311,
+   "interpolator": 0.6340335361341445
+  },
+  {
+   "team": "T1",
+   "name": "klein-2",
+   "submitted": "2026-12-08 07:16:30",
+   "size_mb": 1.783265,
+   "errors": 0,
+   "efficiency": 1.783265,
+   "interpolator": 0.6815207260829044
+  },
+  {
+   "team": "T4",
+   "name": "qv28",
+   "submitted": "2026-12-08 07:23:40",
+   "size_mb": 1.639875,
+   "errors": 0,
+   "efficiency": 1.639875,
+   "interpolator": 0.6574636298545194
+  },
+  {
+   "team": "T1",
+   "name": "upload-test-850mb",
+   "submitted": "2026-12-08 07:28:06",
+   "size_mb": 850.233489,
+   "errors": 5972,
+   "efficiency": 35665634.233489,
+   "interpolator": 0.7946211784847139
+  },
+  {
+   "team": "T3",
+   "name": "exp19_boundary_nef_8c5d0d9782",
+   "submitted": "2026-12-08 07:28:59",
+   "size_mb": 324.504637,
+   "errors": 34634,
+   "efficiency": 1199514280.504637,
+   "interpolator": 0.7403359613438454
+  },
+  {
+   "team": "T2",
+   "name": "t2-m20-120791b",
+   "submitted": "2026-12-08 07:31:12",
+   "size_mb": 1.78348,
+   "errors": 348154,
+   "efficiency": 121211207717.78348,
+   "interpolator": 0.6642716570866284
+  },
+  {
+   "team": "T4",
+   "name": "qv29",
+   "submitted": "2026-12-08 07:35:17",
+   "size_mb": 1.631285,
+   "errors": 0,
+   "efficiency": 1.631285,
+   "interpolator": 0.6574916299665199
+  },
+  {
+   "team": "T4",
+   "name": "qv30",
+   "submitted": "2026-12-08 07:50:43",
+   "size_mb": 1.622738,
+   "errors": 0,
+   "efficiency": 1.622738,
+   "interpolator": 0.6572646290585162
+  },
+  {
+   "team": "T2",
+   "name": "t2-m21-1dae8f0",
+   "submitted": "2026-12-08 07:51:36",
+   "size_mb": 7.947076,
+   "errors": 0,
+   "efficiency": 7.947076,
+   "interpolator": 0.6740136960547842
+  },
+  {
+   "team": "T5",
+   "name": "team5-sh39-siren-satellite-teacher",
+   "submitted": "2026-12-08 07:52:08",
+   "size_mb": 5.046477,
+   "errors": 1412828,
+   "efficiency": 1996082957589.0464,
+   "interpolator": 0.7383239532958131
+  },
+  {
+   "team": "T2",
+   "name": "t2-m22-1dae8f0",
+   "submitted": "2026-12-08 07:52:55",
+   "size_mb": 14.26123,
+   "errors": 0,
+   "efficiency": 14.26123,
+   "interpolator": 0.679188716754867
+  },
+  {
+   "team": "T4",
+   "name": "qv31",
+   "submitted": "2026-12-08 07:54:12",
+   "size_mb": 1.621796,
+   "errors": 0,
+   "efficiency": 1.621796,
+   "interpolator": 0.6572646290585162
+  },
+  {
+   "team": "T3",
+   "name": "christmas time candidate 1748",
+   "submitted": "2026-12-08 07:55:10",
+   "size_mb": 1.748036,
+   "errors": 0,
+   "efficiency": 1.748036,
+   "interpolator": 0.6152444609778439
+  },
+  {
+   "team": "T4",
+   "name": "qv32",
+   "submitted": "2026-12-08 07:56:11",
+   "size_mb": 1.621315,
+   "errors": 0,
+   "efficiency": 1.621315,
+   "interpolator": 0.6573596294385178
+  },
+  {
+   "team": "T4",
+   "name": "qv33",
+   "submitted": "2026-12-08 07:57:19",
+   "size_mb": 1.614112,
+   "errors": 0,
+   "efficiency": 1.614112,
+   "interpolator": 0.6569486277945111
+  },
+  {
+   "team": "T4",
+   "name": "qv34",
+   "submitted": "2026-12-08 07:58:04",
+   "size_mb": 1.613043,
+   "errors": 0,
+   "efficiency": 1.613043,
+   "interpolator": 0.6569486277945111
+  }
+ ]
+}

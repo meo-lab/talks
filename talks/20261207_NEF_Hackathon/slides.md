@@ -1054,3 +1054,22 @@ class: course-intro
 That is the science. Now to the practical side.
 Switch to the hackathon slide deck.
 -->
+
+---
+class: course-intro
+---
+# Leaderboard: A Night of Submissions
+
+<LeaderboardRace />
+
+<style>
+.course-intro .bonn-content h1 { font-size: 1.85rem; margin-bottom: 18px; }
+</style>
+
+<!--
+The public leaderboard of the competition over time – both awards side by side.
+Press the orange Play button (or drag the slider) to replay the night: every submission appears at the time it was made, new ones pulse, the large dots are each team's best so far, and the leader is outlined and labelled.
+Left – Most Efficient Overfitter: errors E against size P (both log scales); exact fits (E = 0) land in the green strip at the bottom. The dotted curves join points of equal score S = P + E²: the leader touches the dark one, the fainter ones are 10× and 100× worse.
+Right – Overparameterized Interpolator: accuracy on the held-out points against size P; the line marks the best accuracy so far.
+Data: public leaderboard of huggingface.co/spaces/taylor-geospatial/neural-earth-fields-competition; refresh with `node scripts/leaderboard/fetch.mjs`. Times shown in Bonn time (CET).
+-->
