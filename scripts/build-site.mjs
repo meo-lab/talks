@@ -1,4 +1,4 @@
-import { copyFileSync, cpSync, mkdirSync, rmSync, writeFileSync } from 'node:fs'
+import { copyFileSync, cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { spawnSync } from 'node:child_process'
 import { listTalks, readMeta, rootDir } from './talk.mjs'
@@ -21,11 +21,32 @@ const escapeHtml = text => text.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&
 
 function formatDate(date) {
   const m = date.match(/^(\d{4})-?(\d{2})-?(\d{2})/)
-  return m ? `${m[3]}.${m[2]}.${m[1]}` : date
+  if (m)
+    return `${m[3]}.${m[2]}.${m[1]}`
+  const ym = date.match(/^(\d{4})-(\d{2})$/)
+  return ym ? `${ym[2]}.${ym[1]}` : date
 }
 
+// Talks without a Slidev deck here (e.g. recorded talks on YouTube), listed in external-talks.json
+function readExternalTalks() {
+  const file = resolve(rootDir, 'external-talks.json')
+  return existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : []
+}
+
+const sortKey = t => String(t.date).replace(/-/g, '')
+
 function indexHtml(talks) {
-  const items = talks.map(t => `
+  const items = talks.map(t => t.url
+    ? `
+      <li>
+        <a href="${escapeHtml(t.url)}">
+          <span class="date">${escapeHtml(formatDate(t.date))}</span>
+          <span class="title">${escapeHtml(t.title)}</span>
+          ${t.event ? `<span class="event">${escapeHtml(t.event)}</span>` : ''}
+        </a>
+        <a class="pdf" href="${escapeHtml(t.url)}">${escapeHtml(t.label ?? 'Link')}</a>
+      </li>`
+    : `
       <li>
         <a href="./${t.slug}/">
           <span class="date">${escapeHtml(formatDate(t.date))}</span>
@@ -86,7 +107,9 @@ for (const talk of talks) {
   }
 }
 
-writeFileSync(resolve(distDir, 'index.html'), indexHtml(talks))
+const listed = [...talks, ...readExternalTalks()]
+  .sort((a, b) => sortKey(b).localeCompare(sortKey(a)))
+writeFileSync(resolve(distDir, 'index.html'), indexHtml(listed))
 writeFileSync(resolve(distDir, '.nojekyll'), '')
 rmSync(tempDir, { recursive: true, force: true })
 console.log(`Built ${talks.length} talk(s) into dist/`)

@@ -42,6 +42,10 @@ that turns annotations into source edits through Claude Code. Open the printed U
 3. Push to `main`: the workflow builds every talk and deploys it to
    `https://meo-lab.github.io/talks/<YYYYMMDD_Name>/`.
 
+Talks without a deck in this repo (e.g. recordings on YouTube) go in `external-talks.json`
+(`date` as `YYYY-MM-DD` or `YYYY-MM`, `title`, `event`, `url`, `label`); they are merged into
+the index page by date.
+
 ## Talks
 
 - `20261202_DiesAcademicus` — Wie KI durch GeoGuessr-Spielen die Welt verstehen lernt (Dies Academicus, 2 Dec 2026)
