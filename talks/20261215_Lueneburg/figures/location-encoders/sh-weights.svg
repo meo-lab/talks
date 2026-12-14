@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="124 321 78 64"><defs><style xmlns="http://www.w3.org/2000/svg">
+      .cls-1{fill:#e8d1cf}
+      .cls-2{fill:#ffffff}
+      .cls-3{fill:none;stroke:#000000;stroke-width:0.12;stroke-miterlimit:10}
+      .cls-4{fill:#f7f6f6;fill-opacity:0.50}
+      .cls-5{fill:none;stroke:#000000;stroke-width:0.03;stroke-linejoin:round;}
+      .cls-6{fill:#15508d;fill-opacity:0.50}
+      .cls-7{fill:#3f8ec0;fill-opacity:0.50}
+      .cls-8{fill:#9bc9e0;fill-opacity:0.50}
+      .cls-9{fill:#e0ecf3;fill-opacity:0.50}
+      .cls-10{fill:#fbe5d8;fill-opacity:0.50}
+      .cls-11{fill:#f5aa89;fill-opacity:0.50}
+      .cls-12{fill:#d05548;fill-opacity:0.50}
+      .cls-13{fill:#930e26;fill-opacity:0.50}
+      .cls-14{fill:none;stroke:#ffffff;stroke-opacity:0.50;stroke-width:0.19;stroke-linejoin:round;}
+      .cls-15{fill:none;stroke:#ffffff;stroke-opacity:0.50;stroke-width:0.19;stroke-linejoin:round}
+      .cls-16{fill:#195696;fill-opacity:0.50}
+      .cls-17{fill:#4c99c6;fill-opacity:0.50}
+      .cls-18{fill:#b6d7e8;fill-opacity:0.50}
+      .cls-19{fill:#f9c4a9;fill-opacity:0.50}
+      .cls-20{fill:#da6853;fill-opacity:0.50}
+      .cls-21{fill:#9c1127;fill-opacity:0.50}
+      .cls-22{fill:none;stroke:#000000;stroke-width:0.39;stroke-miterlimit:10}
+      .cls-23{fill:#000000}
+      .cls-24{font-family:'Nimbus Rom No 9L';font-size:6.97;fill:#000000}
+      .cls-25{font-family:'Nimbus Rom No 9L';font-size:6.97;fill:#000000;letter-spacing:0.17}
+      .cls-26{font-family:'CMMI 7';font-size:6.97;fill:#000000}
+      .cls-27{letter-spacing:0.34}
+      .cls-28{font-family:'Nimbus Rom No 9L'}
+      .cls-29{letter-spacing:0.91}
+      .cls-30{font-family:'CMR 7'}
+      .cls-31{font-family:'CMR 7';letter-spacing:0.87}
+      .cls-32{font-family:'Nimbus Rom No 9L';font-size:9.96;fill:#000000;letter-spacing:1.29}
+      .cls-33{font-size:7.97;letter-spacing:1.03}
+      .cls-34{font-size:7.97;letter-spacing:0.07}
+      .cls-35{font-family:'CMMI 10';font-size:9.96;fill:#000000}
+      .cls-36{fill:#d5dce7}
+      .cls-37{fill:none;stroke:#000000;stroke-width:0;stroke-linejoin:bevel}
+      .cls-38{fill:none;stroke:#000000;stroke-width:0.21;stroke-linejoin:round}
+      .cls-39{fill:none;stroke:#000000;stroke-width:0.21;stroke-linecap:square;stroke-miterlimit:10}
+      .cls-40{font-family:'Nimbus Rom No 9L';font-size:9.96;fill:#000000;letter-spacing:0.39}
+      .cls-41{font-size:7.97;letter-spacing:0.31}
+      .cls-42{fill:none;stroke:#000000;stroke-width:0.21;stroke-miterlimit:10}
+      .cls-43{fill:#ff7f50}
+      .cls-44{fill:#00ffff}
+      .cls-45{fill:#15508d;fill-opacity:0.74}
+      .cls-46{fill:#3f8ec0;fill-opacity:0.74}
+      .cls-47{fill:#9bc9e0;fill-opacity:0.74}
+      .cls-48{fill:#deebf2;fill-opacity:0.74}
+      .cls-49{fill:#fbe5d8;fill-opacity:0.74}
+      .cls-50{fill:#f5aa89;fill-opacity:0.74}
+      .cls-51{fill:#d05548;fill-opacity:0.74}
+      .cls-52{fill:#930e26;fill-opacity:0.74}
+      .cls-53{fill:none;stroke:#000000;stroke-width:0.05;stroke-linejoin:round}
+      .cls-54{fill:none;stroke:#000000;stroke-width:0.21;stroke-linejoin:round;}
+      .cls-55{fill:none;stroke:#ffffff;stroke-opacity:0.50;stroke-width:0.32;stroke-linejoin:round}
+      .cls-56{font-family:'Nimbus Rom No 9L';font-size:9.96;fill:#000000;letter-spacing:-0.60}
+      .cls-57{fill:#ffffff;stroke:#000000;stroke-width:0.39;stroke-miterlimit:10}
+      .cls-58{font-family:'CMEX 10';font-size:9.96;fill:#000000}
+      .cls-59{font-family:'Nimbus Rom No 9L';font-size:8.96;fill:#000000;letter-spacing:0.27}
+      .cls-60{font-size:7.17;letter-spacing:0.22}
+      .cls-61{font-family:'CMR 9'}
+      .cls-62{font-family:'CMMI 9'}
+      .cls-63{fill:#195696;fill-opacity:0.74}
+      .cls-64{fill:#4c99c6;fill-opacity:0.74}
+      .cls-65{fill:#b6d7e8;fill-opacity:0.74}
+      .cls-66{fill:#f7f6f6;fill-opacity:0.74}
+      .cls-67{fill:#f9c4a9;fill-opacity:0.74}
+      .cls-68{fill:#da6853;fill-opacity:0.74}
+      .cls-69{fill:#9c1127;fill-opacity:0.74}
+      .cls-70{fill:#175290;fill-opacity:0.74}
+      .cls-71{fill:#f5ac8b;fill-opacity:0.74}
+      .cls-72{fill:#98c8e0;fill-opacity:0.74}
+      .cls-73{fill:#e0ecf3;fill-opacity:0.74}
+      .cls-74{fill:#1c5c9f;fill-opacity:0.74}
+      .cls-75{fill:#6bacd1;fill-opacity:0.74}
+      .cls-76{fill:#d7e8f1;fill-opacity:0.74}
+      .cls-77{fill:#fcdfcf;fill-opacity:0.74}
+      .cls-78{fill:#e58368;fill-opacity:0.74}
+      .cls-79{fill:#a51429;fill-opacity:0.74}
+      .cls-80{font-family:'CMMI 10';font-size:9.96;fill:#000000;letter-spacing:7.17}
+      .cls-81{letter-spacing:-6.40}
+      .cls-82{font-family:'CMR 10'}
+      .cls-83{font-family:'CMR 10';letter-spacing:-6.39}
+      .cls-84{font-family:'CMR 10';letter-spacing:19.98}
+      .cls-85{font-family:'CMR 10';letter-spacing:17.49}
+      .cls-86{font-family:'Nimbus Rom No 9L';font-size:9.96;fill:#000000;letter-spacing:0.14}
+      .cls-87{letter-spacing:11.66}
+    </style><clipPath xmlns="http://www.w3.org/2000/svg" id="clip-path-289">
+      <path d="M116.29 366.21 L209.83 366.21 L209.83 326.12 L116.29 326.12 Z"/>
+    </clipPath></defs>
+<g xmlns="http://www.w3.org/2000/svg" clip-path="url(#clip-path-289)">
+      <image width="497" height="213" transform="matrix(0.18 0 0 0.18 116.29 326.04)" preserveAspectRatio="none" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAfEAAADVCAYAAABHeMnpAAALVklEQVR4Ae3AA6AkWZbG8f937o3IzKdyS2Oubdu2bdu2bdu2bWmMnpZKr54yMyLu+Xa3anqmhztr1a9y1VVX/Yfa/77PNlc9X9vv8dniqquu+o8AQHDVVVddddVVV/1vA0Bw1VVXXXXVVVf9bwNAcNVVV1111VVX/W8DQHDVVVddddVVV/1vA0Bw1VVXXXXVVVf9bwNAcNVVV1111VVX/W8DQHDVVVddddVVV/1vA0Bw1VVXXXXVVVf9bwNAcNVVV1111VVX/W8DQHDVVVddddVVV/1vA0Bw1VVXXXXVVVf9bwNAcNVVV1111VVX/W8DQHDVVVddddVVV/1vA0Bw1VVXXXXVVVf9bwNAcNVVV1111VVX/W8DQHDVVVddddVVV/1vA0Bw1VVXXXXVVVf9bwNAcNVVV1111VVX/W8DQHDVVVddddVVV/1vA0Bw1VVXXXXVVVf9bwNAcNVVV1111VVX/W8DQHDVVVddddVVV/1vA0Bw1VVXXXXVVVf9bwNAcNVVV1111VVX/W8DQHDVVVddddVVV/1vA0Bw1VVXXXXVVVf9bwNAcNVVV1111VVX/W8DQHDVVVddddVVV/1vA0Bw1VVXXXXVVVf9bwNAcNVVV1111VVX/W8DQHDVVVddddVVV/1vA0Bw1VVXXXXVVVf9bwNAcNVVV1111VVX/W8DQHDVVVddddVVV/1vA0Bw1VVXXXXVVVf9bwNAcNVVV1111VVX/W8DQHDVVVddddVVV/1vA0Bw1VVXXXXVVVf9bwNAcNVVV1111VVX/W8DQHDVVVddddVVV/1vA0Bw1VVXXXXVVVf9bwNAcNVVV1111VVX/W8DQHDVVVddddVVV/1vA0Bw1VVXXXXVVVf9bwNAcNVVV1111VVX/W8DQHDVVVddddVVV/1vA0Bw1VVXXXXVVVf9bwNAcNVVV1111VVX/W8DQHDVVVddddVVV/1vA0Bw1VVXXXXVVVf9bwNAcNVVV1111VVX/W8DQHDVVVddddVVV/1vA0Bw1VVXXXXVVVf9bwNAcNVVV1111VVX/W8DQHDVVVddddVVV/1vA0Bw1VVXXXXVVVf9bwNAcNVVV1111VVX/W8DQHDVVVddddVVV/1vA0Bw1VVXXXXVVVf9bwNAcNVVV1111VVX/W8DQHDVVVddddVVV/1vA0Bw1VVXXXXVVVf9bwNAcNVVV1111VVX/W8DQHDVVVddddVVV/1vA0Bw1VVXXXXVVVf9bwNAcNVVV1111VVX/W8DQHDVVVddddVVV/1vA0Bw1VVXXXXVVVf9bwNAcNVVV1111VVX/W8DQHDVVVddddVVV/1vA4C46qp/g9Xv/KC56vkqp67jqufv0m/9Ilc9f6c/4svFVVe96AAIrrrqqquuuuqq/20ACK666qqrrrrqqv9tAAiuuuqqq6666qr/bQAIrrrqqquuuuqq/20ACK666qqrrrrqqv9tAAiuuuqqq6666qr/bQAIrrrqqquuuuqq/20ACK666qqrrrrqqv9tAAiuuuqqq6666qr/bQAIrrrqqquuuuqq/20ACK666qqrrrrqqv9tAAiuuuqqq6666qr/bQAIrrrqqquuuuqq/20ACK666qqrrrrqqv9tAAiuuuqqq6666qr/bQAIrrrqqquuuuqq/20ACK666qqrrrrqqv9tAAiuuuqqq6666qr/bQAIrrrqqquuuuqq/20ACK666qqrrrrqqv9tAAiuuuqqq6666qr/bQAIrrrqqquuuuqq/20ACK666qqrrrrqqv9tAAiuuuqqq6666qr/bQAIrrrqqquuuuqq/20ACK666qqrrrrqqv9tAAiuuuqqq6666qr/bQAIrrrqqquuuuqq/20ACK666qqrrrrqqv9tAAiuuuqqq6666qr/bQAIrrrqqquuuuqq/20ACK666qqrrrrqqv9tAAiuuuqqq6666qr/bQAIrrrqqquuuuqq/20ACK666qqrrrrqqv9tAAiuuuqqq6666qr/bQAIrrrqqquuuuqq/20ACK666qqrrrrqqv9tAAiuuuqqq6666qr/bQAIrrrqqquuuuqq/20ACK666qqrrrrqqv9tAAiuuuqqq6666qr/bQAIrrrqqquuuuqq/20ACK666qqrrrrqqv9tAAiuuuqqq6666qr/bQAIrrrqqquuuuqq/20ACK666qqrrrrqqv9tAAiuuuqqq6666qr/bQAIrrrqqquuuuqq/20ACK666qqrrrrqqv9tAAiuuuqqq6666qr/bQAIrrrqqquuuuqq/20ACK666qqrrrrqqv9tAAiuuuqqq6666qr/bQAIrrrqqquuuuqq/20ACK666qqrrrrqqv9tAAiuuuqqq6666qr/bQAIrrrqqquuuuqq/20ACK666qqrrrrqqv9tAAiuuuqqq6666qr/bQAIrrrqqquuuuqq/20ACK666qqrrrrqqv9tAAiuuuqqq6666qr/bQAIrrrqqquuuuqq/20ACK666qqrrrrqqv9tAAiuuuqqq6666qr/bQAIrrrqqquuuuqq/20ACK666qqrrrrqqv9tAAiuuuqqq6666qr/bQAIrrrqqquuuuqq/20AqFz1Ap37uo83Vz1fv33t63LV8/cS12xy1fN371u/DFc9f6uXfFlz1fM1f613FVc9NwCCq6666qqrrrrqfxsAgquuuuqqq6666n8bAIKrrrrqqquuuup/GwCCq6666qqrrrrqfxsAgquuuuqqq6666n8bAIKrrrrqqquuuup/GwCCq6666qqrrrrqfxsAgquuuuqqq6666n8bAIKrrrrqqquuuup/GwCCq6666qqrrrrqfxsAgquuuuqqq6666n8bAIKrrrrqqquuuup/GwCCq6666qqrrrrqfxsAgquuuuqqq6666n8bAIKrrrrqqquuuup/GwCCq6666qqrrrrqfxsAgquuuuqqq6666n8bAIKrrrrqqquuuup/GwCCq6666qqrrrrqfxsAgquuuuqqq6666n8bAIKrrrrqqquuuup/GwCCq6666qqrrrrqfxsAgquuuuqqq6666n8bAIKrrrrqqquuuup/GwCCq6666qqrrrrqfxsAgquuuuqqq6666n8bAIKrrrrqqquuuup/GwCCq6666qqrrrrqfxsAgquuuuqqq6666n8bAIKrrrrqqquuuup/GwCCq6666qqrrrrqfxsAgquuuuqqq6666n8bAIKrrrrqqquuuup/GwCCq6666qqrrrrqfxsAgquuuuqqq6666n8bAIKrrrrqqquuuup/GwCCq6666qqrrrrqfxsAgquuuuqqq6666n8bAIKrrrrqqquuuup/GwCCq6666qqrrrrqfxsAgquuuuqqq6666n8bAIKrrrrqqquuuup/GwCCq6666qqrrrrqfxsAgquuuuqqq6666n8bAIKrrrrqqquuuup/GwCCq6666qqrrrrqfxsAgquuuuqqq6666n8bAIKrrrrqqquuuup/GwCCq6666qqrrrrqfxsAgquuuuqqq6666n8bAIKrrrrqqquuuup/GwCCq6666qqrrrrqfxsAgquuuuqqq6666n8bAIKrrrrqqquuuup/GwCCq6666qqrrrrqfxsAgquuuuqqq6666n8bAIKrrrrqqquuuup/GwCCq6666qqrrrrqfxsAgquuuuqqq6666n8bAIKrrrrqqquuuup/GwCCq6666qqrrrrqfxsAgquuuuqqq6666n8bAIKrrrrqqquuuup/GwCCq6666qqrrrrqfxsAgquuuuqqq6666n8bAIKrrrrqqquuuup/GwCCq6666qqrrrrqfxsAgquuuuqqq6666n8bAIKrrrrqqquuuup/GwCCq6666qqrrrrqfxsA/hH9oRVqrh2vugAAAABJRU5ErkJggg=="/>
+    </g>
+<image xmlns="http://www.w3.org/2000/svg" width="372" height="19" transform="matrix(0.18 0 0 0.18 127.99 369.49)" preserveAspectRatio="none" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAXQAAAATCAYAAACA5fYFAAAC9ElEQVR4Ae3AA6AkWZbG8f937o3IzKdyS2Oubdu2bdu2bdu2bWmMnpZKr54yMyLu+Xa3anqmhztr1a9+EA9yEZcViSIuKxJFXFYkirisSARXFIkiKBIARVAkAIqgSAAUQRGXFYkiLisSRVAkAIqgSACEhIoAiCJUAgAVEUUAKIIoQkUAqARRBIBCRAkAVISKAIgSqIgIAaASRBEAKkIlAIgiFAIgSqAiAFQCRRAlAFAJVAIARaBSAFAJIgIAlUAlAFAEKoFKABAlUAQAKoFKAKAIohQAVAKVAEARqAQqAYAiUBQAiAIRAKgUiAIAUVAEl0WBKCiCy6JAFABUCkRwWRQUBQAiUBQuiwIRqBQuiwJRAFAEROEyBSgAsAIUIAFABFZwmQIUAKDACi5TgAQACqyACABQgILLFFgBAAqQuEyBFQCgwBI2l6WNuSINtgFIg7kiDbYBSMCGNJfZJrnChrQBMJDmMhsSA2BDGmwuS4zNZWnTksvSptkApE1LLkubZpPmspYmbQCaIW0AWpq0AWiGtMk0AM2QNgDNJtMANEPaADSblgagpWlpWhqAlqalAWhpWhqAlqalAZjStDQALU2zaWkAWpqWBqBl0tIAtDRTGoCWpqUBaGlampYGwGkyDYBtnAYg0zi5zDaZBsBpnCZtAJzGaQAyjW0AnJBpAJzGaQDSxmmcBiDT2AbAaTINgLPhbAA4G24NZwPA2XA2AJwNZwMgs+FsADgbbg0AZ8PZcDYAnImzAeBsZDYA3BrOBoCz4WwAOBvBVVddddVV/xcQXHXVVVdd9X8BwVVXXXXVVf8XEFx11VVXXfV/AcFVV1111VX/FxBcddVVV131fwHBVVddddVV/xcQXHXVVVdd9X8BwVVXXXXVVf8XEFx11VVXXfV/AcFVV1111VX/FxBcddVVV131fwHBVVddddVV/xcQXHXVVVdd9X8BwVVXXXXVVf8XEFx11VVXXfV/AcFVV1111VX/FxBcddVVV131fwH/CMDVY82TlyBbAAAAAElFTkSuQmCC"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M127.99 374.14 L127.99 373.22" class="cls-37"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M127.99 373.22 L127.99 374.14" class="cls-38"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M129.32 376.02 C129.44 376.04 129.54 376.10 129.60 376.18 C129.67 376.26 129.71 376.37 129.71 376.49 C129.71 376.68 129.64 376.83 129.51 376.93 C129.38 377.03 129.20 377.08 128.96 377.08 C128.88 377.08 128.80 377.07 128.71 377.06 C128.63 377.04 128.54 377.02 128.45 376.99 L128.45 376.74 C128.52 376.78 128.60 376.81 128.69 376.83 C128.77 376.85 128.86 376.86 128.95 376.86 C129.12 376.86 129.24 376.83 129.32 376.77 C129.41 376.71 129.45 376.61 129.45 376.49 C129.45 376.38 129.41 376.29 129.33 376.23 C129.25 376.17 129.14 376.13 129.00 376.13 L128.78 376.13 L128.78 375.92 L129.01 375.92 C129.14 375.92 129.24 375.9 129.30 375.84 C129.37 375.79 129.41 375.72 129.41 375.62 C129.41 375.53 129.37 375.45 129.30 375.40 C129.23 375.35 129.13 375.32 129.00 375.32 C128.93 375.32 128.86 375.33 128.78 375.34 C128.69 375.36 128.61 375.38 128.51 375.41 L128.51 375.18 C128.61 375.16 128.70 375.14 128.78 375.12 C128.87 375.11 128.95 375.10 129.03 375.10 C129.22 375.10 129.38 375.15 129.49 375.24 C129.61 375.32 129.66 375.45 129.66 375.60 C129.66 375.70 129.63 375.79 129.57 375.86 C129.51 375.94 129.43 375.99 129.32 376.02 Z" class="cls-23"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M126.33 376.12 L127.97 376.12 L127.97 376.33 L126.33 376.33 Z" class="cls-23"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M139.68 374.14 L139.68 373.22" class="cls-37"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M139.68 373.22 L139.68 374.14" class="cls-38"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M140.45 376.83 L141.35 376.83 L141.35 377.05 L140.14 377.05 L140.14 376.83 C140.23 376.73 140.37 376.59 140.54 376.42 C140.70 376.25 140.81 376.14 140.86 376.09 C140.94 376.00 141.00 375.92 141.03 375.85 C141.06 375.79 141.08 375.73 141.08 375.66 C141.08 375.56 141.04 375.48 140.97 375.42 C140.90 375.35 140.81 375.32 140.69 375.32 C140.61 375.32 140.53 375.33 140.44 375.36 C140.35 375.39 140.25 375.43 140.15 375.49 L140.15 375.23 C140.25 375.19 140.35 375.15 140.44 375.13 C140.53 375.11 140.61 375.10 140.69 375.10 C140.88 375.10 141.04 375.15 141.16 375.25 C141.28 375.35 141.34 375.48 141.34 375.65 C141.34 375.73 141.32 375.80 141.29 375.87 C141.26 375.94 141.21 376.02 141.13 376.12 C141.11 376.14 141.04 376.22 140.93 376.33 C140.81 376.45 140.65 376.62 140.45 376.83 Z" class="cls-23"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M138.03 376.12 L139.67 376.12 L139.67 376.33 L138.03 376.33 Z" class="cls-23"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M151.37 374.14 L151.37 373.22" class="cls-37"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M151.37 373.22 L151.37 374.14" class="cls-38"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M151.96 376.83 L152.38 376.83 L152.38 375.37 L151.92 375.46 L151.92 375.23 L152.38 375.14 L152.64 375.14 L152.64 376.83 L153.06 376.83 L153.06 377.05 L151.96 377.05 Z" class="cls-23"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M149.72 376.12 L151.36 376.12 L151.36 376.33 L149.72 376.33 Z" class="cls-23"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M163.06 374.14 L163.06 373.22" class="cls-37"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M163.06 373.22 L163.06 374.14" class="cls-38"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M163.06 375.31 C162.93 375.31 162.83 375.37 162.76 375.50 C162.7 375.63 162.66 375.83 162.66 376.09 C162.66 376.35 162.7 376.55 162.76 376.68 C162.83 376.81 162.93 376.88 163.06 376.88 C163.20 376.88 163.30 376.81 163.37 376.68 C163.43 376.55 163.47 376.35 163.47 376.09 C163.47 375.83 163.43 375.63 163.37 375.50 C163.30 375.37 163.20 375.31 163.06 375.31 Z M163.06 375.10 C163.28 375.10 163.44 375.19 163.55 375.36 C163.67 375.53 163.72 375.77 163.72 376.09 C163.72 376.41 163.67 376.66 163.55 376.83 C163.44 377 163.28 377.08 163.06 377.08 C162.85 377.08 162.68 377 162.57 376.83 C162.46 376.66 162.40 376.41 162.40 376.09 C162.40 375.77 162.46 375.53 162.57 375.36 C162.68 375.19 162.85 375.10 163.06 375.10 Z" class="cls-23"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M174.76 374.14 L174.76 373.22" class="cls-37"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M174.76 373.22 L174.76 374.14" class="cls-38"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M174.25 376.83 L174.67 376.83 L174.67 375.37 L174.21 375.46 L174.21 375.23 L174.67 375.14 L174.93 375.14 L174.93 376.83 L175.35 376.83 L175.35 377.05 L174.25 377.05 Z" class="cls-23"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M186.45 374.14 L186.45 373.22" class="cls-37"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M186.45 373.22 L186.45 374.14" class="cls-38"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M186.12 376.83 L187.02 376.83 L187.02 377.05 L185.81 377.05 L185.81 376.83 C185.90 376.73 186.04 376.59 186.21 376.42 C186.38 376.25 186.48 376.14 186.53 376.09 C186.61 376.00 186.67 375.92 186.70 375.85 C186.73 375.79 186.75 375.73 186.75 375.66 C186.75 375.56 186.71 375.48 186.64 375.42 C186.57 375.35 186.48 375.32 186.37 375.32 C186.28 375.32 186.20 375.33 186.11 375.36 C186.02 375.39 185.92 375.43 185.82 375.49 L185.82 375.23 C185.93 375.19 186.02 375.15 186.11 375.13 C186.20 375.11 186.28 375.10 186.36 375.10 C186.56 375.10 186.71 375.15 186.83 375.25 C186.95 375.35 187.01 375.48 187.01 375.65 C187.01 375.73 186.99 375.80 186.97 375.87 C186.94 375.94 186.88 376.02 186.81 376.12 C186.78 376.14 186.72 376.22 186.60 376.33 C186.49 376.45 186.33 376.62 186.12 376.83 Z" class="cls-23"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M198.14 374.14 L198.14 373.22" class="cls-37"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M198.14 373.22 L198.14 374.14" class="cls-38"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M198.37 376.02 C198.5 376.04 198.59 376.10 198.66 376.18 C198.73 376.26 198.77 376.37 198.77 376.49 C198.77 376.68 198.70 376.83 198.57 376.93 C198.44 377.03 198.26 377.08 198.02 377.08 C197.94 377.08 197.85 377.07 197.77 377.06 C197.69 377.04 197.60 377.02 197.51 376.99 L197.51 376.74 C197.58 376.78 197.66 376.81 197.74 376.83 C197.83 376.85 197.92 376.86 198.01 376.86 C198.17 376.86 198.30 376.83 198.38 376.77 C198.46 376.71 198.51 376.61 198.51 376.49 C198.51 376.38 198.47 376.29 198.39 376.23 C198.31 376.17 198.20 376.13 198.06 376.13 L197.84 376.13 L197.84 375.92 L198.07 375.92 C198.20 375.92 198.29 375.9 198.36 375.84 C198.43 375.79 198.46 375.72 198.46 375.62 C198.46 375.53 198.43 375.45 198.36 375.40 C198.29 375.35 198.19 375.32 198.06 375.32 C197.99 375.32 197.91 375.33 197.83 375.34 C197.75 375.36 197.66 375.38 197.57 375.41 L197.57 375.18 C197.66 375.16 197.75 375.14 197.84 375.12 C197.92 375.11 198.01 375.10 198.08 375.10 C198.28 375.10 198.43 375.15 198.55 375.24 C198.66 375.32 198.72 375.45 198.72 375.60 C198.72 375.70 198.69 375.79 198.63 375.86 C198.57 375.94 198.48 375.99 198.37 376.02 Z" class="cls-23"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M158.76 379.19 L158.99 379.19 L159.29 380.31 L159.58 379.19 L159.86 379.19 L160.15 380.31 L160.44 379.19 L160.68 379.19 L160.30 380.63 L160.03 380.63 L159.72 379.45 L159.41 380.63 L159.13 380.63 Z" class="cls-23"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M162.26 379.85 L162.26 379.97 L161.18 379.97 C161.19 380.13 161.24 380.25 161.33 380.34 C161.41 380.42 161.53 380.46 161.69 380.46 C161.78 380.46 161.87 380.45 161.95 380.43 C162.04 380.41 162.12 380.38 162.21 380.33 L162.21 380.55 C162.12 380.59 162.04 380.62 161.95 380.63 C161.86 380.65 161.77 380.66 161.68 380.66 C161.45 380.66 161.27 380.6 161.13 380.46 C161.00 380.33 160.93 380.15 160.93 379.92 C160.93 379.69 161 379.51 161.12 379.37 C161.25 379.23 161.42 379.16 161.63 379.16 C161.83 379.16 161.98 379.22 162.09 379.35 C162.20 379.47 162.26 379.64 162.26 379.85 Z M162.03 379.78 C162.02 379.65 161.99 379.55 161.92 379.47 C161.85 379.40 161.75 379.36 161.64 379.36 C161.51 379.36 161.40 379.40 161.32 379.47 C161.24 379.54 161.20 379.65 161.19 379.78 Z" class="cls-23"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M162.65 379.19 L162.88 379.19 L162.88 380.63 L162.65 380.63 Z M162.65 378.64 L162.88 378.64 L162.88 378.93 L162.65 378.93 Z" class="cls-23"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M164.32 379.89 C164.32 379.73 164.28 379.59 164.21 379.50 C164.14 379.40 164.04 379.36 163.92 379.36 C163.79 379.36 163.69 379.40 163.62 379.50 C163.55 379.59 163.52 379.73 163.52 379.89 C163.52 380.06 163.55 380.19 163.62 380.29 C163.69 380.38 163.79 380.43 163.92 380.43 C164.04 380.43 164.14 380.38 164.21 380.29 C164.28 380.19 164.32 380.06 164.32 379.89 Z M164.55 380.45 C164.55 380.69 164.50 380.87 164.39 380.99 C164.28 381.11 164.12 381.17 163.89 381.17 C163.81 381.17 163.73 381.16 163.66 381.15 C163.59 381.14 163.51 381.12 163.44 381.09 L163.44 380.86 C163.51 380.90 163.58 380.93 163.65 380.95 C163.72 380.96 163.79 380.97 163.86 380.97 C164.01 380.97 164.12 380.93 164.20 380.85 C164.28 380.77 164.32 380.65 164.32 380.49 L164.32 380.38 C164.27 380.46 164.20 380.52 164.13 380.56 C164.05 380.61 163.96 380.63 163.86 380.63 C163.68 380.63 163.54 380.56 163.43 380.43 C163.32 380.29 163.27 380.12 163.27 379.89 C163.27 379.67 163.32 379.49 163.43 379.36 C163.54 379.23 163.68 379.16 163.86 379.16 C163.96 379.16 164.05 379.18 164.13 379.22 C164.20 379.26 164.27 379.33 164.32 379.41 L164.32 379.19 L164.55 379.19 Z" class="cls-23"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M166.23 379.76 L166.23 380.63 L165.99 380.63 L165.99 379.77 C165.99 379.63 165.96 379.53 165.91 379.47 C165.86 379.40 165.78 379.36 165.68 379.36 C165.55 379.36 165.45 379.41 165.38 379.49 C165.30 379.57 165.27 379.68 165.27 379.82 L165.27 380.63 L165.03 380.63 L165.03 378.64 L165.27 378.64 L165.27 379.42 C165.32 379.33 165.39 379.27 165.46 379.23 C165.54 379.18 165.63 379.16 165.73 379.16 C165.89 379.16 166.02 379.21 166.10 379.31 C166.18 379.42 166.23 379.57 166.23 379.76 Z" class="cls-23"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M166.93 378.79 L166.93 379.19 L167.42 379.19 L167.42 379.38 L166.93 379.38 L166.93 380.15 C166.93 380.27 166.95 380.35 166.98 380.38 C167.01 380.41 167.08 380.43 167.17 380.43 L167.42 380.43 L167.42 380.63 L167.17 380.63 C166.99 380.63 166.87 380.59 166.80 380.52 C166.73 380.46 166.7 380.33 166.7 380.15 L166.7 379.38 L166.52 379.38 L166.52 379.19 L166.7 379.19 L166.7 378.79 Z" class="cls-23"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M127.99 373.22 L127.99 371.47 L127.99 369.72 L198.14 369.72 L198.14 371.47 L198.14 373.22 Z" class="cls-39"/>
+</svg>

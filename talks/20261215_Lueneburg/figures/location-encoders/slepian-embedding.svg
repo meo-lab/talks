@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="370 330 18 90"><defs><style xmlns="http://www.w3.org/2000/svg">
+      .cls-1{fill:#ebf8ff;stroke:#6496c8;stroke-width:0.79;stroke-miterlimit:10;}
+      .cls-2{font-family:'CMMI 9';font-size:8.96;fill:#000000}
+      .cls-3{font-family:'CMMI 6';font-size:5.97;fill:#000000}
+      .cls-4{fill:none;stroke:#000000;stroke-width:0.39;stroke-miterlimit:10}
+      .cls-5{fill:#000000}
+      .cls-6{font-family:'Nimbus Rom No 9L';font-size:5.97;fill:#000000}
+      .cls-7{font-family:'Nimbus Rom No 9L';font-size:5.97;fill:#000000;letter-spacing:0.17}
+      .cls-8{letter-spacing:7.82}
+      .cls-9{letter-spacing:8.81}
+      .cls-10{letter-spacing:9.81}
+      .cls-11{fill:none;stroke:#000000;stroke-width:0.39;stroke-linecap:round;stroke-linejoin:round}
+      .cls-12{fill:#ebf8ff;fill-opacity:0.70;stroke:#000000;stroke-width:0.39;stroke-miterlimit:10}
+      .cls-13{font-family:'CMR 5';font-size:4.98;fill:#000000}
+      .cls-14{font-family:'Nimbus Rom No 9L';font-size:4.98;fill:#000000;letter-spacing:1.02}
+      .cls-15{font-family:'CMR 5'}
+      .cls-16{letter-spacing:0.07}
+      .cls-17{font-family:'Nimbus Rom No 9L';font-size:6.97;fill:#000000;letter-spacing:-0.02}
+      .cls-18{letter-spacing:0.92}
+      .cls-19{font-family:'Nimbus Rom No 9L';font-size:6.97;fill:#000000;letter-spacing:-0.19}
+      .cls-20{fill:#f2fff2}
+      .cls-21{fill:#fff2f2}
+      .cls-22{fill:none;stroke:#009900;stroke-width:0.79;stroke-miterlimit:10;}
+      .cls-23{fill:none;stroke:#b30000;stroke-width:0.79;stroke-miterlimit:10;}
+      .cls-24{font-family:'Nimbus Rom No 9L';font-size:4.98;fill:#000000}
+      .cls-25{font-family:'CMSY 10';font-size:11.95;fill:#000000}
+      .cls-26{fill:#b3ffb3;fill-opacity:0.50;stroke:#000000;stroke-width:0.39;stroke-miterlimit:10}
+      .cls-27{font-family:'CMMI 5';font-size:4.98;fill:#000000}
+      .cls-28{font-family:'Nimbus Rom No 9L';font-size:6.97;fill:#000000;letter-spacing:-0.08}
+      .cls-29{letter-spacing:0.99}
+      .cls-30{letter-spacing:0.98}
+      .cls-31{opacity:0.7}
+      .cls-32{fill:none;stroke:#cc6600;stroke-width:0.79;stroke-miterlimit:10;}
+      .cls-33{font-family:'Nimbus Rom No 9L';font-size:6.97;fill:#cc6600;letter-spacing:-0.33}
+      .cls-34{letter-spacing:0.68}
+      .cls-35{letter-spacing:0.77}
+      .cls-36{font-family:'CMSY 9'}
+      .cls-37{font-family:'CMSY 9';letter-spacing:0.76}
+      .cls-38{font-family:'CMR 9'}
+      .cls-39{font-family:'Nimbus Rom No 9L';font-size:6.97;fill:#008000}
+      .cls-40{font-family:'CMMI 9';font-size:8.96;fill:#000000;letter-spacing:1.92}
+      .cls-41{letter-spacing:-1.15}
+      .cls-42{letter-spacing:-1.16}
+      .cls-43{font-family:'Nimbus Rom No 9L';font-size:6.97;fill:#b30000;letter-spacing:-0.06}
+      .cls-44{fill:#e8e8f5;stroke:#000000;stroke-width:0.39;stroke-miterlimit:10}
+      .cls-45{fill:none;stroke:#000000;stroke-width:0.79;stroke-miterlimit:10}
+      .cls-46{font-family:'Nimbus Rom No 9L';font-size:6.97;fill:#000000;letter-spacing:0.19}
+      .cls-47{font-family:'Nimbus Rom No 9L';font-size:6.97;fill:#000000;letter-spacing:0.03}
+      .cls-48{font-family:'Nimbus Rom No 9L';font-size:6.97;fill:#000000;letter-spacing:-0.07}
+      .cls-49{fill:none;stroke:#bfbfbf;stroke-width:0.19;stroke-miterlimit:10}
+      .cls-50{font-family:'Nimbus Rom No 9L';font-size:6.97;fill:#000000;letter-spacing:-0.04}
+      .cls-51{font-family:'Nimbus Rom No 9L';font-size:6.97;fill:#000000;letter-spacing:0.32}
+      .cls-52{font-family:'CMR 9';font-size:8.96;fill:#000000;letter-spacing:1.00}
+      .cls-53{font-family:'CMMI 9'}
+      .cls-54{font-family:'Nimbus Rom No 9L';font-size:6.97;fill:#000000}
+      .cls-55{font-family:'Nimbus Rom No 9L';font-size:6.97;fill:#000000;letter-spacing:0.64}
+      .cls-56{font-family:'Nimbus Rom No 9L';font-size:6.97;fill:#000000;letter-spacing:-0.04}
+      .cls-57{font-family:'Nimbus Rom No 9L';font-size:6.97;fill:#000000;letter-spacing:-0.16}
+      .cls-58{fill:#404040}
+      .cls-59{font-family:'Nimbus San L';font-size:8.96;font-weight:bold;fill:#ffffff}
+      .cls-60{font-family:'Nimbus Rom No 9L';font-size:8.96;fill:#000000;letter-spacing:0.15}
+      .cls-61{letter-spacing:3.64}
+      .cls-62{font-family:'Nimbus San L';font-size:5.97;font-weight:bold;fill:#ffffff;letter-spacing:-0.26}
+      .cls-63{letter-spacing:1.62}
+      .cls-64{font-family:'Nimbus Rom No 9L';font-size:8.96;fill:#000000;letter-spacing:-0.39;font-weight:normal}
+      .cls-65{font-family:'Nimbus Rom No 9L';font-size:8.96;fill:#000000;letter-spacing:1.08;font-weight:normal}
+      .cls-66{font-family:'Nimbus Rom No 9L';font-size:8.96;fill:#000000;letter-spacing:1.06;font-weight:normal}
+    </style></defs>
+<path xmlns="http://www.w3.org/2000/svg" d="M374.34 339.53 M374.34 339.53 L374.34 334.43 L384.26 334.43 L384.26 339.53 Z M384.26 334.43" class="cls-12"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M374.34 344.64 M374.34 344.64 L374.34 339.53 L384.26 339.53 L384.26 344.64 Z M384.26 339.53" class="cls-12"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M374.34 349.74 M374.34 349.74 L374.34 344.64 L384.26 344.64 L384.26 349.74 Z M384.26 344.64" class="cls-12"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M374.34 354.84 M374.34 354.84 L374.34 349.74 L384.26 349.74 L384.26 354.84 Z M384.26 349.74" class="cls-12"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M374.34 359.94 M374.34 359.94 L374.34 354.84 L384.26 354.84 L384.26 359.94 Z M384.26 354.84" class="cls-12"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M374.34 365.05 M374.34 365.05 L374.34 359.94 L384.26 359.94 L384.26 365.05 Z M384.26 359.94" class="cls-12"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M374.34 370.15 M374.34 370.15 L374.34 365.05 L384.26 365.05 L384.26 370.15 Z M384.26 365.05" class="cls-12"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M374.34 375.25 M374.34 375.25 L374.34 370.15 L384.26 370.15 L384.26 375.25 Z M384.26 370.15" class="cls-12"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M374.34 380.35 M374.34 380.35 L374.34 375.25 L384.26 375.25 L384.26 380.35 Z M384.26 375.25" class="cls-12"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M374.34 385.45 M374.34 385.45 L374.34 380.35 L384.26 380.35 L384.26 385.45 Z M384.26 380.35" class="cls-12"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M374.34 390.56 M374.34 390.56 L374.34 385.45 L384.26 385.45 L384.26 390.56 Z M384.26 385.45" class="cls-26"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M374.34 395.66 M374.34 395.66 L374.34 390.56 L384.26 390.56 L384.26 395.66 Z M384.26 390.56" class="cls-26"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M374.34 400.76 M374.34 400.76 L374.34 395.66 L384.26 395.66 L384.26 400.76 Z M384.26 395.66" class="cls-26"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M374.34 405.86 M374.34 405.86 L374.34 400.76 L384.26 400.76 L384.26 405.86 Z M384.26 400.76" class="cls-26"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M374.34 410.97 M374.34 410.97 L374.34 405.86 L384.26 405.86 L384.26 410.97 Z M384.26 405.86" class="cls-26"/>
+<path xmlns="http://www.w3.org/2000/svg" d="M374.34 416.07 M374.34 416.07 L374.34 410.97 L384.26 410.97 L384.26 416.07 Z M384.26 410.97" class="cls-26"/>
+</svg>

@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="106 356 398 82">
+  <defs>
+    <style>
+      .cls-1{font-family:'Times New Roman', 'Nimbus Roman', 'Liberation Serif', serif;font-size:7.953px;fill:#1a1a1a;letter-spacing:0.119px}
+      .cls-2{fill:#f1f4f9;stroke:#989898;stroke-width:0.497;stroke-miterlimit:10}
+      .cls-3{fill:none;stroke:#bababa;stroke-width:0.298;stroke-miterlimit:10}
+      .cls-4{fill:#989898}
+      .cls-5{fill:#ff4f2c}
+      .cls-6{fill:none;stroke:#ff4f2c;stroke-width:0.497;stroke-miterlimit:10}
+      .cls-7{font-family:'Times New Roman', 'Nimbus Roman', 'Liberation Serif', serif;font-size:5.965px;fill:#1a1a1a;letter-spacing:-0.036px}
+      .cls-8{font-family:'Times New Roman', 'Nimbus Roman', 'Liberation Serif', serif;font-size:5.965px;fill:#1a1a1a;letter-spacing:0.119px}
+      .cls-9{font-family:'Times New Roman', 'Nimbus Roman', 'Liberation Serif', serif}
+      .cls-10{font-family:'Times New Roman', 'Nimbus Roman', 'Liberation Serif', serif}
+      .cls-11{fill:none;stroke:#5f5f5f;stroke-width:0.547;stroke-miterlimit:10}
+      .cls-12{fill:#5f5f5f;stroke:#5f5f5f;stroke-width:0.503;stroke-miterlimit:10}
+      .cls-13{fill:#f9f8f6;stroke:#989898;stroke-width:0.497;stroke-miterlimit:10}
+      .cls-14{fill:none;stroke:#ff4f2c;stroke-width:0.646;stroke-miterlimit:10}
+      .cls-15{fill:#edebe5;stroke:#989898;stroke-width:0.398;stroke-miterlimit:10}
+      .cls-16{fill:none;stroke:#818181;stroke-width:0.398;stroke-miterlimit:10}
+      .cls-17{fill:#818181;stroke:#818181;stroke-width:0.369;stroke-miterlimit:10}
+      .cls-18{font-family:'Times New Roman', 'Nimbus Roman', 'Liberation Serif', serif;font-size:6.462px;fill:#1a1a1a;letter-spacing:0.892px}
+      .cls-19{font-family:'Times New Roman', 'Nimbus Roman', 'Liberation Serif', serif;font-size:6.959px;fill:#1a1a1a;letter-spacing:-0.028px}
+      .cls-20{font-family:'Times New Roman', 'Nimbus Roman', 'Liberation Serif', serif;font-size:6.959px;fill:#1a1a1a;letter-spacing:-0.042px}
+      .cls-21{fill:#ff846b;stroke:#bf3b21;stroke-width:0.348;stroke-miterlimit:10}
+      .cls-22{fill:#f6f6f6;stroke:#dddddd;stroke-width:0.348;stroke-miterlimit:10}
+      .cls-23{font-family:'Times New Roman', 'Nimbus Roman', 'Liberation Serif', serif;font-size:6.959px;fill:#1a1a1a;letter-spacing:0.084px}
+      .cls-24{font-size:4.971px;letter-spacing:0.06px}
+      .cls-25{fill:#fafaf8;stroke:#afafaf;stroke-width:0.398;stroke-miterlimit:10}
+      .cls-26{fill:#a79a99;stroke:#2f1816;stroke-width:0.447;stroke-miterlimit:10}
+      .cls-27{fill:#aec2de;stroke:#3b6091;stroke-width:0.447;stroke-miterlimit:10}
+      .cls-28{fill:#a8d2c3;stroke:#327d62;stroke-width:0.447;stroke-miterlimit:10}
+      .cls-29{fill:#e7d0a9;stroke:#a17932;stroke-width:0.447;stroke-miterlimit:10}
+      .cls-30{font-family:'Times New Roman', 'Nimbus Roman', 'Liberation Serif', serif;font-size:6.462px;fill:#1a1a1a}
+      .cls-31{font-family:'Times New Roman', 'Nimbus Roman', 'Liberation Serif', serif;font-size:4.782px;fill:#1a1a1a;letter-spacing:0.282px}
+      .cls-32{font-family:'Times New Roman', 'Nimbus Roman', 'Liberation Serif', serif;font-size:4.782px;fill:#1a1a1a}
+      .cls-33{font-family:'Times New Roman', 'Nimbus Roman', 'Liberation Serif', serif;font-size:6.462px;fill:#1a1a1a;letter-spacing:-0.045px}
+      .cls-34{font-family:'Times New Roman', 'Nimbus Roman', 'Liberation Serif', serif;font-size:6.959px;fill:#1a1a1a;letter-spacing:0.564px}
+      .cls-35{font-family:'Times New Roman', 'Nimbus Roman', 'Liberation Serif', serif;font-size:4.971px;letter-spacing:0.403px}
+      .cls-36{font-family:'Times New Roman', 'Nimbus Roman', 'Liberation Serif', serif;font-size:6.959px;fill:#1a1a1a;letter-spacing:0.07px}
+      .cls-37{font-size:4.971px;letter-spacing:0.05px}
+      .cls-38{font-family:'Times New Roman', 'Nimbus Roman', 'Liberation Serif', serif;font-size:4.782px;fill:#1a1a1a;letter-spacing:0.215px}
+      .cls-39{font-family:'Times New Roman', 'Nimbus Roman', 'Liberation Serif', serif;font-size:6.959px;fill:#1a1a1a}
+      .cls-40{font-size:4.971px}
+      .cls-41{font-family:'Times New Roman', 'Nimbus Roman', 'Liberation Serif', serif;font-size:6.462px;fill:#1a1a1a;letter-spacing:-0.065px}
+      .cls-42{font-size:4.782px;letter-spacing:-0.048px}
+      .cls-43{font-size:4.782px;letter-spacing:1.148px}
+      .cls-44{fill:none;stroke:#989898;stroke-width:0.497;stroke-miterlimit:10;stroke-dasharray:2.983 2.983}
+      .cls-45{fill:#ffffff}
+      .cls-46{font-family:'Times New Roman', 'Nimbus Roman', 'Liberation Serif', serif;font-size:6.959px;fill:#1a1a1a;letter-spacing:-0.07px}
+      .cls-47{fill:#f5f4f4;stroke:#806d6b;stroke-width:0.497;stroke-miterlimit:10}
+      .cls-48{font-family:'Times New Roman', 'Nimbus Roman', 'Liberation Serif', serif;font-size:6.959px;fill:#2c1715;letter-spacing:0.139px}
+      .cls-49{letter-spacing:15.873px}
+      .cls-50{font-size:5.965px;fill:#6a6a6a;letter-spacing:0.119px}
+      .cls-51{fill:#f6f8fb;stroke:#89a7cf;stroke-width:0.497;stroke-miterlimit:10}
+      .cls-52{font-family:'Times New Roman', 'Nimbus Roman', 'Liberation Serif', serif;font-size:6.959px;fill:#385a88;letter-spacing:0.007px}
+      .cls-53{letter-spacing:0.912px}
+      .cls-54{font-size:5.965px;fill:#6a6a6a;letter-spacing:0.006px}
+      .cls-55{fill:#f5faf8;stroke:#82bfa9;stroke-width:0.497;stroke-miterlimit:10}
+      .cls-56{font-family:'Times New Roman', 'Nimbus Roman', 'Liberation Serif', serif;font-size:6.959px;fill:#2f755b}
+      .cls-57{letter-spacing:2.484px}
+      .cls-58{font-size:5.965px;fill:#6a6a6a}
+      .cls-59{fill:#fcfaf5;stroke:#dcbb82;stroke-width:0.497;stroke-miterlimit:10}
+      .cls-60{font-family:'Times New Roman', 'Nimbus Roman', 'Liberation Serif', serif;font-size:6.959px;fill:#97712f;letter-spacing:0.104px}
+      .cls-61{letter-spacing:13.194px}
+      .cls-62{font-size:5.965px;fill:#6a6a6a;letter-spacing:0.089px}
+      .cls-63{fill:#d8d2d2}
+      .cls-64{fill:none;stroke:#3b1e1c;stroke-width:0.398;stroke-miterlimit:10}
+      .cls-65{fill:#3b1e1c}
+      .cls-66{fill:none;stroke:#4a78b5;stroke-width:1.491;stroke-linecap:round;stroke-miterlimit:10}
+      .cls-67{fill:#4a78b5}
+      .cls-68{fill:none;stroke:#a5bbda;stroke-width:0.497;stroke-miterlimit:10}
+      .cls-69{fill:#e2f0eb}
+      .cls-70{fill:#3e9c7a}
+      .cls-71{fill:#6eb59b}
+      .cls-72{fill:none;stroke:#3e9c7a;stroke-width:0.447;stroke-miterlimit:10}
+      .cls-73{fill:#c9973f}
+      .cls-74{fill:none;stroke:#c9973f;stroke-width:0.497;stroke-linecap:round;stroke-miterlimit:10}
+      .cls-75{fill:none;stroke:#ffffff;stroke-width:0.398;stroke-miterlimit:10}
+    </style>
+    <clipPath id="clip-path-1">
+      <path d="M127.721 399.742 M140.733 399.742 C140.733 392.556 134.907 386.73 127.721 386.73 C120.534 386.73 114.708 392.556 114.708 399.742 C114.708 406.929 120.534 412.755 127.721 412.755 C134.907 412.755 140.733 406.929 140.733 399.742 Z M127.721 399.742"/>
+    </clipPath>
+  </defs>
+  <title>MIND: nested distillation (Corley et al., 2026, Fig. 2a)</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <text transform="matrix(1 0 0 1 112.846 365.018)" x="0" y="0" xml:space="preserve" class="cls-1"><tspan x="0" y="0">(a) Nested Distillation</tspan></text>
+    <path d="M127.721 399.742 M140.733 399.742 C140.733 392.556 134.907 386.73 127.721 386.73 C120.534 386.73 114.708 392.556 114.708 399.742 C114.708 406.929 120.534 412.755 127.721 412.755 C134.907 412.755 140.733 406.929 140.733 399.742 Z M127.721 399.742" class="cls-2"/>
+    <g clip-path="url(#clip-path-1)">
+      <path d="M127.721 399.742 M132.812 399.742 C132.812 392.556 130.533 386.73 127.721 386.73 C124.909 386.73 122.629 392.556 122.629 399.742 C122.629 406.929 124.909 412.755 127.721 412.755 C130.533 412.755 132.812 406.929 132.812 399.742 Z M127.721 399.742" class="cls-3"/>
+      <path d="M127.721 399.742 M137.621 399.742 C137.621 392.556 133.189 386.73 127.721 386.73 C122.252 386.73 117.82 392.556 117.82 399.742 C117.82 406.929 122.252 412.755 127.721 412.755 C133.189 412.755 137.621 406.929 137.621 399.742 Z M127.721 399.742" class="cls-3"/>
+      <path d="M114.708 408.229 L140.733 408.229" class="cls-3"/>
+      <path d="M114.708 403.985 L140.733 403.985" class="cls-3"/>
+      <path d="M114.708 399.742 L140.733 399.742" class="cls-3"/>
+      <path d="M114.708 395.499 L140.733 395.499" class="cls-3"/>
+      <path d="M114.708 391.256 L140.733 391.256" class="cls-3"/>
+    </g>
+    <path d="M120.649 393.236 M121.215 393.236 C121.215 392.924 120.961 392.671 120.649 392.671 C120.336 392.671 120.083 392.924 120.083 393.236 C120.083 393.549 120.336 393.802 120.649 393.802 C120.961 393.802 121.215 393.549 121.215 393.236 Z M120.649 393.236" class="cls-4"/>
+    <path d="M124.043 399.46 M124.609 399.46 C124.609 399.147 124.356 398.894 124.043 398.894 C123.731 398.894 123.478 399.147 123.478 399.46 C123.478 399.772 123.731 400.026 124.043 400.026 C124.356 400.026 124.609 399.772 124.609 399.46 Z M124.043 399.46" class="cls-4"/>
+    <path d="M132.247 391.256 M132.813 391.256 C132.813 390.944 132.559 390.69 132.247 390.69 C131.934 390.69 131.681 390.944 131.681 391.256 C131.681 391.569 131.934 391.822 132.247 391.822 C132.559 391.822 132.813 391.569 132.813 391.256 Z M132.247 391.256" class="cls-4"/>
+    <path d="M135.924 396.913 M136.49 396.913 C136.49 396.601 136.237 396.348 135.924 396.348 C135.612 396.348 135.358 396.601 135.358 396.913 C135.358 397.226 135.612 397.479 135.924 397.479 C136.237 397.479 136.49 397.226 136.49 396.913 Z M135.924 396.913" class="cls-4"/>
+    <path d="M122.346 406.814 M122.912 406.814 C122.912 406.502 122.659 406.248 122.346 406.248 C122.034 406.248 121.78 406.502 121.78 406.814 C121.78 407.127 122.034 407.38 122.346 407.38 C122.659 407.38 122.912 407.127 122.912 406.814 Z M122.346 406.814" class="cls-4"/>
+    <path d="M129.418 409.077 M129.984 409.077 C129.984 408.765 129.731 408.511 129.418 408.511 C129.106 408.511 128.852 408.765 128.852 409.077 C128.852 409.39 129.106 409.643 129.418 409.643 C129.731 409.643 129.984 409.39 129.984 409.077 Z M129.418 409.077" class="cls-4"/>
+    <path d="M132.813 403.703 M133.378 403.703 C133.378 403.39 133.125 403.137 132.813 403.137 C132.5 403.137 132.247 403.39 132.247 403.703 C132.247 404.015 132.5 404.269 132.813 404.269 C133.125 404.269 133.378 404.015 133.378 403.703 Z M132.813 403.703" class="cls-4"/>
+    <path d="M137.055 400.308 M138.13 400.308 C138.13 399.715 137.649 399.234 137.055 399.234 C136.462 399.234 135.981 399.715 135.981 400.308 C135.981 400.902 136.462 401.383 137.055 401.383 C137.649 401.383 138.13 400.902 138.13 400.308 Z M137.055 400.308" class="cls-5"/>
+    <path d="M137.055 400.308 M139.233 400.308 C139.233 399.105 138.258 398.13 137.055 398.13 C135.853 398.13 134.877 399.105 134.877 400.308 C134.877 401.511 135.853 402.486 137.055 402.486 C138.258 402.486 139.233 401.511 139.233 400.308 Z M137.055 400.308" class="cls-6"/>
+    <text transform="matrix(1 0 0 1 111.483 423.707)" x="0" y="0" xml:space="preserve" class="cls-7"><tspan x="0" y="0">Land Coords.</tspan></text>
+    <text transform="matrix(1 0 0 1 117.454 430.865)" x="0" y="0" xml:space="preserve" class="cls-8"><tspan x="0" y="0">(</tspan><tspan x="1.927" y="0" class="cls-9">lon</tspan><tspan x="10.302" y="0" class="cls-10">,</tspan><tspan x="11.906" y="0" class="cls-9">lat</tspan><tspan x="18.724" y="0">)</tspan></text>
+    <path d="M142.147 399.742 L153.919 399.742" class="cls-11"/>
+    <path d="M155.009 399.742 L153.555 399.189 L154.045 399.742 L153.555 400.296 Z" class="cls-12"/>
+    <path d="M157.423 417.846 M157.423 415.858 L157.423 383.627 C157.423 382.529 158.313 381.638 159.411 381.638 L195.602 381.638 C196.701 381.638 197.591 382.529 197.591 383.627 L197.591 415.858 C197.591 416.956 196.701 417.846 195.602 417.846 L159.411 417.846 C158.313 417.846 157.423 416.956 157.423 415.858 Z M197.591 381.638" class="cls-13"/>
+    <path d="M163.08 387.579 L163.769 386.773 L164.458 386.05 L165.147 385.484 L165.836 385.134 L166.524 385.035 L167.213 385.198 L167.902 385.606 L168.591 386.218 L169.28 386.969 L169.969 387.782 L170.658 388.575 L171.347 389.266 L172.036 389.782 L172.724 390.072 L173.413 390.106 L174.102 389.879 L174.791 389.415 L175.48 388.762 L176.169 387.988 L176.858 387.172 L177.547 386.397 L178.236 385.744 L178.924 385.28 L179.613 385.052 L180.302 385.084 L180.991 385.373 L181.68 385.889 L182.369 386.579 L183.058 387.371 L183.747 388.185 L184.436 388.936 L185.124 389.548 L185.813 389.958 L186.502 390.122 L187.191 390.024 L187.88 389.675 L188.569 389.11 L189.258 388.387 L189.947 387.582" class="cls-14"/>
+    <path d="M163.646 396.631 M163.646 395.637 L163.646 394.796 C163.646 394.247 164.091 393.802 164.64 393.802 L186.413 393.802 C186.962 393.802 187.407 394.247 187.407 394.796 L187.407 395.637 C187.407 396.186 186.962 396.631 186.413 396.631 L164.64 396.631 C164.091 396.631 163.646 396.186 163.646 395.637 Z M187.407 393.802" class="cls-15"/>
+    <path d="M163.646 402.571 M163.646 401.577 L163.646 400.737 C163.646 400.188 164.091 399.742 164.64 399.742 L186.413 399.742 C186.962 399.742 187.407 400.188 187.407 400.737 L187.407 401.577 C187.407 402.126 186.962 402.571 186.413 402.571 L164.64 402.571 C164.091 402.571 163.646 402.126 163.646 401.577 Z M187.407 399.742" class="cls-15"/>
+    <path d="M163.646 408.511 M163.646 407.517 L163.646 406.677 C163.646 406.128 164.091 405.683 164.64 405.683 L186.413 405.683 C186.962 405.683 187.407 406.128 187.407 406.677 L187.407 407.517 C187.407 408.066 186.962 408.511 186.413 408.511 L164.64 408.511 C164.091 408.511 163.646 408.066 163.646 407.517 Z M187.407 405.683" class="cls-15"/>
+    <path d="M188.822 391.822 C190.523 393.85 190.523 396.583 189.673 397.596" class="cls-16"/>
+    <path d="M189.16 398.208 L190.155 397.652 L189.614 397.667 L189.534 397.131 Z" class="cls-17"/>
+    <path d="M188.822 397.762 C190.524 399.79 190.524 402.523 189.673 403.537" class="cls-16"/>
+    <path d="M189.16 404.149 L190.155 403.593 L189.614 403.607 L189.534 403.072 Z" class="cls-17"/>
+    <path d="M188.822 403.703 C190.524 405.731 190.524 408.464 189.673 409.477" class="cls-16"/>
+    <path d="M189.16 410.089 L190.155 409.534 L189.614 409.548 L189.534 409.012 Z" class="cls-17"/>
+    <text transform="matrix(1 0 0 1 168.892 415.392)" x="0" y="0" xml:space="preserve" class="cls-18"><tspan x="0" y="0">MIND</tspan></text>
+    <text transform="matrix(1 0 0 1 224.47 366.154)" x="0" y="0" xml:space="preserve" class="cls-19"><tspan x="0" y="0">Leading Chunks</tspan></text>
+    <text transform="matrix(1 0 0 1 306.518 367.591)" x="0" y="0" xml:space="preserve" class="cls-20"><tspan x="0" y="0">Linear Heads</tspan></text>
+    <path d="M197.591 399.742 C208.691 399.742 205.726 378.809 215.021 378.809" class="cls-11"/>
+    <path d="M216.11 378.809 L214.657 378.256 L215.146 378.809 L214.657 379.363 Z" class="cls-12"/>
+    <path d="M218.524 381.638 M218.524 381.638 L218.524 375.981 L221.918 375.981 L221.918 381.638 Z M221.918 375.981" class="cls-21"/>
+    <path d="M222.484 381.638 M222.484 381.638 L222.484 375.981 L225.878 375.981 L225.878 381.638 Z M225.878 375.981" class="cls-22"/>
+    <path d="M226.444 381.638 M226.444 381.638 L226.444 375.981 L231.253 375.981 L231.253 381.638 Z M231.253 375.981" class="cls-22"/>
+    <path d="M231.819 381.638 M231.819 381.638 L231.819 375.981 L238.325 375.981 L238.325 381.638 Z M238.325 375.981" class="cls-22"/>
+    <path d="M238.891 381.638 M238.891 381.638 L238.891 375.981 L248.226 375.981 L248.226 381.638 Z M248.226 375.981" class="cls-22"/>
+    <path d="M248.792 381.638 M248.792 381.638 L248.792 375.981 L261.804 375.981 L261.804 381.638 Z M261.804 375.981" class="cls-22"/>
+    <path d="M262.37 381.638 M262.37 381.638 L262.37 375.981 L275.382 375.981 L275.382 381.638 Z M275.382 375.981" class="cls-22"/>
+    <text transform="matrix(1 0 0 1 241.163 389.105)" x="0" y="0" xml:space="preserve" class="cls-23"><tspan x="0" y="0">z</tspan><tspan x="3.041" y="0" class="cls-24">1:64</tspan></text>
+    <path d="M277.079 378.809 L289.134 378.809" class="cls-11"/>
+    <path d="M290.223 378.809 L288.77 378.256 L289.26 378.809 L288.77 379.363 Z" class="cls-12"/>
+    <path d="M292.637 383.053 M292.637 381.064 L292.637 375.424 C292.637 374.325 293.527 373.435 294.625 373.435 L352.881 373.435 C353.979 373.435 354.87 374.325 354.87 375.424 L354.87 381.064 C354.87 382.163 353.979 383.053 352.881 383.053 L294.625 383.053 C293.527 383.053 292.637 382.163 292.637 381.064 Z M354.87 373.435" class="cls-25"/>
+    <path d="M298.578 381.78 L298.578 374.708 L304.518 376.264 L304.518 380.224 Z" class="cls-26"/>
+    <path d="M313.287 381.78 L313.287 374.708 L319.228 376.264 L319.228 380.224 Z" class="cls-27"/>
+    <path d="M327.997 381.78 L327.997 374.708 L333.937 376.264 L333.937 380.224 Z" class="cls-28"/>
+    <path d="M342.706 381.78 L342.706 374.708 L348.647 376.264 L348.647 380.224 Z" class="cls-29"/>
+    <text transform="matrix(1 0 0 1 293.534 391.874)" x="0" y="0" xml:space="preserve" class="cls-30"><tspan x="0" y="0">g</tspan></text>
+    <text transform="matrix(1 0 0 1 296.765 388.455)" x="0" y="0" xml:space="preserve" class="cls-31"><tspan x="0" y="0">(</tspan><tspan x="1.731" y="0" class="cls-9">64</tspan><tspan x="7.049" y="0">)</tspan></text>
+    <text transform="matrix(1 0 0 1 296.646 393.279)" x="0" y="0" xml:space="preserve" class="cls-32"><tspan x="0" y="0">t</tspan></text>
+    <text transform="matrix(1 0 0 1 307.37 391.874)" x="0" y="0" xml:space="preserve" class="cls-33"><tspan x="0" y="0">for Each Teacher </tspan><tspan x="45.118" y="0">t</tspan></text>
+    <text transform="matrix(1 0 0 1 375.529 380.947)" x="0" y="0" xml:space="preserve" class="cls-34"><tspan x="0" y="0">∑</tspan><tspan x="4.071" y="0" class="cls-35">t </tspan><tspan x="7.551" y="0" class="cls-10">ℓ</tspan></text>
+    <path d="M356.284 378.809 L370.215 378.809" class="cls-11"/>
+    <path d="M371.304 378.809 L369.851 378.256 L370.34 378.809 L369.851 379.363 Z" class="cls-12"/>
+    <path d="M407.485 378.809 L391.575 378.809" class="cls-11"/>
+    <path d="M390.485 378.809 L391.938 379.363 L391.449 378.809 L391.938 378.256 Z" class="cls-12"/>
+    <path d="M197.591 399.742 C205.121 399.742 209.296 400.591 215.021 400.591" class="cls-11"/>
+    <path d="M216.11 400.591 L214.657 400.038 L215.146 400.591 L214.657 401.144 Z" class="cls-12"/>
+    <path d="M218.524 403.42 M218.524 403.42 L218.524 397.762 L221.918 397.762 L221.918 403.42 Z M221.918 397.762" class="cls-21"/>
+    <path d="M222.484 403.42 M222.484 403.42 L222.484 397.762 L225.878 397.762 L225.878 403.42 Z M225.878 397.762" class="cls-21"/>
+    <path d="M226.444 403.42 M226.444 403.42 L226.444 397.762 L231.253 397.762 L231.253 403.42 Z M231.253 397.762" class="cls-21"/>
+    <path d="M231.819 403.42 M231.819 403.42 L231.819 397.762 L238.325 397.762 L238.325 403.42 Z M238.325 397.762" class="cls-21"/>
+    <path d="M238.891 403.42 M238.891 403.42 L238.891 397.762 L248.226 397.762 L248.226 403.42 Z M248.226 397.762" class="cls-22"/>
+    <path d="M248.792 403.42 M248.792 403.42 L248.792 397.762 L261.804 397.762 L261.804 403.42 Z M261.804 397.762" class="cls-22"/>
+    <path d="M262.37 403.42 M262.37 403.42 L262.37 397.762 L275.382 397.762 L275.382 403.42 Z M275.382 397.762" class="cls-22"/>
+    <text transform="matrix(1 0 0 1 239.92 410.886)" x="0" y="0" xml:space="preserve" class="cls-36"><tspan x="0" y="0">z</tspan><tspan x="3.027" y="0" class="cls-37">1:512</tspan></text>
+    <path d="M277.079 400.591 L289.134 400.591" class="cls-11"/>
+    <path d="M290.223 400.591 L288.77 400.038 L289.26 400.591 L288.77 401.144 Z" class="cls-12"/>
+    <path d="M292.637 404.834 M292.637 402.846 L292.637 397.205 C292.637 396.107 293.527 395.217 294.625 395.217 L352.881 395.217 C353.979 395.217 354.87 396.107 354.87 397.205 L354.87 402.846 C354.87 403.944 353.979 404.834 352.881 404.834 L294.625 404.834 C293.527 404.834 292.637 403.944 292.637 402.846 Z M354.87 395.217" class="cls-25"/>
+    <path d="M298.578 403.561 L298.578 396.49 L304.518 398.045 L304.518 402.005 Z" class="cls-26"/>
+    <path d="M313.287 403.561 L313.287 396.49 L319.228 398.045 L319.228 402.005 Z" class="cls-27"/>
+    <path d="M327.997 403.561 L327.997 396.49 L333.937 398.045 L333.937 402.005 Z" class="cls-28"/>
+    <path d="M342.706 403.561 L342.706 396.49 L348.647 398.045 L348.647 402.005 Z" class="cls-29"/>
+    <text transform="matrix(1 0 0 1 292.339 413.656)" x="0" y="0" xml:space="preserve" class="cls-30"><tspan x="0" y="0">g</tspan></text>
+    <text transform="matrix(1 0 0 1 295.57 410.237)" x="0" y="0" xml:space="preserve" class="cls-38"><tspan x="0" y="0">(</tspan><tspan x="1.664" y="0" class="cls-9">512</tspan><tspan x="9.44" y="0">)</tspan></text>
+    <text transform="matrix(1 0 0 1 295.45 415.06)" x="0" y="0" xml:space="preserve" class="cls-32"><tspan x="0" y="0">t</tspan></text>
+    <text transform="matrix(1 0 0 1 308.566 413.656)" x="0" y="0" xml:space="preserve" class="cls-33"><tspan x="0" y="0">for Each Teacher </tspan><tspan x="45.118" y="0">t</tspan></text>
+    <text transform="matrix(1 0 0 1 375.529 402.729)" x="0" y="0" xml:space="preserve" class="cls-34"><tspan x="0" y="0">∑</tspan><tspan x="4.071" y="0" class="cls-35">t </tspan><tspan x="7.551" y="0" class="cls-10">ℓ</tspan></text>
+    <path d="M356.284 400.591 L370.215 400.591" class="cls-11"/>
+    <path d="M371.304 400.591 L369.851 400.038 L370.34 400.591 L369.851 401.144 Z" class="cls-12"/>
+    <path d="M407.485 400.591 L391.575 400.591" class="cls-11"/>
+    <path d="M390.485 400.591 L391.938 401.144 L391.449 400.591 L391.938 400.038 Z" class="cls-12"/>
+    <path d="M197.591 399.742 C209.222 399.742 205.196 422.372 215.021 422.372" class="cls-11"/>
+    <path d="M216.11 422.372 L214.657 421.819 L215.146 422.372 L214.657 422.925 Z" class="cls-12"/>
+    <path d="M218.524 425.201 M218.524 425.201 L218.524 419.544 L221.918 419.544 L221.918 425.201 Z M221.918 419.544" class="cls-21"/>
+    <path d="M222.484 425.201 M222.484 425.201 L222.484 419.544 L225.878 419.544 L225.878 425.201 Z M225.878 419.544" class="cls-21"/>
+    <path d="M226.444 425.201 M226.444 425.201 L226.444 419.544 L231.253 419.544 L231.253 425.201 Z M231.253 419.544" class="cls-21"/>
+    <path d="M231.819 425.201 M231.819 425.201 L231.819 419.544 L238.325 419.544 L238.325 425.201 Z M238.325 419.544" class="cls-21"/>
+    <path d="M238.891 425.201 M238.891 425.201 L238.891 419.544 L248.226 419.544 L248.226 425.201 Z M248.226 419.544" class="cls-21"/>
+    <path d="M248.792 425.201 M248.792 425.201 L248.792 419.544 L261.804 419.544 L261.804 425.201 Z M261.804 419.544" class="cls-21"/>
+    <path d="M262.37 425.201 M262.37 425.201 L262.37 419.544 L275.382 419.544 L275.382 425.201 Z M275.382 419.544" class="cls-21"/>
+    <text transform="matrix(1 0 0 1 242.276 432.667)" x="0" y="0" xml:space="preserve" class="cls-39"><tspan x="0" y="0">z</tspan><tspan x="2.958" y="0" class="cls-40">1:</tspan><tspan x="6.666" y="0" class="cls-40">d</tspan></text>
+    <path d="M277.079 422.372 L289.134 422.372" class="cls-11"/>
+    <path d="M290.223 422.372 L288.77 421.819 L289.26 422.372 L288.77 422.925 Z" class="cls-12"/>
+    <path d="M292.637 426.615 M292.637 424.627 L292.637 418.986 C292.637 417.888 293.527 416.998 294.625 416.998 L352.881 416.998 C353.979 416.998 354.87 417.888 354.87 418.986 L354.87 424.627 C354.87 425.725 353.979 426.615 352.881 426.615 L294.625 426.615 C293.527 426.615 292.637 425.725 292.637 424.627 Z M354.87 416.998" class="cls-25"/>
+    <path d="M298.578 425.343 L298.578 418.271 L304.518 419.826 L304.518 423.787 Z" class="cls-26"/>
+    <path d="M313.287 425.343 L313.287 418.271 L319.228 419.826 L319.228 423.787 Z" class="cls-27"/>
+    <path d="M327.997 425.343 L327.997 418.271 L333.937 419.826 L333.937 423.787 Z" class="cls-28"/>
+    <path d="M342.706 425.343 L342.706 418.271 L348.647 419.826 L348.647 423.787 Z" class="cls-29"/>
+    <text transform="matrix(1 0 0 1 297.013 432.813)" x="0" y="0" xml:space="preserve" class="cls-41"><tspan x="0" y="0">g</tspan><tspan x="3.192" y="0" class="cls-42">t</tspan><tspan x="4.761" y="0" class="cls-43"> </tspan><tspan x="6.865" y="0">for Each Teacher </tspan><tspan x="51.653" y="0">t</tspan></text>
+    <text transform="matrix(1 0 0 1 375.529 424.51)" x="0" y="0" xml:space="preserve" class="cls-34"><tspan x="0" y="0">∑</tspan><tspan x="4.071" y="0" class="cls-35">t </tspan><tspan x="7.551" y="0" class="cls-10">ℓ</tspan></text>
+    <path d="M356.284 422.372 L370.215 422.372" class="cls-11"/>
+    <path d="M371.304 422.372 L369.851 421.819 L370.34 422.372 L369.851 422.925 Z" class="cls-12"/>
+    <path d="M407.485 422.372 L391.575 422.372" class="cls-11"/>
+    <path d="M390.485 422.372 L391.938 422.925 L391.449 422.372 L391.938 421.819 Z" class="cls-12"/>
+    <path d="M408.899 431.99 M408.899 429.505 L408.899 367.434 C408.899 366.062 410.012 364.949 411.384 364.949 L497.783 364.949 C499.155 364.949 500.268 366.062 500.268 367.434 L500.268 429.505 C500.268 430.877 499.155 431.99 497.783 431.99 L411.384 431.99 C410.012 431.99 408.899 430.877 408.899 429.505 Z M500.268 364.949" class="cls-44"/>
+    <path d="M420.493 369.553 L488.391 369.553 L488.391 360.345 L420.493 360.345 Z" class="cls-45"/>
+    <text transform="matrix(1 0 0 1 421.98 366.555)" x="0" y="0" xml:space="preserve" class="cls-46"><tspan x="0" y="0">Frozen Teacher Targets</tspan></text>
+    <path d="M413.425 385.033 M413.425 383.044 L413.425 374.575 C413.425 373.476 414.315 372.586 415.414 372.586 L494.036 372.586 C495.135 372.586 496.025 373.476 496.025 374.575 L496.025 383.044 C496.025 384.143 495.135 385.033 494.036 385.033 L415.414 385.033 C414.315 385.033 413.425 384.143 413.425 383.044 Z M496.025 372.586" class="cls-47"/>
+    <text transform="matrix(1 0 0 1 433.906 381.17)" x="0" y="0" xml:space="preserve" class="cls-48"><tspan x="0" y="0">AEF</tspan><tspan x="11.308" y="0" class="cls-49"> </tspan><tspan x="28.574" y="0" class="cls-50">Satellite</tspan></text>
+    <path d="M413.425 399.742 M413.425 397.754 L413.425 389.284 C413.425 388.186 414.315 387.296 415.414 387.296 L494.036 387.296 C495.135 387.296 496.025 388.186 496.025 389.284 L496.025 397.754 C496.025 398.852 495.135 399.742 494.036 399.742 L415.414 399.742 C414.315 399.742 413.425 398.852 413.425 397.754 Z M496.025 387.296" class="cls-51"/>
+    <text transform="matrix(1 0 0 1 433.906 395.125)" x="0" y="0" xml:space="preserve" class="cls-52"><tspan x="0" y="0">Climplicit</tspan><tspan x="27.885" y="0" class="cls-53"> </tspan><tspan x="30.188" y="0" class="cls-54">Climate</tspan></text>
+    <path d="M413.425 414.452 M413.425 412.464 L413.425 403.994 C413.425 402.896 414.315 402.005 415.414 402.005 L494.036 402.005 C495.135 402.005 496.025 402.896 496.025 403.994 L496.025 412.464 C496.025 413.562 495.135 414.452 494.036 414.452 L415.414 414.452 C414.315 414.452 413.425 413.562 413.425 412.464 Z M496.025 402.005" class="cls-55"/>
+    <text transform="matrix(1 0 0 1 433.906 410.553)" x="0" y="0" xml:space="preserve" class="cls-56"><tspan x="0" y="0">GeoCLIP</tspan><tspan x="24.642" y="0" class="cls-57"> </tspan><tspan x="28.518" y="0" class="cls-58">Photographs</tspan></text>
+    <path d="M413.425 429.161 M413.425 427.173 L413.425 418.703 C413.425 417.605 414.315 416.715 415.414 416.715 L494.036 416.715 C495.135 416.715 496.025 417.605 496.025 418.703 L496.025 427.173 C496.025 428.271 495.135 429.161 494.036 429.161 L415.414 429.161 C414.315 429.161 413.425 428.271 413.425 427.173 Z M496.025 416.715" class="cls-59"/>
+    <text transform="matrix(1 0 0 1 433.906 425.262)" x="0" y="0" xml:space="preserve" class="cls-60"><tspan x="0" y="0">SINR</tspan><tspan x="14.426" y="0" class="cls-61"> </tspan><tspan x="29.012" y="0" class="cls-62">Species</tspan></text>
+    <path d="M419.224 383.146 M419.224 383.146 L417.483 380.917 L419.935 379.001 L421.676 381.23 Z M419.935 379.001" class="cls-63"/>
+    <path d="M425.02 378.618 M425.02 378.618 L423.278 376.389 L425.73 374.473 L427.472 376.702 Z M425.73 374.473" class="cls-63"/>
+    <path d="M419.224 383.146 M419.224 383.146 L417.483 380.917 L419.935 379.001 L421.676 381.23 Z M419.935 379.001" class="cls-64"/>
+    <path d="M425.02 378.618 M425.02 378.618 L423.278 376.389 L425.73 374.473 L427.472 376.702 Z M425.73 374.473" class="cls-64"/>
+    <path d="M420.45 382.188 L418.709 379.959 M426.246 377.66 L424.504 375.431" class="cls-64"/>
+    <path d="M422.243 380.715 M422.243 380.715 L420.571 378.575 L422.711 376.903 L424.383 379.043 Z M422.711 376.903" class="cls-65"/>
+    <path d="M422.477 389.559 L422.477 394.65" class="cls-66"/>
+    <path d="M422.477 396.065 M424.118 396.065 C424.118 395.159 423.383 394.424 422.477 394.424 C421.571 394.424 420.837 395.159 420.837 396.065 C420.837 396.971 421.571 397.706 422.477 397.706 C423.383 397.706 424.118 396.971 424.118 396.065 Z M422.477 396.065" class="cls-67"/>
+    <path d="M423.892 390.549 L425.589 390.549 M423.892 392.67 L425.589 392.67" class="cls-68"/>
+    <path d="M417.669 411.623 M417.669 411.623 L417.669 404.834 L427.286 404.834 L427.286 411.623 Z M427.286 404.834" class="cls-69"/>
+    <path d="M420.78 406.814 M421.572 406.814 C421.572 406.377 421.218 406.022 420.78 406.022 C420.343 406.022 419.988 406.377 419.988 406.814 C419.988 407.252 420.343 407.606 420.78 407.606 C421.218 407.606 421.572 407.252 421.572 406.814 Z M420.78 406.814" class="cls-70"/>
+    <path d="M417.81 411.482 L421.063 407.946 L423.043 409.643 L424.74 407.663 L427.145 411.482 Z" class="cls-71"/>
+    <path d="M417.669 411.623 M417.669 411.623 L417.669 404.834 L427.286 404.834 L427.286 411.623 Z M427.286 404.834" class="cls-72"/>
+    <path d="M420.828 425.577 C419.539 421.769 421.637 419.745 424.801 419.22 C425.716 422.293 424.816 425.067 420.828 425.577" class="cls-73"/>
+    <path d="M419.929 427.016 L421.128 425.097" class="cls-74"/>
+    <path d="M421.578 424.377 L423.976 420.539" class="cls-75"/>
+  </g>
+</svg>

@@ -1,0 +1,1 @@
+{"model": "AlphaEarth Foundations Satellite Embedding V1, annual 2025 (Google / Google DeepMind), via Source Cooperative tge-labs/aef", "gw": 160, "gh": 160, "dims": 64, "patch": 1, "width": 160, "height": 160, "utm32n_bounds": [364570, 5620200, 366170, 5621800], "note": "embeddings centred over the chip and L2-normalised before int8 quantisation"}
