@@ -101,7 +101,13 @@ for (const talk of talks) {
   const dest = resolve(distDir, talk.slug)
   run('npx', ['slidev', 'build', talk.entry, '--base', `${siteBase}${talk.slug}/`, '--out', out])
   cpSync(out, dest, { recursive: true })
-  for (const route of ['presenter', 'overview']) {
+  // GitHub Pages has no SPA fallback: give every slide route (/N, /presenter/N)
+  // its own copy of index.html so deep links and reloads work. The separator
+  // count is an upper bound on the number of slides.
+  const maxSlides = (readFileSync(talk.entry, 'utf8').match(/^---\s*$/gm) || []).length + 1
+  const routes = ['presenter', 'overview']
+  for (let n = 1; n <= maxSlides; n++) routes.push(`${n}`, `presenter/${n}`)
+  for (const route of routes) {
     mkdirSync(resolve(dest, route), { recursive: true })
     copyFileSync(resolve(dest, 'index.html'), resolve(dest, route, 'index.html'))
   }
