@@ -17,7 +17,6 @@ defaults:
   layout: bonn-content
 layout: bonn-cover
 subhead: "Visit · Leuphana University Lüneburg"
-home: ../
 ---
 
 # Earth Embeddings: Learning Mental Maps in Neural Nets
@@ -26,12 +25,21 @@ home: ../
 Marc Rußwurm · University of Bonn
 </div>
 
+<div class="cover-date">15 December 2026</div>
+
 <div class="cover-globe"><SatclipSimilarity globe-only /></div>
+
+<a class="cover-link" href="https://meo-lab.com/talks/2026_Leuphana_University_Lueneburg/" target="_blank" rel="noopener noreferrer"><img src="./figures/closing/qr-meo-lab-talk.svg" alt="QR code to the slides" /><span><strong>Slides</strong>meo-lab.com/talks/2026_Leuphana_University_Lueneburg</span></a>
 
 <style>
 /* big rotating SatCLIP globe, top right */
 /* fixed = relative to the (scaled) slide, not to the title panel */
-.cover-globe { position: fixed; right: 140px; top: 60px; width: 320px; height: 320px; z-index: 5; }
+.cover-globe { position: fixed; right: 80px; top: 86px; width: 300px; height: 300px; z-index: 5; }
+.cover-link { position: fixed; left: 84px; bottom: 24px; opacity: .85; display: flex; align-items: flex-end; gap: 10px; z-index: 5; text-decoration: none; border-bottom: none !important; }
+.course-intro .cover-link img, .cover-link img { width: 64px; height: 64px; }
+.cover-link span { font-size: .9rem; line-height: 1.3; color: var(--bonn-muted, #5f625f); margin-bottom: -3px; }
+.cover-link strong { display: block; color: var(--bonn-blue, #00457c); }
+.cover-date { margin-top: 10px; font-size: .9rem; color: var(--bonn-muted, #5f625f); }
 </style>
 
 ---
@@ -86,34 +94,46 @@ sectionTitle: Opening
 
 <div class="ov">
   <div class="ov-card"><div class="ov-num">1</div><img class="ov-img" src="./figures/course-introduction/meteorite-valdes.jpg" alt="A meteorite on Antarctic blue ice" /><strong>Geospatial Challenges</strong><span>What do meteorites have to do with satellite data and machine learning?</span></div>
-  <div class="ov-card"><div class="ov-num">2</div><img class="ov-img ov-round" src="./figures/hottake/minecraft-earth.jpg" alt="The Earth built from cubes, like a Minecraft world" /><strong>Less Minecraft</strong><span>We should play less Minecraft&nbsp;…</span></div>
-  <div class="ov-card"><div class="ov-num">3</div><div class="ov-geo"><img class="ov-img ov-round" src="./figures/hottake/earth.png" alt="The Earth" /><img class="ov-logo" src="./figures/hottake/geoguessr-logo.png" alt="GeoGuessr logo" /></div><strong>More GeoGuessr</strong><span>… and think about the world like a GeoGuessr player</span></div>
+  <div class="ov-group">
+    <div class="ov-group-head">Improving geospatial foundation models</div>
+    <div class="ov-pair">
+      <div class="ov-card"><div class="ov-num">2</div><img class="ov-img ov-round" src="./figures/hottake/minecraft-earth.jpg" alt="The Earth built from cubes, like a Minecraft world" /><strong>Continuous representations of space</strong><span>functional, not discrete</span></div>
+      <div class="ov-card"><div class="ov-num">3</div><div class="ov-geo"><img class="ov-img ov-round" src="./figures/hottake/earth.png" alt="The Earth" /><img class="ov-logo" src="./figures/hottake/geoguessr-logo.png" alt="GeoGuessr logo" /></div><strong>Geodata-specific training objectives</strong><span>location as the key</span></div>
+    </div>
+  </div>
   <div class="ov-card"><div class="ov-num">4</div><div class="ov-ai"><img src="./figures/icon-brain.svg" alt="" /><img src="./figures/icon-map.svg" alt="" /></div><strong>Vision Forward</strong><span>How will AI assistants work on geospatial data?</span></div>
 </div>
 
 <div class="intro-credit">Meteorite: Maria Valdes · Minecraft Earth: Stable Diffusion Online, CC0 1.0 · GeoGuessr logo: Wikimedia Commons</div>
 
 <style>
-.ov { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 26px; }
-.ov-card { position: relative; display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 26px 12px 16px; border-radius: 16px; background: #f3f6f9; border-top: 4px solid var(--bonn-blue, #00457c); text-align: center; }
+.ov { display: grid; grid-template-columns: 1fr 2.1fr 1fr; gap: 16px; margin: 20px -10px 0; align-items: end; }
+.ov-card { position: relative; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 24px 12px 14px; border-radius: 16px; background: #f3f6f9; border-top: 4px solid var(--bonn-blue, #00457c); text-align: center; min-height: 270px; box-sizing: border-box; }
 .ov-num { position: absolute; top: -16px; left: 14px; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--bonn-yellow, #fcba00); color: #222; font-weight: 700; }
-.course-intro .ov-img { width: 130px; height: 130px; object-fit: cover; border-radius: 10px; box-shadow: 0 3px 10px rgba(0,0,0,.2); }
+.course-intro .ov-img { width: 120px; height: 120px; object-fit: cover; border-radius: 10px; box-shadow: 0 3px 10px rgba(0,0,0,.2); }
+.ov-icon { font-size: 3.2rem; color: var(--bonn-blue, #00457c); margin: 18px 0 14px; }
+.ov-ai { width: 120px; height: 120px; display: flex; align-items: center; justify-content: center; gap: 8px; border-radius: 50%; background: var(--bonn-yellow, #fcba00); }
+.course-intro .ov-ai img { width: 42px; height: 42px; }
+.ov-card strong { font-size: .9rem; line-height: 1.25; color: var(--bonn-blue, #00457c); }
+.ov-card span { font-size: .64rem; line-height: 1.4; color: var(--bonn-text, #333); }
+.ov-group { display: flex; flex-direction: column; gap: 10px; }
+.ov-group-head { padding: 6px 10px; border-radius: 10px; background: var(--bonn-blue, #00457c); color: #fff; text-align: center; font-size: .82rem; font-weight: 700; }
+.ov-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 .course-intro .ov-round { border-radius: 50%; }
-.ov-geo { position: relative; width: 130px; height: 130px; }
+.ov-geo { position: relative; width: 120px; height: 120px; }
 .course-intro .ov-geo .ov-img { box-shadow: none; }
-.course-intro .ov-logo { position: absolute; left: -10px; right: -10px; top: 50%; width: 150px; transform: translateY(-50%); }
-.ov-ai { width: 130px; height: 130px; display: flex; align-items: center; justify-content: center; gap: 8px; border-radius: 50%; background: var(--bonn-yellow, #fcba00); }
-.course-intro .ov-ai img { width: 46px; height: 46px; }
-.ov-card strong { font-size: .92rem; color: var(--bonn-blue, #00457c); }
-.ov-card span { font-size: .66rem; line-height: 1.4; color: var(--bonn-text, #333); }
+.course-intro .ov-logo { position: absolute; left: -10px; right: -10px; top: 50%; width: 140px; transform: translateY(-50%); }
+.ov-fun { margin-top: auto; display: inline-flex; align-items: center; gap: 6px; padding: 2px 10px 2px 3px; border-radius: 99px; background: #fff; font-size: .56rem; font-style: italic; color: var(--bonn-muted, #5f625f); }
+.course-intro .ov-fun img { width: 22px; height: 22px; border-radius: 50%; object-fit: cover; }
 </style>
 
 <!--
 What we will talk about today:
 1. Geospatial challenges – what does finding meteorites have to do with satellite data and machine learning models?
-2. We should play less Minecraft …
-3. … and think about the world more from a GeoGuessr perspective.
-4. And eventually: envision how AI assistants will work on geospatial data.
+2.–3. How to improve current geospatial foundation models:
+2. Continuous, functional representations of space – instead of treating the world as discrete blocks (play less Minecraft).
+3. Geodata-specific training objectives, with location as the key (think more like a GeoGuessr player).
+4. Vision forward – how will AI assistants work on geospatial data?
 -->
 
 ---
@@ -177,25 +197,6 @@ class: course-intro
 section: challenges
 sectionTitle: Geospatial Challenges
 ---
-# Tree species classification
-
-<div class="intro-person intro-person-right"><img src="./figures/course-introduction/image21.jpeg" alt="Takayuki Ishikawa" /><span>Takayuki Ishikawa · WUR MSc student</span></div>
-<div class="intro-trees trees-lue"><img src="./figures/course-introduction/tree-species-chart-left.svg" alt="Tree species classification task: National Forest Inventory plots and satellite image time series with two temporal profiles" /><img src="./figures/course-introduction/image22.png" alt="Detailed tree-species map of a forest region" /><img src="./figures/course-introduction/image20.png" alt="Dutch Forest Inventory locations and the detailed study region" /></div>
-<div class="intro-credit">Ishikawa, T., Bonannella, C., Lerink, B. J. W., &amp; Rußwurm, M. (2026). Assessing the effectiveness of deep embeddings for tree species classification in the Dutch Forest Inventory. <em>Science of Remote Sensing</em>, 14, 100498. <a href="https://doi.org/10.1016/j.srs.2026.100498">doi:10.1016/j.srs.2026.100498</a></div>
-
-<style>
-/* Lüneburg: only the left column of the chart (task + time series), larger maps */
-.course-intro .trees-lue { height: 292px; gap: 26px; margin-top: 0; }
-.course-intro .trees-lue img, .course-intro .trees-lue img:first-child { width: auto; height: 100%; object-fit: contain; }
-</style>
-
-<!-- Source: why_need_representations.pptx, slide 8. Source chart recovered from the PDF embedded in image23.emf and converted to SVG; original EMF also retained. Lüneburg version: chart cropped to its left column (tree-species-chart-left.svg), maps enlarged. -->
-
----
-class: course-intro
-section: challenges
-sectionTitle: Geospatial Challenges
----
 # Detecting litter in open waters
 
 <div class="litter">
@@ -229,16 +230,44 @@ class: course-intro
 section: challenges
 sectionTitle: Geospatial Challenges
 ---
+# Tree species classification
+
+<div class="intro-person intro-person-right"><img src="./figures/course-introduction/image21.jpeg" alt="Takayuki Ishikawa" /><span>Takayuki Ishikawa · WUR MSc student</span></div>
+<div class="intro-trees trees-lue"><img src="./figures/course-introduction/tree-species-chart-left.svg" alt="Tree species classification task: National Forest Inventory plots and satellite image time series with two temporal profiles" /><img src="./figures/course-introduction/image22.png" alt="Detailed tree-species map of a forest region" /><img src="./figures/course-introduction/image20.png" alt="Dutch Forest Inventory locations and the detailed study region" /></div>
+<div class="intro-credit">Ishikawa, T., Bonannella, C., Lerink, B. J. W., &amp; Rußwurm, M. (2026). Assessing the effectiveness of deep embeddings for tree species classification in the Dutch Forest Inventory. <em>Science of Remote Sensing</em>, 14, 100498. <a href="https://doi.org/10.1016/j.srs.2026.100498">doi:10.1016/j.srs.2026.100498</a></div>
+
+<style>
+/* Lüneburg: only the left column of the chart (task + time series), larger maps */
+.course-intro .trees-lue { height: 292px; gap: 26px; margin-top: 0; }
+.course-intro .trees-lue img, .course-intro .trees-lue img:first-child { width: auto; height: 100%; object-fit: contain; }
+</style>
+
+<!-- Source: why_need_representations.pptx, slide 8. Source chart recovered from the PDF embedded in image23.emf and converted to SVG; original EMF also retained. Lüneburg version: chart cropped to its left column (tree-species-chart-left.svg), maps enlarged. -->
+
+---
+class: course-intro
+section: challenges
+sectionTitle: Geospatial Challenges
+---
 # … and Many More
+## Niche, challenging and important problems to address with geospatial data
 
 <div class="slice-experts">
-  <div class="slice-card">
+  <div class="slice-card slice-shown">
     <img class="slice-result" src="./figures/course-introduction/image10.png" alt="Map of blue ice in Antarctica" />
     <div class="slice-who"><img class="slice-face" src="./figures/course-introduction/image12.png" alt="Veronica Tollenaar" /><div><strong>Blue ice in Antarctica</strong><span>Veronica Tollenaar</span></div></div>
   </div>
-  <div class="slice-card">
+  <div class="slice-card slice-shown">
     <img class="slice-result" src="./figures/course-introduction/image16.png" alt="Drifting litter patches off Accra" />
-    <div class="slice-who"><img class="slice-face" src="./figures/course-introduction/image17.png" alt="Gabrielė Tijūnaitytė" /><div><strong>Marine litter</strong><span>Gabrielė Tijūnaitytė</span></div></div>
+    <div class="slice-who"><img class="slice-face" src="./figures/course-introduction/image17.png" alt="Gabrielė Tijūnaitytė" /><div><strong>Marine litter drift</strong><span>Gabrielė Tijūnaitytė</span></div></div>
+  </div>
+  <div class="slice-card">
+    <img class="slice-result" src="./figures/act3/slice-samselect.webp" alt="Sentinel-2 band combinations selected for spotting marine litter off Accra, Durban and at the Plastic Litter Project 2021" style="object-position: 50% 20%" />
+    <div class="slice-who"><img class="slice-face" src="./figures/act3/joost-van-dalen.jpg" alt="Joost van Dalen" /><div><strong>Marine litter detection</strong><span>Joost van Dalen</span></div></div>
+  </div>
+  <div class="slice-card slice-shown">
+    <img class="slice-result" src="./figures/act3/slice-trees.webp" alt="Map of tree species in a Dutch forest region" />
+    <div class="slice-who"><img class="slice-face" src="./figures/course-introduction/image21.jpeg" alt="Takayuki Ishikawa" /><div><strong>Tree species</strong><span>Takayuki Ishikawa</span></div></div>
   </div>
   <div class="slice-card">
     <img class="slice-result slice-result-forest" src="./figures/act3/forest-gain-tce.webp" alt="Forest gain in the Swiss Alps mapped by a model" />
@@ -253,23 +282,17 @@ sectionTitle: Geospatial Challenges
     <div class="slice-who"><img class="slice-face" src="./figures/course-introduction/image19.jpg" alt="Valentin Gabeff" /><div><strong>Wildlife in camera traps</strong><span>Valentin Gabeff</span></div></div>
   </div>
   <div class="slice-card">
-    <img class="slice-result" src="./figures/act3/slice-trees.webp" alt="Map of tree species in a Dutch forest region" />
-    <div class="slice-who"><img class="slice-face" src="./figures/course-introduction/image21.jpeg" alt="Takayuki Ishikawa" /><div><strong>Tree species</strong><span>Takayuki Ishikawa</span></div></div>
-  </div>
-  <div class="slice-card">
-    <img class="slice-result" src="./figures/act3/slice-samselect.webp" alt="Sentinel-2 band combinations selected for spotting marine litter off Accra, Durban and at the Plastic Litter Project 2021" style="object-position: 50% 20%" />
-    <div class="slice-who"><img class="slice-face" src="./figures/act3/joost-van-dalen.jpg" alt="Joost van Dalen" /><div><strong>Marine litter detection</strong><span>Joost van Dalen</span></div></div>
-  </div>
-  <div class="slice-card">
     <img class="slice-result" src="./figures/act3/slice-hydrology.webp" alt="River discharge during a flood event in September 2016: observations, LSTM predictions and a hydrological simulation" style="object-position: 50% 55%" />
     <div class="slice-who"><img class="slice-face" src="./figures/act3/corinna-frank.jpg" alt="Corinna Frank" /><div><strong>Hydrological modelling</strong><span>Corinna Frank</span></div></div>
   </div>
 </div>
 
 <style>
-.slice-experts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 10px -20px 0; }
+.slice-experts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 6px -20px 0; }
 .slice-card { border-radius: 12px; background: #f3f6f9; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
-.course-intro .slice-result { display: block; width: 100%; height: 118px; object-fit: cover; }
+/* the three shown earlier in the talk */
+.slice-shown { box-shadow: 0 0 0 3px var(--bonn-yellow, #fcba00), 0 2px 8px rgba(0,0,0,.15); }
+.course-intro .slice-result { display: block; width: 100%; height: 100px; object-fit: cover; }
 .course-intro .slice-result-forest { object-position: 100% 100%; }
 .slice-who { display: flex; align-items: center; gap: 10px; padding: 8px 10px 9px; }
 .course-intro .slice-face { flex: 0 0 auto; width: 44px; height: 44px; border-radius: 50%; object-fit: cover; border: 2px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,.2); }
@@ -278,9 +301,10 @@ sectionTitle: Geospatial Challenges
 </style>
 
 <!--
+Highlighted (yellow frame): the three applications shown before – blue ice, marine litter drift, tree species.
 Source: 20261202_DiesAcademicus, slide 28 ("Expert-led studies use only a slice of the pile") – the cards only.
 
-And there are many more applications – things we can analyse with geospatial data that we haven't even thought about, often very niche: blue ice in Antarctica (Veronica Tollenaar), marine litter (Gabrielė Tijūnaitytė), forest change in the Alps (Thien-Anh Nguyen), plastics in rivers (Giel Hagenbeek), wildlife in camera traps (Valentin Gabeff), tree species (Takayuki Ishikawa), marine litter detection (Joost van Dalen), hydrological modelling (Corinna Frank).
+And there are many more applications – things we can analyse with geospatial data that we haven't even thought about, often very niche: blue ice in Antarctica (Veronica Tollenaar), marine litter drift (Gabrielė Tijūnaitytė), forest change in the Alps (Thien-Anh Nguyen), plastics in rivers (Giel Hagenbeek), wildlife in camera traps (Valentin Gabeff), tree species (Takayuki Ishikawa), marine litter detection (Joost van Dalen), hydrological modelling (Corinna Frank).
 -->
 
 ---
@@ -351,6 +375,7 @@ sectionTitle: Geospatial Challenges
 # Remote Sensing Foundation Models (RSFMs)
 ## are outperformed by simple supervised baselines
 
+<div class="pg-layout">
 <div class="pg-wrap">
     <div class="pg">
     <div class="pg-title">PANGAEA: # datasets in top-2 (of 11)</div>
@@ -370,6 +395,14 @@ sectionTitle: Geospatial Challenges
   <p class="objective-note">UNet: 15M parameters, no pretraining – foundation models: up to 350M</p>
   <p class="pg-cite">Marsocci, Jia, et al. (2026). PANGAEA. <em>IEEE GRSM</em>, Table 5 (100% labels)</p>
 </div>
+<div v-click class="pg-take">
+  <p class="pg-take-head">Domain experts rightly remain <strong>skeptical</strong></p>
+  <div class="pg-est"><span class="pg-est-tag">established</span>
+    <ul><li>classic machine learning</li><li>feature engineering</li><li>supervised learning with annotations</li></ul>
+  </div>
+  <p class="pg-q">What holds current geospatial foundation models back?</p>
+</div>
+</div>
 
 <style>
 .course-intro .bonn-content h1 { font-size: 1.85rem; margin-bottom: 18px; }
@@ -388,9 +421,18 @@ sectionTitle: Geospatial Challenges
 .pg-legend span::before { content: ''; display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; background: var(--bonn-blue, #00457c); }
 .pg-legend span.sup::before { background: var(--bonn-yellow, #f2c300); }
 .objective-note { margin: 6px 0 0; font-size: .62rem; color: var(--bonn-muted, #666); }
+/* chart left, takeaway right */
+.pg-layout { display: grid; grid-template-columns: 1fr 270px; gap: 24px; align-items: start; margin: 0 -20px 0 -10px; }
+.pg-take { display: flex; flex-direction: column; gap: 12px; padding: 16px 16px; border-radius: 14px; background: #f3f6f9; border-top: 4px solid var(--bonn-blue, #00457c); margin-top: 6px; }
+.pg-take-head { margin: 0; font-size: .9rem; line-height: 1.35; color: var(--bonn-text, #222); }
+.pg-take-head strong { color: var(--bonn-blue, #00457c); }
+.pg-est { padding: 8px 12px; border-radius: 10px; background: #fff; }
+.pg-est-tag { display: inline-block; padding: 1px 10px; border-radius: 99px; background: var(--bonn-yellow, #fcba00); color: #222; font-size: .6rem; font-weight: 700; }
+.pg-est ul { margin: 6px 0 0; padding-left: 1.1em; font-size: .7rem; line-height: 1.5; color: var(--bonn-text, #333); }
+.pg-q { margin: 0; padding: 10px 12px; border-radius: 10px; background: var(--bonn-blue, #00457c); color: #fff; font-size: .82rem; font-weight: 700; line-height: 1.35; }
 /* Lüneburg: the chart alone, scaled up */
-.pg-wrap { display: flex; flex-direction: column; align-items: center; margin-top: 6px; }
-.pg-wrap .pg { width: 560px; height: 262px; padding: 8px 18px; }
+.pg-wrap { display: flex; flex-direction: column; align-items: flex-start; margin-top: 6px; }
+.pg-wrap .pg { width: 500px; height: 262px; padding: 8px 18px; }
 .pg-wrap .pg-title, .pg-wrap .pg-row, .pg-wrap .pg-legend { font-size: .78rem; }
 .pg-wrap .pg-row { grid-template-columns: 100px 1fr 20px; }
 .pg-wrap .pg-track { height: 15px; }
@@ -403,6 +445,7 @@ Source: 20261207_NEF_Hackathon, right column of "Remote Sensing FMs Are Trained 
 
 The benchmarks show it. PANGAEA compared 14 models on 11 datasets – floods, burn scars, crops, land cover, biomass. With full training labels, a plain UNet – 15 million parameters, trained from scratch, no pretraining – is among the top two on 6 of 11 datasets, more than any foundation model. Best foundation model, Scale-MAE: 3. The authors: foundation models "do not consistently outperform supervised models". On AI4SmallFarms the UNet reaches 46 mIoU, the best foundation model 27.
 Fair caveat: with only 10% of the labels, CROMA leads (top-2 on 6) and the UNet drops to 2 – pretraining helps when labels are scarce. But the big promise does not hold yet.
+Click – right: so domain experts rightly remain skeptical and use established methods – classic machine learning, feature engineering, supervised learning with annotations. Which raises the question: what holds the current geospatial foundation models back?
 -->
 
 ---
@@ -531,31 +574,25 @@ section: minecraft
 sectionTitle: Less Minecraft
 ---
 
-# Hot Take: Why do Foundation Models Fail?
+# What holds foundation models back? <span class="ht-n">#1</span><span class="ht-sub">We store the Earth in discrete data chunks – as in a Minecraft world</span>
 
-<div class="ht-takes">
-  <div class="ht-take"><img class="ht-take-img" src="./figures/hottake/minecraft-earth.jpg" alt="The Earth built from cubes, like a Minecraft world" /><p><strong>1.</strong> We store the Earth in blocks – as in a Minecraft world</p></div>
-</div>
+<div class="ht-full"><img src="./figures/hottake/minecraft-earth.jpg" alt="The Earth built from cubes, like a Minecraft world" /></div>
 
-<div class="bonn-section-citation">Image: Stable Diffusion Online, CC0 1.0</div>
+<div class="bonn-section-citation ht-cite">Image: Stable Diffusion Online, CC0 1.0</div>
 
 <style>
-.ht-takes { align-self: center; display: flex; flex-direction: column; gap: 30px; padding: 0 56px 0 48px; }
-.ht-take { display: grid; grid-template-columns: 150px 1fr; gap: 22px; align-items: center; }
-.ht-take p { margin: 0; font-size: 1.05rem; line-height: 1.4; color: var(--bonn-text, #222); }
-.ht-take strong { color: var(--bonn-blue, #00457c); }
-.ht-take-img { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; box-shadow: 0 4px 14px rgba(0,0,0,.25); }
-.ht-take-geo { position: relative; width: 150px; height: 150px; }
-.ht-take-geo .ht-take-img { box-shadow: none; }
-.ht-take-logo { position: absolute; left: -6px; right: -6px; top: 50%; width: 162px; transform: translateY(-50%); }
+.ht-n { color: var(--bonn-yellow, #fcba00); }
+.ht-sub { display: block; margin-top: 22px; font-size: 1.05rem; font-weight: 400; line-height: 1.4; opacity: .95; }
+.ht-full { position: absolute; grid-column: 1 / -1; grid-row: 1 / -1; left: 50%; right: 0; top: 0; bottom: 0; overflow: hidden; z-index: 1; }
+.course-intro .ht-full img, .ht-full img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ht-geo { display: flex; align-items: center; justify-content: center; background: #000; }
+.ht-geo .ht-earth { width: 86%; height: auto; object-fit: contain; }
+.ht-geo .ht-logo { position: absolute; left: 6%; right: 6%; top: 50%; width: 88%; height: auto; transform: translateY(-50%); object-fit: contain; }
+.ht-cite { position: relative; z-index: 2; color: #fff !important; text-shadow: 0 1px 3px rgba(0,0,0,.8); }
 </style>
 
 <!--
-Source: Hot_Take.pptx (Open Earth Monitor – Global Workshop 2026), slide 1; diagram redrawn from the PowerPoint shape positions (components/HotTake.vue).
-
-And I think there are two root causes.
-First: we store the Earth in blocks – as in a Minecraft world.
-(The second hot take – geospatial training objectives, GeoGuessr – follows after the hackathon slides.)
+What holds foundation models back? Reason number 1: we store the Earth in discrete data chunks – blocks, as in a Minecraft world.
 -->
 
 ---
@@ -841,114 +878,31 @@ Data: public leaderboard of the Neural Earth Fields competition (Hugging Face), 
 -->
 
 ---
-class: course-intro
-section: minecraft
-sectionTitle: Less Minecraft
----
-
-# Promise: Overparameterized Geospatial INRs
-## Interpolate effectively and unlock scaling laws – as in language
-
-<div class="ir-col ir-col-left"><carbon-machine-learning-model /> Interpolation regime</div>
-
-<div class="dd-head">Beyond the interpolation threshold, test risk <strong>falls again</strong></div>
-
-<div class="dd-plot"><img src="./figures/belkin-double-descent.png" alt="Double descent risk curve (Belkin et al. 2019, Fig. 1b): test risk follows the classical U-shape up to the interpolation threshold, peaks there, and falls again in the modern over-parameterized, interpolating regime; training risk falls to zero at the threshold" /></div>
-
-<div class="dd-llms">
-  <span class="dd-llms-head">modern interpolating regime unlocked</span>
-  <span class="ir-llm"><img src="./figures/logo-claude.svg" alt="" />Claude</span>
-  <span class="ir-llm"><img src="./figures/logo-chatgpt.svg" alt="" />ChatGPT</span>
-</div>
-
-<div class="ir-cite dd-cite">Belkin, Hsu, Ma &amp; Mandal (2019). Reconciling modern machine-learning practice and the classical bias–variance trade-off. PNAS. arXiv:1812.11118, Fig. 1b</div>
-
-<div v-click>
-  <div class="ir-sep" aria-hidden="true"></div>
-  <div class="ir-col ir-col-right"><carbon-chart-line /> Scaling laws</div>
-  <div class="ir-scale-head">Loss falls as a <strong>power law</strong> with model size</div>
-  <div class="ir-plot">
-    <span class="ir-ylabel">test loss</span>
-    <img src="./figures/kaplan-scaling-parameters.png" alt="Kaplan et al. 2020, Figure 1: test loss of language models falls on a straight line in log-log scale as the number of non-embedding parameters grows from 10^4 to 10^9; fit L = (N / 8.8·10^13)^-0.076" />
-  </div>
-  <div class="ir-llms">
-    <div class="ir-llms-head">predictable scaling<br>enabled</div>
-    <div class="ir-llm"><img src="./figures/logo-claude.svg" alt="" />Claude</div>
-    <div class="ir-llm"><img src="./figures/logo-chatgpt.svg" alt="" />ChatGPT</div>
-  </div>
-  <div class="ir-cite ir-cite-r">Kaplan et al. (2020). Scaling Laws for Neural Language Models. arXiv:2001.08361, Fig. 1</div>
-</div>
-
-<style>
-.ir-col { position: absolute; top: 178px; display: flex; align-items: center; gap: 6px; font-size: .8rem; font-weight: 700; color: var(--bonn-blue, #00457c); text-transform: uppercase; letter-spacing: .04em; }
-.ir-col svg { width: 18px; height: 18px; }
-.ir-col-left { left: 126px; }
-.ir-col-right { left: 560px; }
-.ir-sep { position: absolute; left: 536px; top: 178px; width: 2px; height: 300px; background: #d9d9d9; }
-.dd-head, .ir-scale-head { position: absolute; top: 206px; font-size: .78rem; line-height: 1.4; color: var(--bonn-text, #333); }
-.dd-head { left: 126px; width: 380px; }
-.ir-scale-head { left: 560px; width: 320px; }
-.dd-head strong, .ir-scale-head strong { color: var(--bonn-blue, #00457c); }
-.dd-plot { position: absolute; left: 126px; top: 250px; width: 380px; }
-.dd-plot img { display: block; width: 100%; }
-/* logos under the right ("modern interpolating") half of the plot */
-.dd-llms { position: absolute; left: 340px; top: 402px; display: flex; flex-wrap: wrap; align-items: center; column-gap: 12px; row-gap: 2px; width: 150px; padding: 4px 10px; border-radius: 8px; background: #fff; border: 1.5px solid var(--bonn-yellow, #f2c300); }
-.dd-llms::before { content: ""; position: absolute; left: 50%; top: -9px; transform: translateX(-50%); border: 7px solid transparent; border-top: 0; border-bottom: 8px solid var(--bonn-yellow, #f2c300); }
-.dd-llms-head { font-size: .5rem; font-style: italic; color: var(--bonn-muted, #5f625f); line-height: 1.2; flex-basis: 100%; }
-.ir-plot { position: absolute; left: 560px; top: 236px; width: 215px; padding-left: 14px; box-sizing: border-box; }
-.ir-plot img { display: block; width: 100%; }
-.ir-ylabel { position: absolute; left: -10px; top: 38%; transform: rotate(-90deg); font-size: .55rem; color: var(--bonn-muted, #5f625f); white-space: nowrap; }
-/* Claude / ChatGPT logos in the empty lower-left corner of the plot axes */
-.ir-llms { position: absolute; left: 600px; top: 306px; padding: 4px 8px; border-radius: 8px; background: rgba(255,255,255,.92); border: 1.5px solid var(--bonn-yellow, #f2c300); }
-.ir-llms-head { font-size: .48rem; font-style: italic; color: var(--bonn-muted, #5f625f); line-height: 1.2; }
-.ir-llm { display: flex; align-items: center; gap: 5px; font-size: .62rem; font-weight: 700; line-height: 1.5; color: var(--bonn-text, #333); }
-.ir-llm img { width: 15px; height: 15px; }
-.ir-cite { position: absolute; top: 470px; font-size: .5rem; line-height: 1.3; color: #666; }
-.dd-cite { left: 126px; width: 380px; }
-.ir-cite-r { left: 560px; width: 320px; }
-</style>
-
-<!--
-Merged from "Interpolation Regime & Spatial Interpolation" (left) and "Can GeoINRs Unlock Scaling Laws?" (right).
-
-The promise: overparameterized geospatial INRs.
-Left: the double descent curve (Belkin et al., 2019). Classically, test risk follows a U-shape – but beyond the interpolation threshold, where the model fits the training data perfectly, test risk falls again. Modern large models live in this interpolating regime – Claude and ChatGPT among them. Overparameterized geospatial INRs can interpolate between our data just as effectively.
-Click – right: and in language, loss falls as a power law with model size (Kaplan et al., 2020) – the predictability that made Claude and ChatGPT possible. Geospatial INRs have parameters we can scale, so they can unlock scaling laws – and give us a fine-grained representation of the world's geodata.
--->
-
----
 layout: bonn-section
 sectionColor: "#00457c"
 section: geoguessr
 sectionTitle: More GeoGuessr
 ---
 
-# Hot Take: Why do Foundation Models Fail?
+# What holds foundation models back? <span class="ht-n">#2</span><span class="ht-sub">We don’t use geospatial training objectives – we should think more like a GeoGuessr player</span>
 
-<div class="ht-takes">
-  <div class="ht-take ht-take-done"><img class="ht-take-img" src="./figures/hottake/minecraft-earth.jpg" alt="The Earth built from cubes, like a Minecraft world" /><p><strong>1.</strong> We store the Earth in blocks – as in a Minecraft world</p></div>
-  <div class="ht-take"><div class="ht-take-geo"><img class="ht-take-img" src="./figures/hottake/earth.png" alt="The Earth" /><img class="ht-take-logo" src="./figures/hottake/geoguessr-logo.png" alt="GeoGuessr logo" /></div><p><strong>2.</strong> We don’t use geospatial training objectives – we should think more about GeoGuessr</p></div>
-</div>
+<div class="ht-full ht-geo"><img class="ht-earth" src="./figures/hottake/earth.png" alt="The Earth" /><img class="ht-logo" src="./figures/hottake/geoguessr-logo.png" alt="GeoGuessr logo" /></div>
 
-<div class="bonn-section-citation">Image top: Stable Diffusion Online, CC0 1.0 · GeoGuessr logo: Wikimedia Commons</div>
+<div class="bonn-section-citation ht-cite">Earth and GeoGuessr logo: Wikimedia Commons</div>
 
 <style>
-.ht-takes { align-self: center; display: flex; flex-direction: column; gap: 30px; padding: 0 56px 0 48px; }
-.ht-take { display: grid; grid-template-columns: 150px 1fr; gap: 22px; align-items: center; }
-.ht-take p { margin: 0; font-size: 1.05rem; line-height: 1.4; color: var(--bonn-text, #222); }
-.ht-take strong { color: var(--bonn-blue, #00457c); }
-.ht-take-img { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; box-shadow: 0 4px 14px rgba(0,0,0,.25); }
-.ht-take-geo { position: relative; width: 150px; height: 150px; }
-.ht-take-geo .ht-take-img { box-shadow: none; }
-.ht-take-done { opacity: .35; }
-.ht-take-logo { position: absolute; left: -6px; right: -6px; top: 50%; width: 162px; transform: translateY(-50%); }
+.ht-n { color: var(--bonn-yellow, #fcba00); }
+.ht-sub { display: block; margin-top: 22px; font-size: 1.05rem; font-weight: 400; line-height: 1.4; opacity: .95; }
+.ht-full { position: absolute; grid-column: 1 / -1; grid-row: 1 / -1; left: 50%; right: 0; top: 0; bottom: 0; overflow: hidden; z-index: 1; }
+.course-intro .ht-full img, .ht-full img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ht-geo { display: flex; align-items: center; justify-content: center; background: #000; }
+.ht-geo .ht-earth { width: 86%; height: auto; object-fit: contain; }
+.ht-geo .ht-logo { position: absolute; left: 6%; right: 6%; top: 50%; width: 88%; height: auto; transform: translateY(-50%); object-fit: contain; }
+.ht-cite { position: relative; z-index: 2; color: #fff !important; text-shadow: 0 1px 3px rgba(0,0,0,.8); }
 </style>
 
 <!--
-Source: Hot_Take.pptx (Open Earth Monitor – Global Workshop 2026), slide 1; diagram redrawn from the PowerPoint shape positions (components/HotTake.vue).
-
-Back to the hot take – the second root cause:
-we don't use geospatial training objectives – we should think more about GeoGuessr.
+What holds foundation models back? Reason number 2: we don't use geospatial training objectives – we should think more about GeoGuessr.
 -->
 
 ---
@@ -959,9 +913,9 @@ sectionTitle: More GeoGuessr
 # Let's Explore the World – GeoGuessr
 
 <div class="pp">
-  <div v-click="2" class="pp-line " style="left:374px;top:368px;width:310px;height:4px;--c:var(--bonn-blue)"></div>
-  <div v-click="2" class="pp-line " style="left:680px;top:306px;width:4px;height:66px;--c:var(--bonn-blue)"></div>
-  <div v-click="2" class="pp-line pp-arrow-right" style="left:680px;top:306px;width:20px;height:4px;--c:var(--bonn-blue)"></div>
+  <div v-click="1" class="pp-line " style="left:374px;top:368px;width:310px;height:4px;--c:var(--bonn-blue)"></div>
+  <div v-click="1" class="pp-line " style="left:680px;top:306px;width:4px;height:66px;--c:var(--bonn-blue)"></div>
+  <div v-click="1" class="pp-line pp-arrow-right" style="left:680px;top:306px;width:20px;height:4px;--c:var(--bonn-blue)"></div>
   <div class="act4-video pp-video" style="left:194px;top:130px;width:180px;height:320px;">
     <video src="./figures/rainbolt.mp4" poster="./figures/rainbolt-poster.jpg" playsinline preload="auto" aria-label="YouTube short: Trevor Rainbolt plays GeoGuessr and recognises the island from the rocks in a single image"
       @click="e => { const v = e.currentTarget; if (v.paused) v.play(); else v.pause(); }"
@@ -972,9 +926,9 @@ sectionTitle: More GeoGuessr
     <div class="act4-video-mask" aria-hidden="true"></div>
     <button class="act4-play" type="button" aria-label="Play video" @click="e => { const v = e.currentTarget.parentElement.querySelector('video'); v.muted = false; v.currentTime = v.ended ? 0 : v.currentTime; v.play(); }"><carbon-play-filled-alt /> Play</button>
   </div>
-  <div v-click="2" class="pp-icon" style="left:473px;top:294px;width:111px;height:66px;background:#fff;"><carbon-view /></div>
-  <div v-click="2" class="pp-label" style="left:484px;top:378px;width:90px;height:28px;">Vision</div>
-  <div v-click="1" class="pp-geo" style="left:714px;top:220px;width:190px;height:120px;"><span>Geolocalization</span><img src="./figures/geoguessr-logo.png" alt="GeoGuessr logo" /></div>
+  <div v-click="1" class="pp-icon" style="left:473px;top:294px;width:111px;height:66px;background:#fff;"><carbon-view /></div>
+  <div v-click="1" class="pp-label" style="left:484px;top:378px;width:90px;height:28px;">Vision</div>
+  <div class="pp-geo" style="left:714px;top:220px;width:190px;height:120px;"><span>Geolocalization</span><img src="./figures/geoguessr-logo.png" alt="GeoGuessr logo" /></div>
 </div>
 
 <div class="intro-credit" style="left:400px;">Video: Trevor Rainbolt – professional GeoGuessr player · YouTube Short: <a href="https://youtube.com/shorts/OV6SYabHM_w" target="_blank" rel="noopener noreferrer">youtube.com/shorts/OV6SYabHM_w</a></div>
@@ -1033,8 +987,7 @@ class: course-intro
 section: geoguessr
 sectionTitle: More GeoGuessr
 ---
-# Computer Vision Is Solved
-## We can extract descriptive patterns in pixel embeddings
+# Vision: We Can Now Extract Highly Descriptive Patterns in Pixel Embeddings
 
 <div class="pp">
   <div class="pp-line pp-arrow-right" style="left:415px;top:274px;width:127px;height:4px;--c:var(--bonn-blue)"></div>
@@ -1090,8 +1043,8 @@ class: course-intro
 section: geoguessr
 sectionTitle: More GeoGuessr
 ---
-# Remote Sensing Borrows from Vision
-## We can embed pixel locations into explicit Earth embeddings
+# Pixel-wise Earth Embeddings from Geospatial Foundation Models
+## AlphaEarth (Google DeepMind) compresses petabytes of geodata into terabytes of embeddings
 
 <div class="pp">
   <div class="pp-line pp-arrow-right" style="left:415px;top:274px;width:127px;height:4px;--c:var(--bonn-blue)"></div>
@@ -1103,10 +1056,12 @@ sectionTitle: More GeoGuessr
 <div class="intro-credit" style="left:72px;right:120px;">Image: Copernicus Sentinel-2, Bonn-Poppelsdorf, 19 June 2025 (true colour, 160 × 160 pixels of 10 m) · Earth embeddings: “The AlphaEarth Foundations Satellite Embedding dataset is produced by Google and Google DeepMind.” Annual 2025, 64 dimensions per 10 m pixel, CC BY 4.0, via Source Cooperative (tge-labs/aef) · colours: first three principal components</div>
 
 <style>
+.course-intro .bonn-content h1 { font-size: 1.55rem; white-space: nowrap; }
+.course-intro .bonn-content h2 { white-space: nowrap; font-size: .95rem; }
 .pp-enc-sm { padding-right: 6px; gap: 2px; }
 .pp-enc-sm svg { width: 30px; height: 30px; }
 .pp-enc-sm span { font-size: 12px; }
-.course-intro .bonn-content h1 { font-size: 1.85rem; margin-bottom: 18px; }
+
 .course-intro .intro-credit { position: absolute; left: 72px; right: 100px; bottom: 42px; font-size: .54rem; line-height: 1.3; color: #666; }
 .pp { position: absolute; left: 0; top: 28px; width: 960px; height: 540px; transform: scale(1.0208); transform-origin: 0 0; pointer-events: none; }
 .pp > * { position: absolute; pointer-events: auto; }
@@ -1139,6 +1094,7 @@ Interactive – works offline (data is in the slide, about 1.7 MB).
 The same idea as for the photo – but now with Earth embeddings: AlphaEarth Foundations (Google DeepMind) gives a 64-dimensional embedding for every 10 m pixel on Earth, here for Bonn-Poppelsdorf (1.6 × 1.6 km, the same extent as the Sentinel-2 image on the left, year 2025).
 Right: the first three principal components of the embeddings as colours – built-up blocks, streets, trees, parks and the Botanic Garden separate without any labels.
 The cursor clicks by itself on the regions with the strongest principal-component colours – every pixel with a similar embedding lights up in yellow. These are explicit Earth embeddings, stored per pixel – later we turn to implicit ones (SatCLIP). The slider sets the similarity threshold. "PCA" / "Photo" switch back.
+Pixel-wise Earth embeddings from geospatial foundation models provide similar descriptive patterns – globally, at high resolution. AlphaEarth (Google DeepMind) compresses petabytes of geodata into terabytes of embeddings.
 -->
 
 ---
@@ -1150,7 +1106,7 @@ sectionTitle: More GeoGuessr
 
 <div class="objective">
   <div class="objective-col">
-    <div class="objective-head">Vision models are trained to answer:<br /><strong>What is under this mask?</strong></div>
+    <div class="objective-head">Current geo-foundation models are trained to answer:<br /><strong>What is under this mask?</strong></div>
     <div class="objective-img">
       <img src="./figures/act3/city-aerial.webp" alt="Aerial image of a European city centre with a yellow square masking part of it" />
       <div class="objective-mask">?</div>
@@ -1158,14 +1114,14 @@ sectionTitle: More GeoGuessr
     <div class="objective-level">low-level, simple features and patterns</div>
     <div class="objective-chips"><span>“regular city blocks”</span><span>“gabled roofs”</span><span>“dense housing”</span></div>
   </div>
-  <div v-click class="objective-col">
+  <div v-click="1" class="objective-col">
     <div class="objective-head">What if we ask:<br /><strong>What makes this place unique?</strong></div>
     <div class="objective-img">
       <img src="./figures/act3/city-aerial.webp" alt="The same aerial image with a dotted yellow line tracing the zigzag outline of the old star fortress around the city centre" />
-      <svg class="objective-outline" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline points="83.6,100 73.5,84.6 52.8,79.6 45.7,64.4 24.6,54.4 37.1,34.5 37.2,28.1 37.2,21.7 37.3,15.3 51.1,7.1 54.5,2.1" /></svg>
+      <svg v-click="2" class="objective-outline" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline points="83.6,100 73.5,84.6 52.8,79.6 45.7,64.4 24.6,54.4 37.1,34.5 37.2,28.1 37.2,21.7 37.3,15.3 51.1,7.1 54.5,2.1" /></svg>
     </div>
-    <div class="objective-level objective-level-high">high-level, detailed, complex features</div>
-    <div class="objective-chips"><span>“European city layout”</span><span>“star fortress”</span><span>“&gt; 300 years old”</span></div>
+    <div v-click="2" class="objective-level objective-level-high">high-level, detailed, complex features</div>
+    <div class="objective-chips"><span>“European city layout”</span><span v-click="2">“star fortress”</span><span v-click="2">“&gt; 300 years old”</span></div>
   </div>
 </div>
 
@@ -1189,8 +1145,9 @@ sectionTitle: More GeoGuessr
 Current geospatial models extract simple, low-level patterns – because we don't use geospatial training objectives.
 
 Current geospatial models extract simple, low-level patterns.
-Left: vision models are trained to answer: what is under this mask? (masked auto-encoding, borrowed from language and computer vision). But look at this city: you can guess very accurately what is under the mask – regular city blocks, gabled roofs, dense housing – just the same as in the neighbourhood. The model learns simple, low-level concepts.
-Click – right: what if we ask instead: what makes this place unique? Here: a European city layout, the zigzag outline of an old star fortress (the dotted line), more than 300 years old. That is the kind of knowledge that makes a place a place – and that we need a model to learn. High-level, detailed, complex features instead of low-level, simple patterns. And this is where the mental map of the GeoGuessr player comes in.
+Left: current geo-foundation models are trained to answer: what is under this mask? (masked auto-encoding, borrowed from language and computer vision). But look at this city: you can guess very accurately what is under the mask – regular city blocks, gabled roofs, dense housing – just the same as in the neighbourhood. The model learns simple, low-level concepts.
+Click – right: what if we ask instead: what makes this place unique?
+Click: the star fortress appears – its zigzag outline, more than 300 years old: high-level, detailed, complex features, and how much knowledge we associate with them. Here: a European city layout, the zigzag outline of an old star fortress (the dotted line), more than 300 years old. That is the kind of knowledge that makes a place a place – and that we need a model to learn. High-level, detailed, complex features instead of low-level, simple patterns. And this is where the mental map of the GeoGuessr player comes in.
 -->
 
 ---
@@ -1280,7 +1237,7 @@ class: course-intro
 section: geoguessr
 sectionTitle: More GeoGuessr
 ---
-# SatCLIP: Learn a Mental Map of Unique Places
+# SatCLIP: Playing GeoGuessr with Neural Networks
 
 <div class="pp">
   <div class="pp-line " style="left:320px;top:370px;width:284px;height:4px;--c:var(--bonn-blue)"></div>
@@ -1343,7 +1300,7 @@ class: course-intro
 section: geoguessr
 sectionTitle: More GeoGuessr
 ---
-# What is SatCLIP's mental map good for?
+# SatCLIP's Usability Enables Scientific Impact
 
 <div class="use-grid">
   <div class="use-card"><div class="use-head"><carbon-ai-generate class="use-icon" /><strong>Image generation</strong></div><span>Synthetic satellite images that fit the place</span><em><a href="https://doi.org/10.1109/CVPRW63382.2024.00051" target="_blank" rel="noopener noreferrer">GeoSynth, CVPRW 2024</a></em></div>
@@ -1372,8 +1329,8 @@ emb = model(lonlat)  <span class="c"># (N, 256)</span></code></pre>
 <div class="intro-credit">Sastry et al. (2024) GeoSynth, CVPRW · Panangian &amp; Bittner (2025) WACV · Zbinden et al. (2025) Methods Ecol. Evol. · Sharma et al. (2026) PlantTraitNet, AAAI · Gominski et al. (2025) Trees as Gaussians · Karimzadeh et al. (2025) GIScience &amp; RS · SATCLIP-GNN (2026) M2GARSS · Agarwal et al. (2024) PDFM · Perera et al. (2025) IEEE JSTARS · Holvoet et al. (2025) · Models: huggingface.co/microsoft (SatCLIP, MIT licence), sizes of the location encoders as stored in the checkpoints</div>
 
 <style>
-.use-grid { position: absolute; left: 112px; width: 520px; top: 136px; bottom: 74px; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(3, 1fr); gap: 8px; }
-.use-access { position: absolute; left: 648px; right: 60px; top: 136px; bottom: 74px; display: flex; flex-direction: column; gap: 8px; padding: 10px 12px; border-radius: 10px; background: #eef3f8; border-top: 3px solid var(--bonn-yellow, #fcba00); }
+.use-grid { position: absolute; left: 400px; width: 510px; top: 136px; bottom: 74px; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(3, 1fr); gap: 8px; }
+.use-access { position: absolute; left: 126px; width: 258px; box-sizing: border-box; top: 136px; bottom: 74px; display: flex; flex-direction: column; gap: 8px; padding: 10px 12px; border-radius: 10px; background: #eef3f8; border-top: 3px solid var(--bonn-yellow, #fcba00); }
 .use-access-head { display: flex; align-items: center; gap: 7px; }
 .use-access-head strong { font-size: .8rem; color: var(--bonn-blue, #00457c); }
 .use-row { display: flex; align-items: center; gap: 8px; font-size: .56rem; line-height: 1.35; color: var(--bonn-text, #333); }
@@ -1405,7 +1362,7 @@ Why are we doing this? A mental map of the Earth is useful far beyond the game. 
 - Air quality: PM2.5 predictions, even at new measuring stations without history.
 - Population, health and society: Google's Population Dynamics Foundation Model uses SatCLIP as an extra signal.
 - Arctic infrastructure, insurance risk.
-Right: and it is easy to use: six pretrained models on Hugging Face (microsoft/SatCLIP-…, MIT licence), code on GitHub (microsoft/satclip). A few lines give you a 256-dimensional embedding for any longitude/latitude. The location encoder itself is tiny: 1.2 million parameters, about 10 MB as stored (L40); the L10 version has 0.45 million parameters, about 4 MB. Everybody can download it for free, with little effort.
+Left: it is easy to use: six pretrained models on Hugging Face (microsoft/SatCLIP-…, MIT licence), code on GitHub (microsoft/satclip). A few lines give you a 256-dimensional embedding for any longitude/latitude. The location encoder itself is tiny: 1.2 million parameters, about 10 MB as stored (L40); the L10 version has 0.45 million parameters, about 4 MB. Everybody can download it for free, with little effort.
 -->
 
 ---
@@ -1659,11 +1616,35 @@ Synthetic test: two crossing roads, with the crossing hidden from training (red 
 -->
 
 ---
-class: course-intro
-section: geoguessr
-sectionTitle: More GeoGuessr
+layout: bonn-section
+sectionColor: "#00457c"
+section: vision
+sectionTitle: Vision Forward
 ---
-# Vision 2: Give AI Models an Intuition of Our World
+
+# Vision and Research Questions
+
+<div class="bonn-section-image amazing-globe">
+  <video src="./figures/act1/epic-rotating-earth.mp4" autoplay muted loop playsinline preload="auto" aria-label="The Earth rotating, from DSCOVR EPIC images of 21 June 2026"></video>
+</div>
+
+<div class="bonn-section-citation">Globe: NASA EPIC Team, DSCOVR EPIC natural-colour images of 21 June 2026, interpolated between images.</div>
+
+<style>
+.amazing-globe { position: relative; aspect-ratio: 1; width: min(calc(100% - 124px), 360px) !important; overflow: hidden; border-radius: 50%; box-shadow: 0 6px 22px rgba(0,0,0,.3); background: #000; }
+.amazing-globe video { position: absolute; left: 50%; top: 50%; width: calc(100% * 1080 / 890); height: calc(100% * 1080 / 890); max-width: none; transform: translate(-50%, -50%); }
+</style>
+
+<!--
+The course asked for a vision for the next 5–10 years and open research questions – here they are.
+-->
+
+---
+class: course-intro
+section: vision
+sectionTitle: Vision Forward
+---
+# Mission: Give AI Models an Intuition of the World
 
 <div class="v2">
   <div class="v2-ins">
@@ -1693,32 +1674,7 @@ sectionTitle: More GeoGuessr
 </style>
 
 <!--
-Vision 1 was: store the Earth in neural network weights.
-Vision 2: give AI models an intuition of our world – by integrating geospatial data, by self-supervised learning (asking what makes a place unique), and by spatial understanding. A mental map of the world, stored in neural network weights – like the GeoGuessr player's mental map.
--->
-
----
-layout: bonn-section
-sectionColor: "#00457c"
-section: vision
-sectionTitle: Vision Forward
----
-
-# Vision for the Next 5–10 Years & Open Research Questions
-
-<div class="bonn-section-image amazing-globe">
-  <video src="./figures/act1/epic-rotating-earth.mp4" autoplay muted loop playsinline preload="auto" aria-label="The Earth rotating, from DSCOVR EPIC images of 21 June 2026"></video>
-</div>
-
-<div class="bonn-section-citation">Globe: NASA EPIC Team, DSCOVR EPIC natural-colour images of 21 June 2026, interpolated between images.</div>
-
-<style>
-.amazing-globe { position: relative; aspect-ratio: 1; width: min(calc(100% - 124px), 360px) !important; overflow: hidden; border-radius: 50%; box-shadow: 0 6px 22px rgba(0,0,0,.3); background: #000; }
-.amazing-globe video { position: absolute; left: 50%; top: 50%; width: calc(100% * 1080 / 890); height: calc(100% * 1080 / 890); max-width: none; transform: translate(-50%, -50%); }
-</style>
-
-<!--
-The course asked for a vision for the next 5–10 years and open research questions – here they are.
+Our mission: give AI models an intuition of our world – by integrating geospatial data, by self-supervised learning (asking what makes a place unique), and by spatial understanding. A mental map of the world, stored in neural network weights – like the GeoGuessr player's mental map.
 -->
 
 ---
@@ -1726,7 +1682,7 @@ class: course-intro
 section: vision
 sectionTitle: Vision Forward
 ---
-# Vision: Large Location Encoders as Environmental AI Assistants
+# Technological Inspiration from Large Language Models
 
 <div class="eai">
   <div class="eai-col eai-text">
@@ -1767,7 +1723,7 @@ sectionTitle: Vision Forward
 </style>
 
 <!--
-The vision: large location encoders as environmental AI assistants.
+Technological inspiration from large language models – towards large location encoders as environmental AI assistants.
 Left – the human world is text. Predicting the next word – "… and the detective is <mask>" – trained on the text of the internet, gave us large language models and AI assistants that work very well.
 Click – right: the real world does not care about language; it cares about physics, dynamics and biology, which we measure as data – and all of it is indexed by location. If we unlock the same kind of training objectives and architectures for location encoders – asking "what makes this place unique?", e.g. geolocalization – trained on all the open geodata we have, connected by coordinates across scales, we should get very capable environmental Earth models: large, high-capacity location encoders with an intuition, a mental map of our world.
 Not text models, not vision models – location encoders.
@@ -1778,7 +1734,83 @@ class: course-intro
 section: vision
 sectionTitle: Vision Forward
 ---
-# Open Research Questions
+
+# Promise: Overparameterized Geospatial INRs
+## Interpolate effectively and unlock scaling laws – as in language
+
+<div class="ir-col ir-col-left"><carbon-machine-learning-model /> Interpolation regime</div>
+
+<div class="dd-head">Beyond the interpolation threshold, test risk <strong>falls again</strong></div>
+
+<div class="dd-plot"><img src="./figures/belkin-double-descent.png" alt="Double descent risk curve (Belkin et al. 2019, Fig. 1b): test risk follows the classical U-shape up to the interpolation threshold, peaks there, and falls again in the modern over-parameterized, interpolating regime; training risk falls to zero at the threshold" /></div>
+
+<div class="dd-llms">
+  <span class="dd-llms-head">modern interpolating regime unlocked</span>
+  <span class="ir-llm"><img src="./figures/logo-claude.svg" alt="" />Claude</span>
+  <span class="ir-llm"><img src="./figures/logo-chatgpt.svg" alt="" />ChatGPT</span>
+</div>
+
+<div class="ir-cite dd-cite">Belkin, Hsu, Ma &amp; Mandal (2019). Reconciling modern machine-learning practice and the classical bias–variance trade-off. PNAS. arXiv:1812.11118, Fig. 1b</div>
+
+<div v-click>
+  <div class="ir-sep" aria-hidden="true"></div>
+  <div class="ir-col ir-col-right"><carbon-chart-line /> Scaling laws</div>
+  <div class="ir-scale-head">Loss falls as a <strong>power law</strong> with model size</div>
+  <div class="ir-plot">
+    <span class="ir-ylabel">test loss</span>
+    <img src="./figures/kaplan-scaling-parameters.png" alt="Kaplan et al. 2020, Figure 1: test loss of language models falls on a straight line in log-log scale as the number of non-embedding parameters grows from 10^4 to 10^9; fit L = (N / 8.8·10^13)^-0.076" />
+  </div>
+  <div class="ir-llms">
+    <div class="ir-llms-head">predictable scaling<br>enabled</div>
+    <div class="ir-llm"><img src="./figures/logo-claude.svg" alt="" />Claude</div>
+    <div class="ir-llm"><img src="./figures/logo-chatgpt.svg" alt="" />ChatGPT</div>
+  </div>
+  <div class="ir-cite ir-cite-r">Kaplan et al. (2020). Scaling Laws for Neural Language Models. arXiv:2001.08361, Fig. 1</div>
+</div>
+
+<style>
+.ir-col { position: absolute; top: 178px; display: flex; align-items: center; gap: 6px; font-size: .8rem; font-weight: 700; color: var(--bonn-blue, #00457c); text-transform: uppercase; letter-spacing: .04em; }
+.ir-col svg { width: 18px; height: 18px; }
+.ir-col-left { left: 126px; }
+.ir-col-right { left: 560px; }
+.ir-sep { position: absolute; left: 536px; top: 178px; width: 2px; height: 300px; background: #d9d9d9; }
+.dd-head, .ir-scale-head { position: absolute; top: 206px; font-size: .78rem; line-height: 1.4; color: var(--bonn-text, #333); }
+.dd-head { left: 126px; width: 380px; }
+.ir-scale-head { left: 560px; width: 320px; }
+.dd-head strong, .ir-scale-head strong { color: var(--bonn-blue, #00457c); }
+.dd-plot { position: absolute; left: 126px; top: 250px; width: 380px; }
+.dd-plot img { display: block; width: 100%; }
+/* logos under the right ("modern interpolating") half of the plot */
+.dd-llms { position: absolute; left: 340px; top: 402px; display: flex; flex-wrap: wrap; align-items: center; column-gap: 12px; row-gap: 2px; width: 150px; padding: 4px 10px; border-radius: 8px; background: #fff; border: 1.5px solid var(--bonn-yellow, #f2c300); }
+.dd-llms::before { content: ""; position: absolute; left: 50%; top: -9px; transform: translateX(-50%); border: 7px solid transparent; border-top: 0; border-bottom: 8px solid var(--bonn-yellow, #f2c300); }
+.dd-llms-head { font-size: .5rem; font-style: italic; color: var(--bonn-muted, #5f625f); line-height: 1.2; flex-basis: 100%; }
+.ir-plot { position: absolute; left: 560px; top: 236px; width: 215px; padding-left: 14px; box-sizing: border-box; }
+.ir-plot img { display: block; width: 100%; }
+.ir-ylabel { position: absolute; left: -10px; top: 38%; transform: rotate(-90deg); font-size: .55rem; color: var(--bonn-muted, #5f625f); white-space: nowrap; }
+/* Claude / ChatGPT logos in the empty lower-left corner of the plot axes */
+.ir-llms { position: absolute; left: 600px; top: 306px; padding: 4px 8px; border-radius: 8px; background: rgba(255,255,255,.92); border: 1.5px solid var(--bonn-yellow, #f2c300); }
+.ir-llms-head { font-size: .48rem; font-style: italic; color: var(--bonn-muted, #5f625f); line-height: 1.2; }
+.ir-llm { display: flex; align-items: center; gap: 5px; font-size: .62rem; font-weight: 700; line-height: 1.5; color: var(--bonn-text, #333); }
+.ir-llm img { width: 15px; height: 15px; }
+.ir-cite { position: absolute; top: 470px; font-size: .5rem; line-height: 1.3; color: #666; }
+.dd-cite { left: 126px; width: 380px; }
+.ir-cite-r { left: 560px; width: 320px; }
+</style>
+
+<!--
+Merged from "Interpolation Regime & Spatial Interpolation" (left) and "Can GeoINRs Unlock Scaling Laws?" (right).
+
+The promise: overparameterized geospatial INRs.
+Left: the double descent curve (Belkin et al., 2019). Classically, test risk follows a U-shape – but beyond the interpolation threshold, where the model fits the training data perfectly, test risk falls again. Modern large models live in this interpolating regime – Claude and ChatGPT among them. Overparameterized geospatial INRs can interpolate between our data just as effectively.
+Click – right: and in language, loss falls as a power law with model size (Kaplan et al., 2020) – the predictability that made Claude and ChatGPT possible. Geospatial INRs have parameters we can scale, so they can unlock scaling laws – and give us a fine-grained representation of the world's geodata.
+-->
+
+---
+class: course-intro
+section: vision
+sectionTitle: Vision Forward
+---
+# Open Overarching Research Questions
 
 <div class="rq">
   <div class="rq-card">
@@ -2010,7 +2042,7 @@ sectionTitle: Vision Forward
     <img class="fin-meo" src="./figures/closing/meo-lab-logo.png" alt="MEO Lab – Machine Learning in Earth Observation" />
     <div class="fin-qrs">
       <figure><img src="./figures/closing/qr-website.svg" alt="QR code to meo-lab.com" /><figcaption><strong>MEO Lab</strong><br><a href="https://meo-lab.com">meo-lab.com</a></figcaption></figure>
-      <figure><img src="./figures/closing/qr-slides-lueneburg.svg" alt="QR code to these slides" /><figcaption><strong>Slides</strong><br><a href="https://meo-lab.github.io/talks/20261215_Lueneburg/">meo-lab.github.io/talks</a></figcaption></figure>
+      <figure><img src="./figures/closing/qr-slides-lueneburg.svg" alt="QR code to these slides" /><figcaption><strong>Slides</strong><br><a href="https://meo-lab.com/talks/2026_Leuphana_University_Lueneburg/">meo-lab.com/talks</a></figcaption></figure>
     </div>
   </div>
 </div>

@@ -220,3 +220,16 @@
 .course-intro.closing-slide .closing-qrs img { width: 170px; height: 170px; }
 .closing-slide .closing-qrs figcaption { margin-top: 8px; font-size: .8rem; line-height: 1.4; color: #333; }
 .closing-slide .closing-qrs a { color: var(--bonn-blue); text-decoration: none; }
+
+/* Lüneburg title slide: no home button / advance hint; licence as one light-grey line along the top */
+.bonn-cover-layout .bonn-cover-home-link,
+.bonn-cover-layout .course-cover-advance-hint { display: none !important; }
+.bonn-cover-layout .course-cover-license {
+  top: 12px; bottom: auto; left: 84px; right: 46px; max-width: none;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  color: #b9bcc0; font-size: .3rem;
+}
+.bonn-cover-layout .course-cover-license br { display: none; }
+.bonn-cover-layout .course-cover-license strong { font-weight: 600; }
+/* title block higher up, closing the gap at the top left (QR link stays at the bottom) */
+.bonn-cover-layout { padding-bottom: 150px; }
