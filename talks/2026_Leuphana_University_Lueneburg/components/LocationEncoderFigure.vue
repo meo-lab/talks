@@ -8,7 +8,9 @@
 //                    global SH (coarse) + Slepian functions concentrated on a region → hybrid
 //                    embedding → network → high resolution in the region, global context elsewhere
 const props = withDefaults(defineProps<{ mode: 'sh' | 'slepian', step?: number, scale?: number }>(), { step: 1, scale: 1 })
-const F = '../figures/location-encoders/'
+// bundled by Vite (runtime-built '../figures/…' paths only work on the dev server, not in the published build)
+const assetUrls = import.meta.glob('../figures/location-encoders/*', { eager: true, query: '?url', import: 'default' }) as Record<string, string>
+const U = (name: string) => assetUrls[`../figures/location-encoders/${name}`]
 const Ls = [5, 10, 20]
 </script>
 
@@ -19,12 +21,12 @@ const Ls = [5, 10, 20]
       <template v-if="mode === 'sh'">
         <div class="lef-panel lef-sh" style="left: 0; top: 46px; width: 178px; height: 178px">
           <div class="lef-panel-head">weights <i>w<sub>l</sub><sup>m</sup></i></div>
-          <img :src="`${F}sh-weights.svg`" alt="Learned weight for each spherical harmonic, arranged as a pyramid, with a colour bar from −3 to 3" style="left: 7px; top: 34px; width: 164px; height: 134px">
+          <img :src="U(`sh-weights.svg`)" alt="Learned weight for each spherical harmonic, arranged as a pyramid, with a colour bar from −3 to 3" style="left: 7px; top: 34px; width: 164px; height: 134px">
         </div>
         <div class="lef-op" style="left: 182px; top: 120px">×</div>
         <div class="lef-panel lef-sh" style="left: 204px; top: 46px; width: 190px; height: 178px">
           <div class="lef-panel-head">spherical harmonics <i>Y<sub>l</sub><sup>m</sup></i></div>
-          <img :src="`${F}sh-basis.svg`" alt="Spherical harmonic basis functions of degree l = 0, 1, 2 arranged as a pyramid" style="left: 10px; top: 36px; width: 140px; height: 96px">
+          <img :src="U(`sh-basis.svg`)" alt="Spherical harmonic basis functions of degree l = 0, 1, 2 arranged as a pyramid" style="left: 10px; top: 36px; width: 140px; height: 96px">
           <div class="lef-deg" style="top: 40px">l = 0</div>
           <div class="lef-deg" style="top: 72px">l = 1</div>
           <div class="lef-deg" style="top: 104px">l = 2</div>
@@ -49,7 +51,7 @@ const Ls = [5, 10, 20]
           <div class="lef-axis" style="left: 520px; top: 0; width: 300px">more basis functions <i>L</i> → finer resolution</div>
           <div v-for="(L, i) in Ls" :key="L" class="lef-col" :style="{ left: `${500 + i * 110}px`, top: '24px' }"><i>L</i> = {{ L }}</div>
           <div class="lef-row" style="left: 488px; top: 96px">Linear(SH)</div>
-          <img v-for="(L, i) in Ls" :key="`l${L}`" class="lef-globe" :src="`${F}sh-linear-L${L}.svg`" :alt="`Land–ocean map from a linear model of spherical harmonics up to degree ${L}`" :style="{ left: `${500 + i * 110}px`, top: '42px' }">
+          <img v-for="(L, i) in Ls" :key="`l${L}`" class="lef-globe" :src="U(`sh-linear-L${L}.svg`)" :alt="`Land–ocean map from a linear model of spherical harmonics up to degree ${L}`" :style="{ left: `${500 + i * 110}px`, top: '42px' }">
         </div>
 
         <!-- takeaway 2: a deeper network (SIREN row) -->
@@ -57,7 +59,7 @@ const Ls = [5, 10, 20]
           <svg class="lef-svg" viewBox="0 0 860 270" aria-hidden="true"><path d="M842 48 V258" class="lef-line lef-arrow-blue" marker-end="url(#lef-head-blue)" /></svg>
           <div class="lef-axis lef-axis-v" style="left: 857px; top: 153px">deeper network → finer resolution</div>
           <div class="lef-row" style="left: 488px; top: 208px">SIREN(SH)</div>
-          <img v-for="(L, i) in Ls" :key="`s${L}`" class="lef-globe" :src="`${F}sh-siren-L${L}.svg`" :alt="`Land–ocean map from a SIREN network on spherical harmonics up to degree ${L}`" :style="{ left: `${500 + i * 110}px`, top: '154px' }">
+          <img v-for="(L, i) in Ls" :key="`s${L}`" class="lef-globe" :src="U(`sh-siren-L${L}.svg`)" :alt="`Land–ocean map from a SIREN network on spherical harmonics up to degree ${L}`" :style="{ left: `${500 + i * 110}px`, top: '154px' }">
         </div>
       </template>
 
@@ -79,17 +81,17 @@ const Ls = [5, 10, 20]
         <div class="lef-coord" style="left: -6px; top: 121px; width: 60px; text-align: right">(φ, λ)</div>
         <div class="lef-panel lef-sh" style="left: 82px; top: 0; width: 224px; height: 128px">
           <div class="lef-panel-head">Spherical harmonics<span class="lef-sub">global · coarse resolution</span></div>
-          <img :src="`${F}slepian-sh.svg`" alt="Global spherical harmonic basis functions of low degree" style="left: 50px; top: 44px; width: 132px; height: 78px">
+          <img :src="U(`slepian-sh.svg`)" alt="Global spherical harmonic basis functions of low degree" style="left: 50px; top: 44px; width: 132px; height: 78px">
         </div>
         <div class="lef-panel lef-sl" style="left: 82px; top: 150px; width: 224px; height: 110px">
           <div class="lef-panel-head">Slepian functions<span class="lef-sub">concentrated on the region of interest</span></div>
-          <img :src="`${F}slepian-g.svg`" alt="Slepian functions g1 to g4, concentrated inside a circular region of interest" style="left: 12px; top: 50px; width: 200px; height: 48px">
+          <img :src="U(`slepian-g.svg`)" alt="Slepian functions g1 to g4, concentrated inside a circular region of interest" style="left: 12px; top: 50px; width: 200px; height: 48px">
         </div>
-        <img :src="`${F}slepian-embedding.svg`" alt="Hybrid embedding: spherical harmonic features (blue) concatenated with Slepian features (green)" style="left: 336px; top: 34px; width: 46px; height: 230px">
+        <img :src="U(`slepian-embedding.svg`)" alt="Hybrid embedding: spherical harmonic features (blue) concatenated with Slepian features (green)" style="left: 336px; top: 34px; width: 46px; height: 230px">
         <div class="lef-label" style="left: 309px; top: 0; width: 100px">hybrid<br>embedding</div>
-        <img :src="`${F}slepian-network.svg`" alt="Neural network" style="left: 408px; top: 30px; width: 140px; height: 225px">
+        <img :src="U(`slepian-network.svg`)" alt="Neural network" style="left: 408px; top: 30px; width: 140px; height: 225px">
         <div class="lef-label" style="left: 418px; top: 8px; width: 120px">neural network</div>
-        <img :src="`${F}slepian-output.svg`" alt="Output map: high resolution inside the region of interest, coarse context on the rest of the globe" style="left: 572px; top: 22px; width: 236px; height: 236px">
+        <img :src="U(`slepian-output.svg`)" alt="Output map: high resolution inside the region of interest, coarse context on the rest of the globe" style="left: 572px; top: 22px; width: 236px; height: 236px">
         <div class="lef-label lef-label-left" style="left: 560px; top: 0; width: 200px">high resolution in the region</div>
         <div class="lef-label lef-label-left" style="left: 640px; top: 252px; width: 220px">global context elsewhere</div>
       </template>

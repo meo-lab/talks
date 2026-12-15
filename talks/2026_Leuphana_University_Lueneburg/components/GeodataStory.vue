@@ -11,7 +11,9 @@ import { computed } from 'vue'
 const props = withDefaults(defineProps<{ step?: number, scale?: number }>(), { step: 0, scale: 0.8 })
 const W = 960
 const H = 400
-const F = '../figures/hottake/'
+// bundled by Vite (runtime-built '../figures/…' paths only work on the dev server, not in the published build)
+const assetUrls = import.meta.glob('../figures/hottake/*', { eager: true, query: '?url', import: 'default' }) as Record<string, string>
+const U = (name: string) => assetUrls[`../figures/hottake/${name}`]
 const s = computed(() => props.step)
 
 // geodata database: left (steps 0–1), centre (steps 2–3), gone (step 4)
@@ -54,7 +56,7 @@ const encYs = [112, 156, 204, 248]
   <div class="gs-box" :style="{ width: `${W * scale}px`, height: `${H * scale}px` }">
     <div class="gs" :style="{ width: `${W}px`, height: `${H}px`, transform: `scale(${scale})` }">
       <!-- step 0: the Minecraft world -->
-      <img class="gs-round gs-fade" :class="{ off: s !== 0 }" :src="`${F}minecraft-earth.jpg`" alt="The Earth built from cubes, like a Minecraft world" style="left: 620px; top: 52px; width: 272px; height: 272px">
+      <img class="gs-round gs-fade" :class="{ off: s !== 0 }" :src="U(`minecraft-earth.jpg`)" alt="The Earth built from cubes, like a Minecraft world" style="left: 620px; top: 52px; width: 272px; height: 272px">
 
       <!-- step 1: data cubes → one encoder/tokenizer each → "foundation" models -->
       <div class="gs-fade" :class="{ off: s !== 1 }">
@@ -71,9 +73,9 @@ const encYs = [112, 156, 204, 248]
           <div class="gs-enc" :style="{ left: '557px', top: `${y - 24}px` }">Encoder/Tokenizer</div>
         </template>
         <div class="gs-fm" style="left: 738px; top: 92px; width: 172px; height: 168px">
-          <img :src="`${F}robot.svg`" alt="" class="gs-robot">
+          <img :src="U(`robot.svg`)" alt="" class="gs-robot">
           <span>Geospatial AI “Foundation” Models</span>
-          <img :src="`${F}robot.svg`" alt="" class="gs-robot">
+          <img :src="U(`robot.svg`)" alt="" class="gs-robot">
         </div>
       </div>
 
@@ -81,20 +83,20 @@ const encYs = [112, 156, 204, 248]
       <svg class="gs-lines" :class="{ drawn: s >= 2 }" :viewBox="`0 0 ${W} ${H}`" aria-hidden="true">
         <path v-for="(d, i) in connectors" :key="i" :d="d" pathLength="1" :style="{ transitionDelay: `${s >= 2 ? 0.6 + 0.2 * i : 0}s` }" />
       </svg>
-      <img v-for="(src, i) in examples" :key="src" class="gs-thumb" :class="{ off: s < 2 }" :src="`${F}${src}`" alt="" :style="{ left: '691px', top: `${exampleYs[i]}px`, transitionDelay: `${s >= 2 ? 1.0 + 0.2 * i : 0}s` }">
-      <img class="gs-earth" :class="{ off: s < 2 }" :src="`${F}earth.png`" alt="The Earth – a continuous world" :style="{ left: `${earth.x}px`, top: `${earth.y}px`, width: `${earth.d}px`, height: `${earth.d}px` }">
+      <img v-for="(src, i) in examples" :key="src" class="gs-thumb" :class="{ off: s < 2 }" :src="U(`${src}`)" alt="" :style="{ left: '691px', top: `${exampleYs[i]}px`, transitionDelay: `${s >= 2 ? 1.0 + 0.2 * i : 0}s` }">
+      <img class="gs-earth" :class="{ off: s < 2 }" :src="U(`earth.png`)" alt="The Earth – a continuous world" :style="{ left: `${earth.x}px`, top: `${earth.y}px`, width: `${earth.d}px`, height: `${earth.d}px` }">
 
       <!-- step 3: location is the key -->
       <div class="gs-fade" :class="{ off: s < 3 }">
-        <img v-for="(y, i) in rowY" :key="i" class="gs-pin" :src="`${F}marker-small.svg`" alt="" :style="{ left: '701px', top: `${y - 44}px` }">
-        <img class="gs-marker" :src="`${F}marker.svg`" alt="" :style="{ left: `${earth.x + 46}px`, top: `${earth.y + 20}px` }">
+        <img v-for="(y, i) in rowY" :key="i" class="gs-pin" :src="U(`marker-small.svg`)" alt="" :style="{ left: '701px', top: `${y - 44}px` }">
+        <img class="gs-marker" :src="U(`marker.svg`)" alt="" :style="{ left: `${earth.x + 46}px`, top: `${earth.y + 20}px` }">
         <div class="gs-coords" :style="{ left: `${earth.x}px`, top: `${earth.y + earth.d + 10}px` }">longitude, latitude, radius, time</div>
       </div>
       <!-- "Location is the primary key to join all geodata" is the slide subtitle at step 3 -->
 
       <!-- step 4: one location encoder instead of the database -->
       <div class="gs-net gs-fade" :class="{ off: s < 4 }" style="left: 336px; top: 58px; width: 231px; height: 229px">
-        <img class="gs-net-map" :src="`${F}location-encoder-map.png`" alt="">
+        <img class="gs-net-map" :src="U(`location-encoder-map.png`)" alt="">
         <span>Location Encoder<br>Neural Network</span>
         <svg viewBox="0 0 231 229" aria-hidden="true">
           <g class="gs-nn">
@@ -111,7 +113,7 @@ const encYs = [112, 156, 204, 248]
           <ellipse cx="78" cy="24" rx="76" ry="22" />
         </svg>
         <div class="gs-db-label">geodata</div>
-        <img v-for="st in stack" :key="st.src" :src="`${F}${st.src}`" alt="" :style="{ left: `${st.x}px`, top: `${st.y}px`, width: `${st.w}px`, height: `${st.h}px` }">
+        <img v-for="st in stack" :key="st.src" :src="U(`${st.src}`)" alt="" :style="{ left: `${st.x}px`, top: `${st.y}px`, width: `${st.w}px`, height: `${st.h}px` }">
       </div>
 
       <!-- kinds of geodata -->
